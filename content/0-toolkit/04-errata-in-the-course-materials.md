@@ -1,11 +1,11 @@
 ---
 title: "Errata in the course materials"
-description: "Slips found in the lecture slides (Lectures 1–32), the course notes (Lectures 1–33), the FA26 Exam 1 key, two past Exam 3 keys and the homework solutions while writing these notes — each with the correct statement. None of them is propagated into this site; several are the exact mistakes students make."
+description: "Slips found in the lecture slides (Lectures 1–34), the course notes (Lectures 1–34), the FA26 Exam 1 key, two past Exam 3 keys and the homework solutions while writing these notes — each with the correct statement. None of them is propagated into this site; several are the exact mistakes students make."
 tags: [toolkit, exam-1]
 aliases: ["errata", "known errors in the slides", "errors in the exam key"]
 ---
 
-Course materials are written fast and by hand, and every set has a few slips. This page lists the ones found while digesting the sources for Lectures 1–33 (the Lecture 20–29 slides were added in build 13; the Lecture 30–32 decks and the annotated Lecture 27 and 29 decks in build 14), so that you (a) do not copy them onto your notecard and (b) recognize them for what they are when a formula on a slide looks wrong. Only substantive items are listed — things that would change an answer or a sign — not spelling. Each entry gives the source, what it says, and what it should say.
+Course materials are written fast and by hand, and every set has a few slips. This page lists the ones found while digesting the sources for Lectures 1–34 (the Lecture 20–29 slides were added in build 13; the Lecture 30–32 decks and the annotated Lecture 27 and 29 decks in build 14; the annotated Lecture 31–34 decks in build 15), so that you (a) do not copy them onto your notecard and (b) recognize them for what they are when a formula on a slide looks wrong. Only substantive items are listed — things that would change an answer or a sign — not spelling. Each entry gives the source, what it says, and what it should say.
 
 > [!tip] How to read this page
 > "Slide" means the annotated lecture decks (Shao, after Goddard and Cunningham); "notes" means Prof. Kudeki's lecture notes; "key" means the FA26 Exam 1 solutions (and, in their own section, two past Exam 3 keys); "HW sol." means the FA26 homework solution sets. Nothing here is a criticism of the materials — most of these are momentary hand slips that the authors corrected verbally or on the next line. They are listed because they are copied verbatim into notecards every semester.
@@ -81,8 +81,17 @@ Course materials are written fast and by hand, and every set has a few slips. Th
 | L29 slide 3 | "If $\Gamma_g\Gamma_L<1$, … the voltage and current reach constant, steady state values" | $\lvert\Gamma_g\Gamma_L\rvert<1$ | an ideal source on an open line has $\Gamma_g\Gamma_L = -1<1$, yet $V(\ell/2,t)$ steps 1, 2, 1, 0, 1, … V forever |
 | L29 slide 13, LTspice plots | third (green) traces labelled $V(z = 1200,t)$ and $I(z = 1200,t)$ | $V(z = 2400,t)$, $I(z = 2400,t)$: the load (LTspice nodes V(vl), I(R2)) | the green traces first step at 8 μs, the arrival time at 2400 m, and their levels 4/3, 8/9, 28/27 V are the load's |
 | L29 slides 10–14 | bounce-diagram axis "$l = 0$ m, $l = 1200$ m, $l = 2400$ m"; slide 12 "at $l = 1200$ m" | $z = 0$, $1200$, $2400$ m | $l$ is the line's length (2400 m); positions are $z$ |
-| L29 slide 14 | $f_i(t) = u(t-4) - u(t)$ | $u(t) - u(t-4)$, a +1 V pulse 4 μs long: corrected in class (struck out and rewritten in the annotated deck) | as printed it is a −1 V pulse, so every level of $V(1200,t)$ changes sign; the site now works the corrected version |
-| L30 slide 8 (in-class ink) | "$\tfrac89$" written beside "what is the power transmitted down each line?" | $\tfrac89$ of the incident power is transmitted in total; each of the two lines carries $\tfrac49$ | junction voltage $\tfrac23V^+$ on each $Z_0$: $(\tfrac23)^2 = \tfrac49$ per line, and $\tfrac19+\tfrac49+\tfrac49 = 1$ |
+| L29 slide 14 | $f_i(t) = u(t-4) - u(t)$ | $u(t) - u(t-4)$, a +1 V pulse 4 μs long: corrected in ink (struck out and rewritten in the annotated deck) | as printed it is a −1 V pulse, so every level of $V(1200,t)$ changes sign; the site now works the corrected version |
+| L30 slide 8 (ink) | "$\tfrac89$" written beside "what is the power transmitted down each line?" | $\tfrac89$ of the incident power is transmitted in total; each of the two lines carries $\tfrac49$ | junction voltage $\tfrac23V^+$ on each $Z_0$: $(\tfrac23)^2 = \tfrac49$ per line, and $\tfrac19+\tfrac49+\tfrac49 = 1$ |
+| L31 slide 7 | $\tilde V(d) = V^+(e^{j\beta d}+e^{j\beta d})$ and $\tilde I(d) = \frac{V^+}{Z_0}(e^{j\beta d}-e^{j\beta d})$ for the open-circuited line | the second exponential is $e^{-j\beta d}$ in both: $V^+(e^{j\beta d}+e^{-j\beta d}) = 2V^+\cos\beta d$, $\frac{V^+}{Z_0}(e^{j\beta d}-e^{-j\beta d}) = 2jY_0V^+\sin\beta d$ | as printed the current would vanish everywhere; the results after the equal signs are right |
+| L31 slide 8 | $I(d,t) = 2Y_0\lvert V^+\rvert\sin(\beta d)\sin(\omega t+\theta)$ on the open-circuited line | $I(d,t) = -2Y_0\lvert V^+\rvert\sin(\beta d)\sin(\omega t+\theta)$ | $\text{Re}[2jY_0V^+\sin(\beta d)e^{j\omega t}]$ carries $j = e^{j\pi/2}$, the step that gives the minus sign in $V(d,t)$ on slide 5; amplitudes and nulls are unaffected, the direction of the instantaneous power flow is |
+| L31 slide 12 (figure labels and ink) | the three wavelengths are $\lambda_1, \lambda_2, \lambda_3$ in the figure and $\lambda_0, \lambda_2, \lambda_3$ in the ink, and the last two frequencies are both labelled $f_2$ | with the slide's own formula $f_n = (2n+1)v_p/4\ell$, patterns (a), (b), (c) are $n = 0, 1, 2$ | labels only: the inked values $4\ell$, $4\ell/3$, $4\ell/5$ and $v_p/4\ell$, $3v_p/4\ell$, $5v_p/4\ell$ are right |
+| L32 slide 2 | "At $z = l$, $Z_{in} = Z(l)$" | at $d = \ell$ (corrected in ink) | the input is at $z = -\ell$; the formula is written in $d$ |
+| L32 slide 8 | "If $\tan(\beta l)\lt0$, shorted TL is inductive; if $\tan(\beta l)\gt0$, shorted TL is capacitive" on the open-stub slide | open TL in both lines | copied from slide 3; for a shorted line the signs are the other way round |
+| L32 slide 11 (ink) | $y(d) = 0.17+0.05j$ read off the chart for $z(d) = 7-0.5j$ | $y = 1/(7-j0.5) = 0.142+j0.010$ | a rough reading in the crowded corner of the chart: the inked point lies on $\lvert\Gamma\rvert = 0.71$, the circle through $z$ is $\lvert\Gamma\rvert = 0.751$ |
+| L32 slide 15 | "$n = 0, 1, 2, \ldots$" under $f_n = nv_p/2l$ | $n = 1, 2, \ldots$ for a resonance; $n = 0$ is DC | at DC a shorted line is a short and an open line an open for any length, with no standing wave; the Lecture 31 deck (slides 13–14) has $n\ge1$ |
+| L32 slide 20 | "An open TL stub of length $l$ is connected in series with C and $R_L$", under the title "Parallel network" | the stub is in parallel with $C$, and that pair is in series with $R_L$ (the figure and the ink) | read as printed it is a different circuit, $R_L+1/j\omega C-jZ_0\cot\beta\ell$ |
+| L33 slide 14 | "Determine $V_{L1}, V_{L2}, I_{L1}, I_{L2}, \langle P_{L1}\rangle, \langle P_{L1}\rangle$, and $Z_{in}$" | $\langle P_{L1}\rangle, \langle P_{L2}\rangle$ | a repeated subscript; the ink finds both, 1 W and 2 W |
 
 ## Course notes (Kudeki)
 
@@ -153,7 +162,7 @@ Course materials are written fast and by hand, and every set has a few slips. Th
 | L29 pp. 2–3, margin plot | vertical axis "v(4,t)" | the curve is $V(1200,t)$ |
 | L30 p. 1 | "$Z_2 = 2Z_2$" | $Z_2 = 2Z_1$ |
 | L30 p. 4, margin plot | labelled "$V(z, 3\,\mu\text{s})$" | at 3 µs the front is only at 450 m; the curve is a late snapshot |
-| L31 p. 8, Example 1(c) | voltage-mode amplitude written "$300\mathcal{L}$" | a mixed-unit shorthand ($v = 300$ m/µs times $\mathcal{L}$): the amplitude is $v\mathcal{L} = Z_0 = 50$ V per ampere of current mode ([[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#5-example-1-notes-a-600-m-segment-open-at-z--0-and-shorted-at-z--ℓ\|Lecture 31 §5]]) |
+| L31 p. 8, Example 1(c) | voltage-mode amplitude written "$300\mathcal{L}$" | a mixed-unit shorthand ($v = 300$ m/µs times $\mathcal{L}$): the amplitude is $v\mathcal{L} = Z_0 = 50$ V per ampere of current mode ([[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#notes-example-1-a-600-m-segment-open-at-z--0-and-shorted-at-z--ℓ\|Lecture 31, closing section]]) |
 
 ## FA26 Exam 1 solution key
 
@@ -168,7 +177,7 @@ None of these changes a boxed answer; all of them are exactly the slips graders 
 
 ## Past Exam 3 solution keys
 
-Found while re-solving the Exam 3 papers for the [[exams/index|Midterm 3 review]] (`tools/build14/checks/exam3_keys.py`). Every other value that was re-solved, in the four Spring and Fall keys and the four Summer keys, agrees.
+Found while re-solving the Exam 3 papers for the [[exams/midterm-3|Midterm 3 review]] (`tools/build14/checks/exam3_keys.py`). Every other value that was re-solved, in the four Spring and Fall keys and the four Summer keys, agrees.
 
 | paper, part | as written | should be |
 |---|---|---|

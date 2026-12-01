@@ -7,11 +7,11 @@ lecture: 31
 
 *Practice for [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]] · concepts: [[concepts/line-resonances]] · [[concepts/standing-waves]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After the scope of FA26 Midterm 3, which covers Lectures 1–30 ([[exams/index#the-scope|scope]]).*
+*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
 
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
-The page runs on three rules:
+The page runs on three rules. Positions are written $z$, measured from one end of the segment, as in the course notes; the slides measure $d$ from the load end, and the standing-wave shapes are the same either way:
 - Open end: $I = 0$. Shorted end: $V = 0$.
 - Like ends: $\ell = n\lambda/2$, $f_n = nv/2\ell$, $n\ge1$. Unlike ends: $\ell = (2n+1)\lambda/4$, $f_n = (2n+1)v/4\ell$, $n\ge0$.
 - In a mode, measured from an open end, $V\propto\cos\beta z$ and $I\propto\sin\beta z$ (from a short, the reverse); $\lvert V\rvert_{\max} = Z_0\lvert I\rvert_{\max}$; $V$ and $I$ are a quarter period apart in time.

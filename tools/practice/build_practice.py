@@ -67,15 +67,16 @@ LECTURES = {
     28: ("4-transmission-lines/28-distributed-circuits-and-bounce-diagrams", "Distributed circuits and bounce diagrams"),
     29: ("4-transmission-lines/29-bounce-diagram-examples", "Bounce diagram examples"),
     30: ("4-transmission-lines/30-multi-line-circuits", "Multi-line circuits"),
-    31: ("4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits", "Periodic oscillations in lossless TL circuits"),
+    31: ("4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits", "Oscillations in short and open stubs"),
     32: ("4-transmission-lines/32-input-impedance-and-microwave-resonators", "Input impedance and microwave resonators"),
-    33: ("4-transmission-lines/33-half-wave-and-quarter-wave-transformers", "TL circuits with half- and quarter-wave transformers"),
-}
+    33: ("4-transmission-lines/33-half-wave-and-quarter-wave-transformers", "Half-wave and quarter-wave transformers"),
+    34: ("4-transmission-lines/34-line-termination", "Line termination: line impedance and the generalized reflection coefficient"),
+}   # build 15: titles of 31-33 follow the slide decks (the file names keep the earlier slugs)
 UNIT_INDEXES = ["1-electrostatics/index.md", "2-magnetostatics/index.md", "3-maxwell-and-waves/index.md", "4-transmission-lines/index.md"]
 LEVELS = ["easy", "medium", "hard"]
 EXPECT = {L: (5, 3, 4) for L in LECTURES}
 EXPECT[11] = (4, 2, 2)
-for _L in (31, 32, 33):          # build 14: eight problems each, written in the week of Midterm 3
+for _L in (31, 32, 33, 34):      # builds 14-15: eight problems each
     EXPECT[_L] = (4, 2, 2)
 
 # ------------------------------------------------------------------ topics
@@ -124,6 +125,7 @@ TOPICS = [
     ("resonances", "Resonances of line segments"),
     ("stubs", "Stubs and input impedance"),
     ("transformers", "Half- and quarter-wave transformers"),
+    ("lineimp", "Line impedance and the Smith chart"),
 ]
 TOPIC_TITLE = dict(TYPES + TOPICS)
 
@@ -224,7 +226,7 @@ RULES = {
     "partial reflection": ["standing", "reflect"],
     "transmission lines": ["tlines"], "telegrapher's equations": ["tlines"], "characteristic impedance": ["tlines"],
     "line parameters": ["tlines"], "parallel-plate line": ["tlines"],
-    "bounce diagram": ["bounce"], "transients": ["bounce"], "load reflection coefficient": ["bounce"],
+    "bounce diagram": ["bounce"], "transients": ["bounce"], "load reflection coefficient": [("bounce", 1, 33), ("lineimp", 34, 99)],
     "generator reflection coefficient": ["bounce"], "steady state": ["bounce"], "impulse response": ["bounce"],
     "multi-line circuits": ["bounce"], "line junction": ["bounce"],
     "line resonances": ["resonances"], "resonant modes": ["resonances"], "standing waves on lines": ["resonances"],
@@ -233,6 +235,8 @@ RULES = {
     "series and parallel resonance": ["stubs"],
     "quarter-wave transformer": ["transformers"], "half-wave transformer": ["transformers"],
     "current forcing": ["transformers"], "impedance matching": ["transformers"],
+    "line impedance": ["lineimp"], "generalized reflection coefficient": ["lineimp"], "normalized impedance": ["lineimp"],
+    "Smith chart": ["lineimp"],
     "multiple choice": ["mc"], "true or false": ["mc"], "find the error": ["fte"],
 }
 # geometry words that carry no topic of their own (the problem's other tags place it)
@@ -267,6 +271,7 @@ CONCEPT_TOPICS = {
     "phasor-maxwell-equations": ["lossy"],
     "telegraphers-equations": ["tlines"], "characteristic-impedance": ["tlines"], "bounce-diagram": ["bounce"],
     "line-resonances": ["resonances"], "stub-input-impedance": ["stubs"], "quarter-wave-transformer": ["transformers"],
+    "line-impedance-and-reflection-coefficient": ["lineimp"], "smith-chart": ["lineimp"],
 }
 
 # lecture to draw a concept page's example problems from (default: where its topic has most problems)
@@ -564,7 +569,7 @@ def gen_hub(pages):
            "> 5. A day later, redo every problem you got wrong, without looking.",
            "",
            "> [!tip] If you are behind",
-           "> Go lecture by lecture: read the lecture's *key* and *recipe* boxes, then do its easy problems and one medium — about forty minutes per lecture. Leave the hard problems for a second pass before the exam, starting with the ones [[practice/index#modelled-on-past-exams|modelled on past exams]]. For Midterm 2 (Lectures 11–20), the [[0-toolkit/05-midterm-2-summary#13-how-to-study-for-it-exam-monday-october-19|summary's practice list]] picks two to five problems per lecture; keep the [[0-toolkit/05-midterm-2-summary|equation summary]] open while you do the easy problems, then close it for the mediums. For randomized versions with instant grading, and a timed practice exam, see the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]] ([pl.vops.ch](https://pl.vops.ch)).",
+           "> Go lecture by lecture: read the lecture's *key* and *recipe* boxes, then do its easy problems and one medium — about forty minutes per lecture. Leave the hard problems for a second pass before an exam, starting with the ones [[practice/index#modelled-on-past-exams|modelled on past exams]]. For Midterm 2 (Lectures 11–20) and Midterm 3 (Lectures 21–30), the practice lists of the two summaries ([[0-toolkit/05-midterm-2-summary#14-the-practice-list|Midterm 2]], [[0-toolkit/09-midterm-3-summary#14-the-practice-list|Midterm 3]]) pick two to five problems per lecture; keep the equation summary open while you do the easy problems, then close it for the mediums. For randomized versions with instant grading, and two timed practice exams, see the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]] ([pl.vops.ch](https://pl.vops.ch)). Each exam's review is under [[exams/index|Exams]].",
            "",
            "## The tag system",
            "",

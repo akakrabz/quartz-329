@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Lecture 31-33 figures (res-*) for the ECE 329 notes: resonances of line segments, stub reactance,
-stub filters, half- and quarter-wave sections.
+"""Lecture 31-33 figures (res-*) for the ECE 329 notes: resonances of line segments, standing waves on shorted
+and open lines (res-standing, build 15), stub reactance, stub filters, half- and quarter-wave sections.
 
 Same helpers and conventions as figs.py (plot helpers from figs_l18.py). Running this module writes
 tools/figs/<name>.html. Every curve is computed with numpy from the formulas checked in
@@ -111,15 +111,53 @@ def fig_filter():
     x = 2 * PI * f * l / c
     H1 = np.abs(RL / (RL + 1j * Z0 * np.tan(x)))
     H3 = np.abs(RL / (RL + 1 / (1j * 2 * PI * f * C) + 1j * Z0 * np.tan(x)))
-    o.append(poly(f / 1e6, H1, MX, MY, stroke=CV, w=2.2))
-    o.append(poly(f / 1e6, H3, MX, MY, stroke=CI, w=2.0, dash="6 4"))
-    o.append(line(80, 240, 110, 240, stroke=CV, w=2.2)); o.append(text(116, 244, "stub + 50 Ω  (Example 1)", size=11.5, anchor="start"))
-    o.append(line(330, 240, 360, 240, stroke=CI, w=2.0, dash="6 4")); o.append(text(366, 244, "stub + 10 pF + 50 Ω  (Example 3)", size=11.5, anchor="start"))
+    o.append(poly(f / 1e6, H1, MX, MY, stroke=CI, w=1.8, dash="6 4"))
+    o.append(poly(f / 1e6, H3, MX, MY, stroke=CV, w=2.3))
+    o.append(line(70, 240, 100, 240, stroke=CV, w=2.3)); o.append(text(106, 244, "stub + 10 pF + 50 Ω  (slides, Example 2)", size=11.5, anchor="start"))
+    o.append(line(350, 240, 380, 240, stroke=CI, w=1.8, dash="6 4")); o.append(text(386, 244, "stub + 50 Ω, no capacitor  (course notes)", size=11.5, anchor="start"))
     o.append(svg_close())
     figure("res-filter", "".join(o),
-           "Amplitude response of the notes' two filters, a 3 m shorted air line (Z₀ = 50 Ω) in series with a 50 Ω load. Without the capacitor the response is |cos(2πfℓ/c)|: "
-           "full transmission at the stub's series resonances (0, 50, 100 MHz, …) and none at its parallel resonances (25, 75, 125 MHz, …). "
-           "The series capacitor moves the peaks up and blocks DC, and leaves the nulls where they were.")
+           "Amplitude response |H| = |V<sub>L</sub>/F| of Example 2 of the Lecture 32 slides (slide 19): a 3 m shorted air line (Z₀ = 50 Ω) in series with C = 10 pF and a 50 Ω load, "
+           "computed from H = R<sub>L</sub>/(R<sub>L</sub> + 1/jωC + jZ₀ tan βℓ). It reaches 1 where the stub's inductive reactance cancels the capacitor's "
+           "(23.8, 71.5, 119.3, 167.3, 215.5, 264.0 MHz) and is zero where the stub is an open circuit (25, 75, 125, … MHz) and at DC. "
+           "Dashed: the same circuit without the capacitor (the course notes' first example), |cos(2πfℓ/c)|, with its peaks at the stub's series resonances 0, 50, 100, … MHz.")
+
+
+def fig_standing():
+    """Lecture 31 slides 4-8: V(d, t) and I(d, t) on a short-circuited and on an open-circuited line.
+    Short:  V = -2|V+| sin(bd) sin(wt + th),  I =  2 Y0 |V+| cos(bd) cos(wt + th).
+    Open:   V =  2|V+| cos(bd) cos(wt + th),  I = -2 Y0 |V+| sin(bd) sin(wt + th).
+    Each panel shows the spatial pattern at five instants (time factor 1, 0.5, 0, -0.5, -1); d = 0 is on the right."""
+    W, H = 680, 330
+    o = [svg_open(W, H)]
+    dmax = 1.5
+    d = np.linspace(0, dmax, 481)
+    cols = [(52, "short-circuited line  (Γ = −1)", lambda u: np.sin(2 * PI * u), lambda u: np.cos(2 * PI * u), "V = 0 at the load", "I largest at the load"),
+            (372, "open-circuited line  (Γ = +1)", lambda u: np.cos(2 * PI * u), lambda u: np.sin(2 * PI * u), "V largest at the load", "I = 0 at the load")]
+    for X0, title, fv, fi, nv, ni in cols:
+        X1 = X0 + 250
+        o.append(text((X0 + X1) / 2, 18, title, size=12.5, weight=600))
+        for r, (fn, col, lab, note) in enumerate(((fv, CV, "V(d, t)", nv), (fi, CI, "I(d, t)", ni))):
+            Yc = 92 + r * 132
+            MX = lin(0, dmax, X1, X0); MY = lin(-1, 1, Yc + 44, Yc - 44)
+            o.append(line(X1, Yc, X0 - 14, Yc, w=1.2, arrow=True)); o.append(text(X0 - 18, Yc + 4, "d", size=12, anchor="end", math=True))
+            o.append(line(X1, Yc + 52, X1, Yc - 54, w=1.0))
+            for a in (0.5, -0.5):
+                o.append(poly(d, a * fn(d), MX, MY, stroke=col, w=1.0, opacity=0.55))
+            for a in (1.0, -1.0):
+                o.append(poly(d, a * fn(d), MX, MY, stroke=col, w=2.0))
+            for tv, tl in ((0.25, "λ/4"), (0.5, "λ/2"), (0.75, "3λ/4"), (1.0, "λ"), (1.25, "5λ/4")):
+                o.append(line(MX(tv), Yc - 3, MX(tv), Yc + 3, w=1.0))
+                o.append(text(MX(tv), Yc + 62, tl, size=10, fill="var(--muted)"))
+            o.append(text(X1, Yc + 62, "0", size=10, fill="var(--muted)"))
+            o.append(text(X1 + 6, Yc - 46, lab, size=11.5, anchor="start", fill=col))
+            o.append(text(X0, Yc - 50, note, size=10.5, anchor="start", fill="var(--muted)"))
+    o.append(text(W / 2, 322, "thick: the two extremes, half a period apart; thin: instants in between; the straight axis is the instant the quantity is zero everywhere", size=10.5, fill="var(--muted)"))
+    o.append(svg_close())
+    figure("res-standing", "".join(o),
+           "Standing waves on a short-circuited and on an open-circuited line, computed from the slides' formulas, with the load at d = 0 on the right. "
+           "Every point oscillates in time with a fixed amplitude: 2|V⁺||sin βd| and 2Y₀|V⁺||cos βd| for the short, the two exchanged for the open. "
+           "Nulls stay put, half a wavelength apart, and the voltage nulls sit on the current maxima. Shift either line by λ/4 and it shows the other's pattern.")
 
 
 def _line_box(o, X0, X1, Yt, Yb, lab):
@@ -151,4 +189,4 @@ def fig_transformers():
 
 
 if __name__ == "__main__":
-    fig_modes(); fig_reactance(); fig_filter(); fig_transformers()
+    fig_modes(); fig_standing(); fig_reactance(); fig_filter(); fig_transformers()

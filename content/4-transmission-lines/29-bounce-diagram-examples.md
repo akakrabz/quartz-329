@@ -109,11 +109,13 @@ The vertical line at $z = 1200$ m is crossed every 8 μs from $t = 4$ μs, alter
 - Slides 10–13 use this circuit for their Examples 1–2: $\delta(t)$ gives $h_{1200}$ above, $u(t)$ this staircase. Their LTspice run (slide 13) adds the ends: $V(0,t) = 1$ V throughout ($R_g = 0$); the load at $\tfrac43$, $\tfrac89$, $\tfrac{28}{27}$ V from 8, 24, 40 μs; $I(0,t)$ at 20, 6.7, 11.1, 9.6 mA, stepping at 16, 32, 48 μs.
 
 > [!example] Slides, Lecture 29 (slide 14) — their Example 3, a 4 μs pulse at the midpoint
-> Same circuit, $f_i(t) = u(t)-u(t-4)$ ($t$ in μs): a +1 V pulse lasting 4 μs. Each impulse of $h_{1200}$ becomes a 4 μs copy: $V(1200,t) = +1$ V on 4–8 μs, $+\tfrac13$ V on 12–16, $-\tfrac13$ on 20–24, $-\tfrac19$ on 28–32, $+\tfrac19$ on 36–40, …, and 0 in between. The copies are 4 μs long and 8 μs apart, so they never overlap; the input ends at 0, so the line settles to 0. In class it was built as the step response minus the same response delayed by 4 μs. The printed slide has $u(t-4)-u(t)$, which would flip every sign; the annotated deck strikes it out and writes $u(t)-u(t-4)$.
+> Same circuit, $f_i(t) = u(t)-u(t-4)$ ($t$ in μs): a +1 V pulse lasting 4 μs. Each impulse of $h_{1200}$ becomes a 4 μs copy: $V(1200,t) = +1$ V on 4–8 μs, $+\tfrac13$ V on 12–16, $-\tfrac13$ on 20–24, $-\tfrac19$ on 28–32, $+\tfrac19$ on 36–40, …, and 0 in between. The copies are 4 μs long and 8 μs apart, so they never overlap; the input ends at 0, so the line settles to 0. The ink builds it as the step response minus the same response delayed by 4 μs. The printed slide has $u(t-4)-u(t)$, which would flip every sign; the annotated deck strikes it out and writes $u(t)-u(t-4)$.
 
 ## 4. The DC limit
 
 As $t\to\infty$, $V(1200,t)\to1$ V and $I(1200,t)\to10$ mA. With $R_g = 0$, the 1 V source sits directly across $R_L = 100\ \Omega$: these are the lumped-circuit values, as [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]]'s DC limit $V_0R_L/(R_g+R_L)$, $V_0/(R_g+R_L)$ predicts.
+
+The ink on slide 12 sets the two inputs side by side: with $u(t)$ the line settles to $V_{ss} = 1$ V and $I = \tfrac1{100}$ A; with $\delta(t)$ it settles to $V_{ss} = 0$ V and $I = 0$ A, because the impulses only pass by.
 
 The notes' reasons and limits:
 - DC means $\omega = 0$ and $\lambda\to\infty$. Then $\ell\ll\lambda$ always holds, and the line is an ordinary pair of wires.
@@ -184,4 +186,4 @@ Concept pages: [[concepts/bounce-diagram]] · [[concepts/characteristic-impedanc
 ### Sources for this page
 Kudeki notes, Lecture 29 (4 pages): Examples 1–3 with their margin diagrams and plots, and the DC-limit remarks. Rao (2009) §7.4, Examples 7.4–7.5 (voltage versus $t$ and versus $z$ for a pulse), for cross-checks. This site's own: the horizontal-cut rule and pulse order, the load voltage and steady state in Example 1, all currents, the 9 μs snapshot, the traps and the figures; numbers checked against two time-steppings of the line. Slips in the notes (two wrong example references, a plot label) are on the errata page.
 
-Slides "Algebra of Bounce Diagram; Bounce Diagram Examples" (15 slides; the annotated deck of Nov 2 has in-class ink on slides 3–6 and 9–14: the three coefficients and the diagram of Examples 1–2, the staircase 1, $\tfrac43$, 1, $\tfrac89$, 1, the challenge answer and the corrected Example 3, all matching this page): the round-trip equation (6–9, 15), steady state and a challenge (2–5), three inputs on the notes' Example 2 circuit with LTspice (10–14). Slips (slides 3, 10–14) are on the errata page.
+Slides "Algebra of Bounce Diagram; Bounce Diagram Examples" (15 slides; the annotated deck of Nov 2 has ink on slides 3–6 and 9–14: the three coefficients and the diagram of Examples 1–2, the staircase 1, $\tfrac43$, 1, $\tfrac89$, 1, the challenge answer and the corrected Example 3, all matching this page): the round-trip equation (6–9, 15), steady state and a challenge (2–5), three inputs on the notes' Example 2 circuit with LTspice (10–14). Slips (slides 3, 10–14) are on the errata page.

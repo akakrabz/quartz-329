@@ -1,6 +1,6 @@
 ---
 title: "Problems by topic"
-description: "The 368 practice problems grouped by topic across lectures: follow one idea from its first appearance to exam level. Also the quick multiple-choice and true-or-false checks, and the find-the-error items."
+description: "The 376 practice problems grouped by topic across lectures: follow one idea from its first appearance to exam level. Also the quick multiple-choice and true-or-false checks, and the find-the-error items."
 tags: [practice]
 ---
 
@@ -75,6 +75,8 @@ Two-minute concept checks — every wrong option is explained in the solution. G
 - [[practice/31-resonances-of-line-segments#312-modes-true-or-false|31.2 Modes, true or false]] <span class="diff easy">easy</span>
 - [[practice/32-stubs-and-input-impedance#322-stub-facts-true-or-false|32.2 Stub facts, true or false]] <span class="diff easy">easy</span>
 - [[practice/33-half-and-quarter-wave-transformers#332-transformer-facts-true-or-false|33.2 Transformer facts, true or false]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false|34.2 Gamma along the line, true or false]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#344-where-on-the-chart|34.4 Where on the chart]] <span class="diff easy">easy</span>
 
 ## Find the error
 
@@ -112,6 +114,7 @@ A short student solution with one classic slip (a sign, a missing ε, a wrong no
 - [[practice/31-resonances-of-line-segments#313-the-lowest-resonance-of-a-cable|31.3 The lowest resonance of a cable]] <span class="diff easy">easy</span>
 - [[practice/32-stubs-and-input-impedance#323-the-stub-that-should-have-blocked|32.3 The stub that should have blocked]] <span class="diff easy">easy</span>
 - [[practice/33-half-and-quarter-wave-transformers#333-the-forgotten-divider|33.3 The forgotten divider]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#343-the-rotation-that-went-the-wrong-way|34.3 The rotation that went the wrong way]] <span class="diff easy">easy</span>
 
 ## Coulomb's law and point charges
 
@@ -867,3 +870,14 @@ A short student solution with one classic slip (a sign, a missing ε, a wrong no
 - [[practice/33-half-and-quarter-wave-transformers#336-two-loads-from-one-point|33.6 Two loads from one point]] <span class="diff medium">medium</span>
 - [[practice/33-half-and-quarter-wave-transformers#337-one-line-at-three-frequencies|33.7 One line at three frequencies]] <span class="diff hard">hard</span>
 - [[practice/33-half-and-quarter-wave-transformers#338-a-quarter-wave-line-with-a-stub-across-its-load|33.8 A quarter-wave line with a stub across its load]] <span class="diff hard">hard</span>
+
+## Line impedance and the Smith chart
+
+- [[practice/34-line-impedance-and-reflection-coefficient#341-five-loads|34.1 Five loads]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false|34.2 Gamma along the line, true or false]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#343-the-rotation-that-went-the-wrong-way|34.3 The rotation that went the wrong way]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#344-where-on-the-chart|34.4 Where on the chart]] <span class="diff easy">easy</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#345-a-capacitive-load-at-four-distances|34.5 A capacitive load at four distances]] <span class="diff medium">medium</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#346-the-load-from-the-input|34.6 The load from the input]] <span class="diff medium">medium</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#347-a-driven-line-from-source-to-load|34.7 A driven line from source to load]] <span class="diff hard">hard</span>
+- [[practice/34-line-impedance-and-reflection-coefficient#348-a-series-rlc-load-at-three-frequencies|34.8 A series RLC load at three frequencies]] <span class="diff hard">hard</span>

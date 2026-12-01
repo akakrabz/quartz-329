@@ -1,16 +1,16 @@
 ---
-title: "Past Exam 3 type — lines in sinusoidal steady state (Lectures 31–33; not on FA26 Midterm 3)"
-description: "Not on FA26 Midterm 3 (Lectures 1–30). The minimum of Lectures 31–33 that past Exam 3 papers use: voltage and current phasors on a line, shorted and open stubs, resonances from the end conditions, quarter- and half-wave sections, the reflection coefficient along the line; with five worked twins of the exam items."
-tags: [exam-3, transmission-lines]
+title: "Past Exam 3 type — lines in sinusoidal steady state (Lectures 31–33)"
+description: "After FA26 Midterm 3's scope: final-exam material. The minimum of Lectures 31–33 that past Exam 3 papers use: voltage and current phasors on a line, shorted and open stubs, resonances from the end conditions, quarter- and half-wave sections, the reflection coefficient along the line; with five worked twins of the exam items."
+tags: [exam-3, final-exam, transmission-lines]
 aliases: ["sinusoidal steady state on lines", "stub resonances", "quarter-wave transformer"]
 ---
 
-*Part of the [[exams/index|Midterm 3 review]] · the exam-sized version of [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]], [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]] and [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] (and one item from the notes' §34) · every Spring and Fall Exam 3 on hand has one problem of this kind: [[exams/e3-sp17#6-a-shorted-line-in-series-with-a-resistor-11-points|SP17 #6]], [[exams/e3-sp18#1-ten-multiple-choice-items-30-points|SP18 #1(vi), (viii)–(x)]] and [[exams/e3-sp18#4-a-line-in-series-with-a-resistor-20-points|#4]], [[exams/e3-sp19#5-resonances-from-two-measurements-15-points|SP19 #5]], [[exams/e3-fa23#7-resonances-and-standing-wave-shapes-16-points|FA23 #7]]*
+*[[exams/index|Exams]] · part of the [[exams/final|final exam]] entry, and the remaining piece of each past paper in the [[exams/midterm-3|Midterm 3 review]] · the exam-sized version of [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]], [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]] and [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] (and one item from the notes' §34) · every Spring and Fall Exam 3 on hand has one problem of this kind: [[exams/e3-sp17#6-a-shorted-line-in-series-with-a-resistor-11-points|SP17 #6]], [[exams/e3-sp18#1-ten-multiple-choice-items-30-points|SP18 #1(vi), (viii)–(x)]] and [[exams/e3-sp18#4-a-line-in-series-with-a-resistor-20-points|#4]], [[exams/e3-sp19#5-resonances-from-two-measurements-15-points|SP19 #5]], [[exams/e3-fa23#7-resonances-and-standing-wave-shapes-16-points|FA23 #7]]*
 
-> [!warning] Not on FA26 Midterm 3
-> The exam stops at Lecture 30 and has no Smith chart ([[exams/index#the-scope|the scope]]); this page is Lectures 31–33. Skip it for Monday. It stays here because every Spring and Fall Exam 3 on hand has one problem of this kind, so it explains the part of each past paper you are skipping, and it will be needed after the midterm.
+> [!note] After FA26 Midterm 3's scope: final-exam material
+> FA26 Midterm 3 stopped at Lecture 30 and had no Smith chart ([[exams/midterm-3#scope-by-lecture|its scope]]); this page is Lectures 31–33. Every Spring and Fall Exam 3 on hand has one problem of this kind, so the page explains the one part of each past paper that lay outside that scope. In Fall 2026 the material belongs to the [[exams/final|final exam]].
 >
-> This page is the short version. The full treatment, with the notes' and slides' examples and eight practice problems each, is in [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]], [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]] and [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]]. All of it was checked by simulation ([[exams/index#how-these-pages-were-checked|how]]).
+> This page is the short version. The full treatment, with the notes' and slides' examples and eight practice problems each, is in [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]], [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]] and [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]]. The reflection coefficient along the line (twin S5) is [[4-transmission-lines/34-line-termination|Lecture 34]]. All of it was checked by simulation ([[exams/midterm-3#sources-and-checks|how]]).
 
 ## 1. The phasors on a line
 

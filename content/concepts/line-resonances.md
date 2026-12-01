@@ -24,6 +24,8 @@ aliases: ["line resonances", "resonant modes of a line", "standing-wave modes"]
 > $I = [f(t-z/v)-g(t+z/v)]/Z_0$. $I(0,t) = 0$ gives $g = f$. $I(\ell,t) = 0$ gives $f(t-\ell/v) = f(t+\ell/v)$: period $2\ell/v$. With $f = F\cos(\omega t+\theta)$, $I = (2F/Z_0)\sin(\omega t+\theta)\sin\beta z$ and $V = 2F\cos(\omega t+\theta)\cos\beta z$, which vanish as required when $\beta\ell = n\pi$.
 
 **Examples.**
+- Slides, Lecture 31 (slide 12): an open–short stub holding one, three and five quarter cycles has $\lambda = 4\ell$, $4\ell/3$, $4\ell/5$ and $f = v_p/4\ell$, $3v_p/4\ell$, $5v_p/4\ell$.
+- Slides, Lecture 32 (slide 17): a 10 m line open at both ends with $v = \tfrac23c$ resonates at 10, 20, 30 MHz; a 3 m shorted line with $v = c$ looks like an open circuit at 25, 75, 125 MHz.
 - Notes, Lecture 31: 600 m, open at one end, shorted at the other, $v = c$: $f_n = (2n+1)/8$ MHz, that is 0.125, 0.375, 0.625 MHz. A 1 A current mode goes with a $Z_0 = 50$ V voltage mode.
 - Both ends open instead: 0.25, 0.5, 0.75 MHz.
 
@@ -33,9 +35,9 @@ aliases: ["line resonances", "resonant modes of a line", "standing-wave modes"]
 > - A voltage null is a current maximum. The line there looks like a short circuit, not like nothing.
 
 > [!exam] On exams
-> Past papers only: Lectures 31–33 are **not on FA26 Midterm 3** (Lectures 1–30). Two steady-state measurements, one per end ($\tilde V = 0$ or $\tilde I = 0$): name the ends, list the lowest resonances, pick the shapes of $\lvert\tilde V\rvert$ and $\lvert\tilde I\rvert$ (SP19 Exam 3 #5, FA23 Exam 3 #7). Worked twin: [[exams/e3-steady-state-lines#s3-resonances-from-two-measurements|S3]].
+> After Midterm 3 in Fall 2026: final-exam material. On past Exam 3 papers: two steady-state measurements, one per end ($\tilde V = 0$ or $\tilde I = 0$): name the ends, list the lowest resonances, pick the shapes of $\lvert\tilde V\rvert$ and $\lvert\tilde I\rvert$ (SP19 Exam 3 #5, FA23 Exam 3 #7). Worked twin: [[exams/e3-steady-state-lines#s3-resonances-from-two-measurements|S3]].
 
-**Where it appears.** [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]] (derivation, modes, the notes' example); [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]], where the same frequencies are the stub's series and parallel resonances.
+**Where it appears.** [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#5-the-three-resonance-conditions-slides-11-13-14|Lecture 31]] (the three resonance conditions and the slide-12 example; the time-domain derivation and the notes' 600 m example in its closing section); [[4-transmission-lines/32-input-impedance-and-microwave-resonators#7-parallel-and-series-resonances-four-simple-cases-slides-1516|Lecture 32]], where the same frequencies are the stub's series and parallel resonances.
 
 **Practice.** [[practice/topics#resonances-of-line-segments|Resonances of line segments]] (9 problems) — for example [[practice/31-resonances-of-line-segments#311-the-three-lowest-three-ways|31.1 The three lowest, three ways]] (easy), [[practice/31-resonances-of-line-segments#315-a-mode-on-a-shortopen-line|31.5 A mode on a short–open line]] (medium), [[practice/31-resonances-of-line-segments#317-a-resonator-from-two-zero-readings|31.7 A resonator from two zero readings]] (hard).
 

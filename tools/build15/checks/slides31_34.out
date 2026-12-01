@@ -1,0 +1,146 @@
+== Lecture 31, slides 2-3: phasors on the line, measured from the load
+PASS beta = w sqrt(LC) = w/v [rad/m]; Z0 = sqrt(L/C) [ohm]: [ 3.1416 50.    ]
+PASS dV/dz = -L (jw I) and dI/dz = -C (jw V) for V(d), I(d) of slide 3 (ratio lhs/rhs): [1.-0.j 1.-0.j]
+== Lecture 31, slides 4-6: short-circuited line
+PASS  d = 0.11: V = 2j V+ sin(bd), I = 2 Y0 V+ cos(bd), Z(d) = j Z0 tan(bd): [-0.343  +0.8112j  0.0451 +0.0191j -0.    +18.0011j]
+PASS  d = 0.6: V = 2j V+ sin(bd), I = 2 Y0 V+ cos(bd), Z(d) = j Z0 tan(bd): [-0.9629+2.277600e+00j -0.0148-6.300000e-03j -0.    -1.538842e+02j]
+PASS  d = 1.7: V = 2j V+ sin(bd), I = 2 Y0 V+ cos(bd), Z(d) = j Z0 tan(bd): [ 0.8191-1.93740e+00j  0.0282+1.19000e-02j -0.    -6.88191e+01j]
+PASS  V(d,t) = -2|V+| sin(bd) sin(wt+th): [-0.9629 -1.491   2.4539 -0.9629 -1.491   2.4539 -0.9629]
+PASS  I(d,t) = 2 Y0 |V+| cos(bd) cos(wt+th): [-0.0148  0.0128  0.002  -0.0148  0.0128  0.002  -0.0148]
+PASS  P(d,t) = V I = -Y0 |V+|^2 sin(2bd) sin(2(wt+th)): [ 0.0143 -0.0191  0.0049  0.0143 -0.0191  0.0049  0.0143]
+PASS  time average of P over a period = 0; V(0,t) = 0 for all t: [-0.  0.]
+== Lecture 31, slides 7-8: open-circuited line
+PASS  d = 0.11: V = 2 V+ cos(bd), I = 2j Y0 V+ sin(bd), Y(d) = j Y0 tan(bd): [ 2.2532+0.9526j -0.0069+0.0162j  0.    +0.0072j]
+PASS  d = 0.6: V = 2 V+ cos(bd), I = 2j Y0 V+ sin(bd), Y(d) = j Y0 tan(bd): [-0.74  -0.3129j -0.0193+0.0456j -0.    -0.0616j]
+PASS  d = 1.7: V = 2 V+ cos(bd), I = 2j Y0 V+ sin(bd), Y(d) = j Y0 tan(bd): [1.4076+0.5951j 0.0164-0.0387j 0.    -0.0275j]
+PASS  V(d,t) = 2|V+| cos(bd) cos(wt+th): [-0.74    0.641   0.0991 -0.74    0.641   0.0991 -0.74  ]
+PASS  I(d,t) = -2 Y0 |V+| sin(bd) sin(wt+th)   (minus sign): [-0.0193 -0.0298  0.0491 -0.0193 -0.0298  0.0491 -0.0193]
+SLIP  slide 8 prints I(d,t) = +2 Y0 |V+| sin(bd) sin(wt+th): slide [ 0.0193+0.j  0.0298+0.j -0.0491+0.j  0.0193+0.j  0.0298+0.j -0.0491+0.j
+  0.0193+0.j] vs recomputed [-0.0193+0.j -0.0298+0.j  0.0491+0.j -0.0193+0.j -0.0298+0.j  0.0491+0.j
+ -0.0193+0.j]
+SLIP  slide 7 prints V = V+(e^{jbd} + e^{jbd}) (both exponents +): that is 2 V+ e^{jbd}, not 2 V+ cos(bd): slide (-1.703+1.9647j) vs recomputed (-0.74-0.3129j)
+PASS  a quarter wave further (slide 16): Z of the shorted line at d + lam/4 = Z of the open line at d (= 1/Y): 16.246j
+== Lecture 31, slides 11-14: resonance conditions; eigenfrequencies of a discretized line
+PASS  open-short: (2n+1) v/4l, n = 0,1,2 [MHz] (ladder eigenfrequencies): [16.6667 49.9997 83.332 ]
+PASS  open-open: n v/2l, n = 1,2,3 [MHz]: [33.3332 66.666  99.9977]
+PASS  short-short: n v/2l, n = 1,2,3 [MHz]: [33.3332 66.666  99.9977]
+PASS  open-short from slides 4 and 7: short at d = 0 gives I ~ cos(bd); I(l) = 0 at l = lam/4, 3lam/4, 5lam/4: [ 0. -0.  0.]
+PASS  open-open: open at d = 0 gives I ~ sin(bd); I(l) = 0 at l = lam/2, lam, 3lam/2; short-short: V ~ sin(bd) likewise: [ 0. -0.  0.]
+== Lecture 31, slide 12 (example, ink): lambda_n = 4l/(2n+1), f_n = (2n+1) vp/4l
+PASS  (a) l = lam/4, (b) l = 3 lam/4, (c) l = 5 lam/4: lam = 4l, 4l/3, 4l/5 [m] for l = 0.75 m: [3.  1.  0.6]
+PASS  f = vp/lam = vp/4l, 3vp/4l, 5vp/4l [MHz] for vp = 2e8 m/s: [ 66.6667 200.     333.3333]
+PASS  pattern check: quarter cycles of |V| ~ |sin(bd)| on the line = 1, 3, 5: [1. 3. 5.]
+== Lecture 32, slides 2-4: input impedance of a shorted stub
+PASS  sign of X = Z0 tan(bl): inductive at bl = 1.0 (< pi/2), capacitive at bl = 2.0: [1. 1.]
+PASS  Zin = 0 at bl = n pi (l = even lam/4); 1/Zin = 0 at bl = (n + 1/2) pi (l = odd lam/4): [0. 0. 0. 0.]
+PASS  ink: bl = (2 pi/lam)(lam/4) = pi/2: 1.5708
+== Lecture 32, slide 5 (example): locating a short with a tunable generator and an ammeter
+PASS  first current null at f1 = 2.5 MHz, v = 2e8 m/s: l = lam/4 = v/4f1 [m]; next nulls [MHz]; spacing v/2l [MHz]: [20.   7.5 12.5  5. ]
+PASS  |I_in| at f1, 3 f1 (-> 0) and at 2 f1 (= Vs/Rs, the short seen again): [0.  0.  0.2]
+PASS   tlsim at 2.5 MHz: |I_in| [A]: 0.0
+PASS   tlsim at 5.0 MHz: |I_in| [A]: 0.2
+PASS  time-domain reflectometry on the same fault: echo delay 2l/v [us]: 0.2
+== Lecture 32, slide 6 (three inked copies): reading the Smith chart
+PASS  z = (0.5+0.5j): on circle r (centre r/(1+r), radius 1/(1+r)) and on arc x (centre 1 + j/x, radius 1/|x|): [0.6667 2.    ]
+PASS  z = (1+0.5j): on circle r (centre r/(1+r), radius 1/(1+r)) and on arc x (centre 1 + j/x, radius 1/|x|): [0.5 2. ]
+PASS  z = (1+1j): on circle r (centre r/(1+r), radius 1/(1+r)) and on arc x (centre 1 + j/x, radius 1/|x|): [0.5 1. ]
+PASS  z = (0.5-1j): on circle r (centre r/(1+r), radius 1/(1+r)) and on arc x (centre 1 + j/x, radius 1/|x|): [0.6667 1.    ]
+PASS  z = 1.6 + j1.2: |Gamma|, angle [deg]: [ 0.4685 38.6598]
+PASS  ink reads |Gamma| = 0.46 and 40 deg: within chart-reading accuracy (0.02, 2 deg): [1. 1.]
+PASS  shorted line: Gamma(lam/8), Gamma(lam/4), Gamma(3lam/8), Gamma(lam/2): [-0.+1.j  1.+0.j  0.-1.j -1.-0.j]
+PASS  z(lam/8) = +j1, 1/z(lam/4) = 0 (open), z(3lam/8) = -j1, z(lam/2) = 0: [-0.+1.j  0.-0.j  0.-1.j -0.-0.j]
+PASS  rotation: lam/2 is a full turn (360 deg), lam/4 half a turn, d = 0.2 lam is 144 deg: [360. 180. 144.]
+PASS  toward the generator the angle of Gamma decreases (clockwise): d(angle)/dd = -2 beta: -12.5664
+== Lecture 32, slides 7-9: open stub
+PASS  bl = 0.4: Yin = j Y0 tan(bl) equals 1/Z(l) from the general line formula with ZL -> infinity: 0.0085j
+PASS  bl = 1.2: Yin = j Y0 tan(bl) equals 1/Z(l) from the general line formula with ZL -> infinity: 0.0514j
+PASS  bl = 2.3: Yin = j Y0 tan(bl) equals 1/Z(l) from the general line formula with ZL -> infinity: (-0-0.0224j)
+PASS  sign of B = Y0 tan(bl): capacitive (B > 0) below pi/2, inductive (B < 0) above: [1. 1.]
+== Lecture 32, slide 10: y(d) = z(d +- lam/4)
+PASS  d = 0.07 lam: z(d + lam/4), z(d - lam/4) and 1/z(d): [0.7515+1.2925j 0.7515+1.2925j]
+PASS  d = 0.31 lam: z(d + lam/4), z(d - lam/4) and 1/z(d): [0.3633-0.6574j 0.3633-0.6574j]
+== Lecture 32, slide 11 (exercise, ink): z(d) = 7 - j0.5
+PASS  y(d) = 1/z(d); |Gamma| of the circle: [0.1421+0.0102j 0.7511+0.j    ]
+SLIP  ink reads y(d) = 0.17 + j0.05 off the chart: slide (0.17+0.05j) vs recomputed (0.1421+0.0102j)
+PASS   that inked point is not on the circle of z: its |Gamma| is 0.710, the circle's 0.751: [0.71]
+== Lecture 32, slides 12-16: LC review and the four simple cases
+PASS  series LC: Zs = j(wL - 1/wC) = 0 at w0; parallel LC: Yp = j(wC - 1/wL) = 0 at w0: [0. 0.]
+PASS  shorted load: Y_in at L = lam/4, 3lam/4 (parallel resonance, 0); Z_in at L = lam/2, lam (series, 0): [0.-0.j 0.-0.j 0.-0.j 0.-0.j]
+PASS  open load: Z_in at L = lam/4, 3lam/4 (series, 0); Y_in at L = lam/2, lam (parallel, 0): [0.-0.j 0.-0.j 0.-0.j 0.-0.j]
+== Lecture 32, slide 17 (Examples 1, ink)
+PASS  (a) shorted load, v = c, l = 3 m, parallel resonances f = c(2n+1)/4l [MHz]: [ 25.  75. 125.]
+PASS  (b) open at both ends, l = 10 m, v = 2c/3: f = n c/3l [MHz], n = 1,2,3: [10. 20. 30.]
+PASS      same from the ink's last form n c/(3 l): [10. 20. 30.]
+== Lecture 32, slides 18-19 (Example 2): shorted stub in series with C and R_L
+PASS  unit peaks where Z0 tan(bl) = 1/(wC) [MHz]: [ 23.8116  71.4841 119.2932 167.2984 215.5273 263.9807]
+PASS  |H| at the peaks: [1. 1. 1. 1. 1. 1.]
+PASS  zeros at (2n+1) c/4l = 25, 75, ..., 275 MHz and at DC: [0. 0. 0. 0. 0. 0. 0.]
+PASS  |H| at 100, 200, 300 MHz (the plot ends near 0.69): [0.2997 0.532  0.6859]
+PASS  capacitor reactance 1/(wC) at 25 and 300 MHz [ohm]: [636.6198  53.0516]
+PASS   time stepping at 40 MHz: |V_L/F|: 0.1143
+PASS   time stepping at 100 MHz: |V_L/F|: 0.2997
+PASS   time stepping at 150 MHz: |V_L/F|: 0.4263
+== Lecture 32, slide 20 (Example 3): open stub in parallel with C, that pair in series with R_L
+PASS  Y_par = jwC + jY0 tan(bl), Z_tot = R_L + 1/Y_par at 60 MHz, against a direct combination: (50-54.6425j)
+PASS  with the Example 2 numbers: parallel resonances (Y_par = 0, Z_tot infinite) [MHz]: [47.6358 95.3671]
+PASS   |Y_par| there; Z_tot = R_L where the stub is a short (25, 75 MHz): [0. 0. 0. 0.]
+== Lecture 32, slides 21-22 (Example 4, ink): open line across a 50 ohm resistor and a 2 A source
+PASS  f = w/2pi [MHz], lambda = vp/f [m]: [50.  2.]
+PASS  (c) I_R = 2 A needs Y_in = 0: smallest l = lam/2 = 1 m; I_R there: [1.+0.j 2.+0.j]
+PASS      V+ [V], V(l/2) = 2 V+ cos(b l/2) [V], I(l/2) = 2j Y0 V+ sin(b l/2) [A] (not zero): [-50.+0.j  -0.+0.j   0.-2.j]
+PASS  (d) I_R = 0 needs Z_in = 0: smallest l = lam/4 = 0.5 m; I_R there: [0.5 0. ]
+PASS  (e) I(l/2) = 0 needs sin(b l/2) = 0: smallest l = lam = 2 m (and then I_R = 2 A): [0.+0.j 2.+0.j 2.+0.j]
+PASS  (a),(b): open end, I(0) = 2j Y0 V+ sin(0) = 0 and |Gamma_L| = 1 for every l: [0.-0.j 1.+0.j]
+== Lecture 33, slides 2-8: the two transformers from the phasor waves (random load)
+PASS  half wave: V_in/V_L, I_in/I_L, Z_in/Z_L: [-1.+0.j -1.+0.j  1.-0.j]
+PASS  quarter wave: I_L/(-j V_in/Z0), V_L/(-j I_in Z0), Z_in Z_L/Z0^2, z_in z_L: [1.+0.j 1.+0.j 1.+0.j 1.+0.j]
+PASS  slide 8: at the mid-point V = -j I_in Z0, I = -j V_in/Z0; at the load V = -V_in, I = -I_in: [ 1.-0.j  1.+0.j -1.-0.j -1.-0.j]
+== Lecture 33, slides 9 and 11 (Example 1)
+PASS  ink: Z_in = 50^2/(50(1+j)) = 25(1 - j) [ohm]: (25-25j)
+PASS  V_in = Vg Z_in/(Z_in + Zg) [V]; |V_in|, angle [deg]: [100.    -100.j 141.4214  +0.j -45.      +0.j]
+PASS  I_L = -j V_in/Z0 [A]; |I_L|, angle [deg]; V_L = I_L Z_L [V]: [  -2.      -2.j    2.8284  +0.j -135.      +0.j    0.    -200.j]
+PASS  <P_L> = 1/2 Re{V_L I_L*} [W]; also 1/2 |I_L|^2 R_L; input 1/2 |I_in|^2 Re Z_in with I_in = 4 A: [200.+0.j 200.+0.j 200.+0.j   4.+0.j]
+PASS   chain matrix: Z_in, V_in, V_L, I_L: [ 25. -25.j 100.-100.j   0.-200.j  -2.  -2.j]
+PASS   V_L also = -j I_in Z0: -200j
+PASS   Smith chart (slide 10 is a blank chart): z_L = 1 + j1 and z_in = 0.5 - j0.5 are opposite points, |Gamma| = 0.447: [0.    +0.j 0.4472+0.j]
+== Lecture 33, slide 12 (Example 2, ink)
+PASS  Z(0.5 lam) = Z_L = 100; Z(0.75 lam) = Z0^2/Z(0.5 lam) = 25 [ohm]; general formula at bl = 3pi/2: [100.+0.j  25.+0.j  25.-0.j]
+== Lecture 33, slide 14 (Example 3, ink): a lam/2 line to 50 ohm and a lam/4 line to 100 ohm from one input, V_in = j10 V
+PASS  V_L1 [V], I_L1 [A], <P_L1> [W]: [-0.-10.j  -0. -0.2j  1. +0.j ]
+PASS  I_L2 [A], V_L2 [V], <P_L2> [W]: [ 0.2-0.j 20. +0.j  2. +0.j]
+PASS  Z_in1, Z_in2, Z_in = 50 || 25 [ohm]; total power 1/2 |V_in|^2/Z_in = P1 + P2 [W]: [50.     25.     16.6667  3.    ]
+PASS   tlsim, lam/2 line, 50 ohm: V_L phasor [V]: (-0-10j)
+PASS   tlsim, lam/4 line, 100 ohm: V_L phasor [V]: (20-0j)
+== Lecture 34, slides 2-6: line impedance, generalized reflection coefficient, normalized z and y
+PASS  d = 0.0 lam: V = V+ e^(jbd)(1 + Gamma(d)), I = (V+/Z0) e^(jbd)(1 - Gamma(d)), Z(d) = Z0(1+Gamma)/(1-Gamma) = tan-form: [1.1915e+00+4.097e-01j 1.0100e-02-1.350e-02j 2.3000e+01+7.100e+01j
+ 2.3000e+01+7.100e+01j]
+PASS  d = 0.07 lam: V = V+ e^(jbd)(1 + Gamma(d)), I = (V+/Z0) e^(jbd)(1 - Gamma(d)), Z(d) = Z0(1+Gamma)/(1-Gamma) = tan-form: [1.422800e+00+6.298000e-01j 6.300000e-03-3.800000e-03j
+ 1.227119e+02+1.739727e+02j 1.227119e+02+1.739727e+02j]
+PASS  d = 0.31 lam: V = V+ e^(jbd)(1 + Gamma(d)), I = (V+/Z0) e^(jbd)(1 - Gamma(d)), Z(d) = Z0(1+Gamma)/(1-Gamma) = tan-form: [ 0.3143 +0.415j  -0.0101 +0.0234j 10.074 -17.7472j 10.074 -17.7472j]
+PASS  d = 0.5 lam: V = V+ e^(jbd)(1 + Gamma(d)), I = (V+/Z0) e^(jbd)(1 - Gamma(d)), Z(d) = Z0(1+Gamma)/(1-Gamma) = tan-form: [-1.1915e+00-4.097e-01j -1.0100e-02+1.350e-02j  2.3000e+01+7.100e+01j
+  2.3000e+01+7.100e+01j]
+PASS  Z(0) = Z_L; Gamma(d) = V-(d)/V+(d); |Gamma(d)| = |Gamma_L|; period lam/2: [23.    +71.j      0.2862 -0.6748j  0.733  +0.j      0.1651 +0.7142j]
+PASS  z = (1+Gamma)/(1-Gamma), y = 1/z = (1-Gamma)/(1+Gamma), Gamma = (z-1)/(z+1): [0.1573+0.1425j 0.7024-0.2096j]
+PASS  V(l) = F Z(l)/(Z(l)+Zg) = V+(e^(jbl) + Gamma_L e^(-jbl)): the V+ so found satisfies KVL at the source, F = V(l) + Zg I(l): (5+0j)
+== Lecture 34, slide 7 (example, no ink): Gamma_L of a series RLC load on a 60 ohm line
+PASS  (a) w = 1e8: wL, 1/wC [ohm]; Z_L [ohm]; Gamma_L; resonance 1/sqrt(LC) [rad/s]: [ 1.000e+02+0.j  1.000e+02+0.j  3.000e+01+0.j -3.333e-01+0.j
+  1.000e+08+0.j]
+PASS  (b) w = 2e8: wL, 1/wC [ohm]; Z_L [ohm]; z_L: [200.   +0.j   50.   +0.j   30. +150.j    0.5  +2.5j]
+PASS      Gamma_L = (-30 + j150)/(90 + j150) = (19800 + j18000)/30600; rectangular, magnitude, angle [deg]: [ 0.6471+0.5882j  0.6471+0.5882j  0.8745+0.j     42.2737+0.j    ]
+== Lecture 34, slides 9-10: the chart as a bilinear map, and the five steps on case (b)
+PASS  r >= 0 maps into |Gamma| <= 1 (400 random z): max |Gamma| <= 1; r = 0 maps onto the rim: [1. 1.]
+PASS  circle equations: (Gr - r/(r+1))^2 + Gi^2 = 1/(r+1)^2 and (Gr - 1)^2 + (Gi - 1/x)^2 = 1/x^2: [0.346 0.277]
+PASS  case (b) moved lam/8 toward the generator: |Gamma|, angle [deg], z(lam/8); tan-form: [  0.8745+0.j  -47.7263+0.j    0.4   -2.2j   0.4   -2.2j]
+PASS  admittances at the opposite points: y(0) = 1/z(0), y(lam/8) = 1/z(lam/8): [0.0769-0.3846j 0.08  +0.44j  ]
+PASS   values: y(0), y(lam/8); Z(lam/8) [ohm]: [ 0.0769  -0.3846j  0.08    +0.44j   24.    -132.j    ]
+== Lecture 34, beyond the slides: the course notes' example and this site's driven line
+PASS  notes: z(0) = 1 + j2 -> |Gamma|, angle [deg]; z(lam/8) = 1 - j2; y(lam/8) = 0.2 + j0.4; Z_in = 50 - j100 ohm: [ 0.7071  +0.j  45.      +0.j   1.      -2.j   0.2     +0.4j
+ 50.    -100.j ]
+PASS  figure line-zd: r max = (1+|G|)/(1-|G|) at d = lam/16, r min = 1/r max at d = 5 lam/16: [5.8284+0.j 0.1716-0.j 5.8284+0.j]
+PASS  |Gamma| <= 1 for R >= 0: |Z - Z0| <= |Z + Z0| (random checks): [1.]
+PASS  Gamma_L, Gamma(l), Z(l) [ohm], V(l) [V]: [ 0.3333 +0.j      0.     -0.3333j 40.    -30.j      5.     -1.6667j]
+PASS  V+ = 5 e^(-j45deg) [V]: |V+|, angle; V_L = V+(1 + Gamma_L): |V_L|, angle; <P_L> = |V_L|^2/2R_L [W]; input power [W]: [  5.     -45.       6.6667 -45.       0.2222   0.2222]
+PASS  time form at the load: V(0,t) = 6.667 cos(wt - 45 deg): value at wt = 45 deg: 6.6667
+PASS   tlsim: V_L phasor [V], V(l) phasor [V]: [4.714-4.714j  5.   -1.6667j]
+
+SUMMARY: 110 PASS, 3 SLIP (documented slide slips), 0 FAIL

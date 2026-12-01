@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Numbers and identities on content/0-toolkit/09-midterm-3-summary.md that twins.py does not already print."""
+"""Numbers and identities on content/0-toolkit/09-midterm-3-summary.md that twins.py does not already print; since build 16 the Lectures 1-10 table checked at the end is on content/exams/midterm-1.md."""
 import numpy as np
 pi = np.pi; c = 3e8; mu0 = 4e-7 * pi; eps0 = 1e-9 / (36 * pi); eta0 = 120 * pi
 X, Y, Z = np.eye(3); n = dict(p=0, f=0)
@@ -95,7 +95,7 @@ J = 2.0; eta = 80 * pi
 chk("HW9 #5: <S> per side = eta J^2/8; <Js.E> = -eta J^2/4 [W/m^2]", [eta * J ** 2 / 8, -eta * J ** 2 / 4], [40 * pi, -80 * pi])
 chk("HW8 #1 relations: mu_r eps_r = (c/v)^2, mu_r/eps_r = (eta/eta0)^2 for mu_r = 1.5, eps_r = 6", [(c / (c / 3)) ** 2, (eta0 / 2 / eta0) ** 2], [1.5 * 6, 1.5 / 6])
 chk("HW10 #2: seawater loss tangent at 1 kHz and 1 GHz", [18e9 * 4 / (1e3 * 81), 18e9 * 4 / (1e9 * 81)], [8.889e5, 0.8889], tol=1e-3)
-print("== S9 Lectures 1-10 table")
+print("== Lectures 1-10 table (content/exams/midterm-1.md since build 16)")
 rho, a_, r_in, r_out = 2.0, 0.7, 0.4, 1.3
 chk("uniform sphere: D_r inside = rho r/3 (Q_enc/4 pi r^2); outside from the total charge", [rho * 4 / 3 * pi * r_in ** 3 / (4 * pi * r_in ** 2), rho * 4 / 3 * pi * a_ ** 3 / (4 * pi * r_out ** 2)], [rho * r_in / 3, rho * a_ ** 3 / (3 * r_out ** 2)])
 chk("uniform cylinder: D_r inside = rho r/2; slab from the mid-plane: D_x = rho x (per unit area)", [rho * pi * r_in ** 2 / (2 * pi * r_in), rho * 2 * 0.3 / 2], [rho * r_in / 2, rho * 0.3])

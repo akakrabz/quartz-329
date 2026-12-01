@@ -21,8 +21,9 @@ aliases: ["quarter-wave transformer", "half-wave transformer", "current forcing"
 - Chain the rules for longer lines: $3\lambda/4$ inverts, $\lambda$ repeats.
 
 **Examples.**
-- Notes, Lecture 33: $Z_L = 50+j50\ \Omega$ behind a 50 Ω quarter-wave line looks like $25-j25\ \Omega$. With 100 V at the input, $\tilde I_L = -j2$ A and the load takes 100 W.
-- Notes: 100 Ω behind $0.75\lambda$ of 50 Ω line looks like 25 Ω.
+- Slides, Lecture 33 (Example 1): $Z_L = 50+j50\ \Omega$ behind a 50 Ω quarter-wave line looks like $25-j25\ \Omega$. Driven by 100 V behind $j25\ \Omega$: $\tilde V_{\text{in}} = 100-j100$ V, $\tilde I_L = -2-j2$ A, and the load takes 200 W. (The notes put 100 V directly at the input: $\tilde I_L = -j2$ A, 100 W.)
+- Slides (Example 2) and notes: 100 Ω behind $0.75\lambda$ of 50 Ω line looks like 25 Ω.
+- Slides (Example 3): from one input at $j10$ V, a half-wave line to 50 Ω and a quarter-wave line to 100 Ω take 1 W and 2 W; $Z_{\text{in}} = 50\parallel25 = 16.7\ \Omega$.
 - Matching: a section with $Z_q = \sqrt{Z_0R_L}$ makes a resistive load $R_L$ look like $Z_0$. For 200 Ω on a 50 Ω system, $Z_q = 100\ \Omega$.
 - A quarter-wave shorted stub: $Z_0^2/0 = \infty$, an open circuit ([[concepts/stub-input-impedance|Input impedance of a stub]]).
 
@@ -32,9 +33,9 @@ aliases: ["quarter-wave transformer", "half-wave transformer", "current forcing"
 > - Keep the $-j$: it is a quarter period of delay.
 
 > [!exam] On exams
-> Past papers only: Lectures 31–33 are **not on FA26 Midterm 3** (Lectures 1–30). SP18 Exam 3 #4(b): a resistive load behind a quarter-wave line, in series with a resistor and a source: $Z_{\text{in}}$, then $\tilde V_{\text{in}}$ by a divider. Worked twin: [[exams/e3-steady-state-lines#s2-a-quarter-wave-section-between-source-and-load|S2]].
+> After Midterm 3 in Fall 2026: final-exam material. On past Exam 3 papers: SP18 Exam 3 #4(b): a resistive load behind a quarter-wave line, in series with a resistor and a source: $Z_{\text{in}}$, then $\tilde V_{\text{in}}$ by a divider. Worked twin: [[exams/e3-steady-state-lines#s2-a-quarter-wave-section-between-source-and-load|S2]].
 
-**Where it appears.** [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] (derivation and four examples). The general length is Lecture 34.
+**Where it appears.** [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] (the two proofs, the two challenge questions, three examples; the notes' examples in its closing section). The general length is [[4-transmission-lines/34-line-termination|Lecture 34]].
 
 **Practice.** [[practice/topics#half--and-quarter-wave-transformers|Half- and quarter-wave transformers]] (8 problems) — for example [[practice/33-half-and-quarter-wave-transformers#331-five-inputs|33.1 Five inputs]] (easy), [[practice/33-half-and-quarter-wave-transformers#335-five-quarter-waves-and-a-complex-load|33.5 Five quarter waves and a complex load]] (medium), [[practice/33-half-and-quarter-wave-transformers#337-one-line-at-three-frequencies|33.7 One line at three frequencies]] (hard).
 

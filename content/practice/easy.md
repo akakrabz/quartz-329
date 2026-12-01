@@ -1,6 +1,6 @@
 ---
 title: "Easy problems"
-description: "All 156 easy practice problems for Lectures 2–33, by lecture. Easy = one law or definition and at most two steps; about 2–5 min each."
+description: "All 160 easy practice problems for Lectures 2–34, by lecture. Easy = one law or definition and at most two steps; about 2–5 min each."
 tags: [practice]
 ---
 
@@ -239,7 +239,7 @@ tags: [practice]
 - [[practice/30-multi-line-circuits#304-line-parameters-of-a-splice|30.4 Line parameters of a splice]] — line parameters · line junction
 - [[practice/30-multi-line-circuits#305-the-returning-echo|30.5 The returning echo]] — find the error · line junction
 
-## Lecture 31 · Periodic oscillations in lossless TL circuits
+## Lecture 31 · Oscillations in short and open stubs
 
 - [[practice/31-resonances-of-line-segments#311-the-three-lowest-three-ways|31.1 The three lowest, three ways]] — line resonances
 - [[practice/31-resonances-of-line-segments#312-modes-true-or-false|31.2 Modes, true or false]] — true or false · resonant modes
@@ -253,9 +253,16 @@ tags: [practice]
 - [[practice/32-stubs-and-input-impedance#323-the-stub-that-should-have-blocked|32.3 The stub that should have blocked]] — find the error · stub input impedance
 - [[practice/32-stubs-and-input-impedance#324-a-stub-as-an-inductor|32.4 A stub as an inductor]] — stub input impedance · lumped equivalents
 
-## Lecture 33 · TL circuits with half- and quarter-wave transformers
+## Lecture 33 · Half-wave and quarter-wave transformers
 
 - [[practice/33-half-and-quarter-wave-transformers#331-five-inputs|33.1 Five inputs]] — quarter-wave transformer · half-wave transformer
 - [[practice/33-half-and-quarter-wave-transformers#332-transformer-facts-true-or-false|33.2 Transformer facts, true or false]] — true or false · quarter-wave transformer
 - [[practice/33-half-and-quarter-wave-transformers#333-the-forgotten-divider|33.3 The forgotten divider]] — find the error · current forcing
 - [[practice/33-half-and-quarter-wave-transformers#334-choosing-a-matching-section|33.4 Choosing a matching section]] — quarter-wave transformer · impedance matching
+
+## Lecture 34 · Line termination: line impedance and the generalized reflection coefficient
+
+- [[practice/34-line-impedance-and-reflection-coefficient#341-five-loads|34.1 Five loads]] — load reflection coefficient · normalized impedance
+- [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false|34.2 Gamma along the line, true or false]] — true or false · generalized reflection coefficient · *modelled on SP18 Exam 3 #1(vi)*
+- [[practice/34-line-impedance-and-reflection-coefficient#343-the-rotation-that-went-the-wrong-way|34.3 The rotation that went the wrong way]] — find the error · generalized reflection coefficient
+- [[practice/34-line-impedance-and-reflection-coefficient#344-where-on-the-chart|34.4 Where on the chart]] — multiple choice · Smith chart

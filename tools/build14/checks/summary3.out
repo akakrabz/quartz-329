@@ -59,7 +59,7 @@ PASS resonances l = 100 m, v = 2e8: like ends n v/2l; unlike (2n-1) v/4l [MHz]: 
 PASS HW9 #5: <S> per side = eta J^2/8; <Js.E> = -eta J^2/4 [W/m^2]: [ 125.66371 -251.32741]
 PASS HW8 #1 relations: mu_r eps_r = (c/v)^2, mu_r/eps_r = (eta/eta0)^2 for mu_r = 1.5, eps_r = 6: [9.   0.25]
 PASS HW10 #2: seawater loss tangent at 1 kHz and 1 GHz: [8.88888889e+05 8.88890000e-01]
-== S9 Lectures 1-10 table
+== Lectures 1-10 table (content/exams/midterm-1.md since build 16)
 PASS uniform sphere: D_r inside = rho r/3 (Q_enc/4 pi r^2); outside from the total charge: [0.26667 0.13531]
 PASS uniform cylinder: D_r inside = rho r/2; slab from the mid-plane: D_x = rho x (per unit area): [0.4 0.6]
 PASS coax: C per metre from integrating E vs 2 pi eps/ln(b/a): 0.0

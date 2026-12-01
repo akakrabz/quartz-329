@@ -1,6 +1,6 @@
 ---
 title: "PrairieLearn guide"
-description: "How to use the course's randomized practice questions on pl.vops.ch: signing in, how variants, tries and points work, how to enter answers, the eight assessments and when to use each, and a short note on how to approach each of the 52 questions."
+description: "How to use the course's randomized practice questions on pl.vops.ch: signing in, how variants, tries and points work, how to enter answers, the ten assessments and the exam each belongs to, and a short note on how to approach each of the 62 questions."
 tags: [toolkit, practice, prairielearn]
 aliases: ["PrairieLearn", "PL", "pl.vops.ch", "practice exam"]
 ---
@@ -14,7 +14,7 @@ The site's practice problems are fixed and printed. The PrairieLearn questions a
 
 1. Open [pl.vops.ch](https://pl.vops.ch) and choose **Sign in with Google**.
 2. On the home page, open **ECE 329 Fields and Waves I**, course instance **Fall 2026**. If it isn't listed, use **Add or remove courses** on the home page to enrol. If it isn't there either, the server's owner has to add your account.
-3. The **Assessments** page lists eight sets (§3). Open one, then open a question.
+3. The **Assessments** page lists ten assessments (§3): eight practice sets and two timed practice exams. Open one, then open a question.
 
 ## 2. How a question works
 
@@ -28,22 +28,27 @@ The site's practice problems are fixed and printed. The PrairieLearn questions a
 - **Matching.** Each item on the left has exactly one partner; partners can repeat.
 
 > [!note] Coverage
-> Lectures 1–30: one concept question per lecture (Practice 4, 5, 7) plus the exam-style sets. Lectures 31 onward are not on the server yet; use the site's practice sets.
+> Lectures 1–30: one concept question per lecture (Practice 4, 5, 7) plus the exam-style sets. Lectures 31 onward are not on the server; use the site's practice sets [[practice/31-resonances-of-line-segments|31]], [[practice/32-stubs-and-input-impedance|32]], [[practice/33-half-and-quarter-wave-transformers|33]] and [[practice/34-line-impedance-and-reflection-coefficient|34]].
 
 ## 3. The assessments
 
-| assessment | what is in it | lectures | use it |
+| assessment | what is in it | lectures | belongs to |
 |---|---|---|---|
-| Practice 1 · Exam 1 practice | the five FA26 Exam 1 problem families | 2–10 | review for the final; Exam 1 tools reappear in Midterm 2 |
-| Practice 2 · Dielectrics and lossy capacitors | HW4-style layered and lossy capacitors | 6–10 | as above |
-| Practice 3 · Magnetostatics | Ampère, current sheets, a solenoid, Faraday | 12–15 | **Midterm 2**, first pass |
-| Practice 4 · Concept checks L1–11 | one concept question per lecture | 1–11 | Lecture 11 (Drude) is on Midterm 2 |
-| Practice 5 · Concept checks L12–19 | one concept question per lecture | 12–19 | **Midterm 2**: do all eight |
-| Practice 6 · Midterm 2 exam-style | nine multi-part problems modelled on past Exam 2 papers | 11–19 | **Midterm 2**, untimed |
-| Practice Exam 1 · Midterm 2 practice exam | five problems drawn from pools, **75-minute timer** | 11–19 | **Midterm 2**, timed, last |
-| Practice 7 · Concept checks L20–30 | one question per lecture: power, phasors, lossy media, polarization, reflection, standing waves, lines, bounce diagrams | 20–30 | **Exam 3**: one variant per lecture as each is taught |
+| Practice 1 · Exam 1 practice | randomized versions of the four FA26 Exam 1 problems, and the Lecture 3 flux question | 2–10 | [[exams/midterm-1\|Midterm 1]] |
+| Practice 2 · Dielectrics and lossy capacitors | HW4-style layered and lossy capacitors | 6–10 | [[exams/midterm-1\|Midterm 1]] |
+| Practice 3 · Magnetostatics | Ampère, current sheets, a solenoid, Faraday | 12–15 | [[exams/midterm-2\|Midterm 2]], first pass |
+| Practice 4 · Concept checks L1–11 | one concept question per lecture | 1–11 | [[exams/midterm-1\|Midterm 1]]; the Lecture 11 question (Drude) belongs to Midterm 2 |
+| Practice 5 · Concept checks L12–19 | one concept question per lecture | 12–19 | [[exams/midterm-2\|Midterm 2]] |
+| Practice 6 · Midterm 2 exam-style | nine multi-part problems modelled on past Exam 2 papers | 11–19 | [[exams/midterm-2\|Midterm 2]], untimed |
+| Practice 7 · Concept checks L20–30 | one question per lecture: power, phasors, lossy media, polarization, reflection, standing waves, lines, bounce diagrams | 20–30 | [[exams/midterm-3\|Midterm 3]]; the Lecture 20 question (Poynting's theorem) belongs to Midterm 2 |
+| Practice 8 · Midterm 3 exam-style | ten multi-part problems modelled on the types that recur on past Exam 3 papers; no Smith chart, nothing from Lectures 31–33 | 21–30 | [[exams/midterm-3\|Midterm 3]], untimed |
+| Practice Exam 1 · Midterm 2 practice exam | five problems drawn from pools, **75-minute timer** | 11–19 | [[exams/midterm-2\|Midterm 2]], timed, last |
+| Practice Exam 2 · Midterm 3 practice exam | five problems drawn from pools, **75-minute timer** | 21–30 | [[exams/midterm-3\|Midterm 3]], timed, last |
 
-**The practice exam** is set up like a real exam: one quick-fire set plus one problem from each of four pools (Ampère and the vector potential, Faraday, inductance, waves), with a 75-minute timer. Each question is worth 20 points if your first submission is right, 14 on the second and 8 on the third. You can start a fresh instance (different draws and numbers) as often as you like. Take it with the page closed and a sheet of scrap paper, then compare its draws with the [[0-toolkit/05-midterm-2-summary#11-the-traps-that-cost-the-most-points|traps list]].
+**The two practice exams** are set up like a real exam: one quick-fire set plus one problem from each of four pools, with a 75-minute timer. Each question is worth 20 points if your first submission is right, 14 on the second and 8 on the third. You can start a fresh instance (different draws and numbers) as often as you like. Take one with the page closed and a sheet of scrap paper.
+
+- **Practice Exam 1** (Midterm 2). Pools: Ampère and the vector potential, Faraday, inductance, waves. Afterwards compare its draws with the [[0-toolkit/05-midterm-2-summary#11-the-traps-that-cost-the-most-points|Midterm 2 traps list]].
+- **Practice Exam 2** (Midterm 3). Pools: waves in lossy media, polarization and reflection, line basics and reading a line, bounce diagrams and cascades. The real papers are closed book with no calculator; here a calculator is needed to type decimal answers. Afterwards compare its draws with the [[0-toolkit/09-midterm-3-summary#10-the-traps-that-cost-the-most-points|Midterm 3 traps list]].
 
 ## 4. The questions, and how to approach them
 
@@ -96,7 +101,7 @@ Each note says what the question exercises and the route through it: which law t
 - **Reading a plane-wave pulse** (Lecture 18). Read the direction from the relative sign of the time and position terms, and the speed from the ratio of their coefficients. $\epsilon_r$ follows from the speed. Get $\mathbf{H}$ from $\hat u\times\mathbf{E}/\eta$ with this medium's $\eta$, and find where the peak sits by setting the pulse's argument to its peak value.
 - **A cosine current sheet: parameters, fields, Poynting vector** (Lecture 19). Wave parameters from the medium's speed and the frequency. At the field point, evaluate the sheet's delayed current on that side, then $\mathbf{E}$ and $\mathbf{H}$ with their directions. Take $\mathbf{S} = \mathbf{E}\times\mathbf{H}$ and check that it points away from the sheet.
 
-### Practice 6 · Midterm 2 exam-style (also the practice exam's pools)
+### Practice 6 · Midterm 2 exam-style (also the pools of Practice Exam 1)
 
 - **Quick-fire multiple choice** (Lectures 11–19). Six one-concept items. Work each on paper before looking at the choices, because the wrong choices are the usual slips (a dropped ½, a reversed cross product, the wrong $\epsilon$).
 - **Two current slabs and a sheet** (Lectures 12–13). Superpose three sources: two slabs and a sheet. Outside a slab, it acts like a sheet carrying its total current per unit width; inside, its own contribution changes linearly. Do each source alone, add at the five points, and sketch $H$ against position to check the jumps and slopes.
@@ -107,7 +112,7 @@ Each note says what the question exercises and the route through it: which law t
 - **Inductance and energy of a magnetically filled parallel-plate line** (Lectures 13, 15, 17). The plates are two opposite current sheets, so find $H$ between them and outside. Then $B = \mu H$, the flux through the gap's side cross-section, $L = \Psi/I$, and the energy two ways. Get the magnetization and its surface current from $\mathbf{M} = \chi_m\mathbf{H}$.
 - **A pulse on the move through a dielectric** (Lecture 18). Write the field at any $(z, t)$ by shifting the given snapshot by the distance travelled since $t_0$, in the right direction. Each event is then a lookup in the snapshot. The medium follows from the speed, and $\mathbf{H}$ from $\hat u\times\mathbf{E}/\eta$.
 - **A current-sheet pulse launches two waves** (Lecture 19). Fix the field directions from $\mathbf{J}_s$ and the side you are on. At a given point and time, evaluate the source waveform at the delayed time. Compare the two sides: $\mathbf{E}$ behaves one way across the sheet and $\mathbf{H}$ the other. A probe record is the waveform delayed; a snapshot is the waveform laid out in space.
-- *Pool alternates in the practice exam:* **Mutual inductance and RL** (above, Practice 5) can be drawn in place of the parallel-plate line.
+- *Pool alternates in Practice Exam 1:* **Mutual inductance and RL** (above, Practice 5) can be drawn in place of the parallel-plate line.
 
 ### Practice 7 · Concept checks, Lectures 20–30
 
@@ -123,9 +128,28 @@ Each note says what the question exercises and the route through it: which law t
 - **Pulses: records and snapshots** (Lecture 29). Draw the diagram with the pulse's duration. A snapshot holds every segment started by that instant, reflected pieces reversed in space; where pieces overlap, add them.
 - **Junctions of two lines** (Lecture 30). Find the impedance a wave sees at the junction from each side, then $\Gamma$ and $\tau = 1 + \Gamma$ both ways. Run the diagram across both lines with their own transit times. For the late-time value, treat the lines as wires.
 
-## 5. A way to use it before an exam
+### Practice 8 · Midterm 3 exam-style (also the pools of Practice Exam 2)
 
-1. **Practice 5** first: one variant of each of the eight concept questions, to find your weak lectures.
-2. **Practice 6** untimed: one variant of each problem. Redo the ones you missed with **New variant** until one is right first try.
-3. **Practice Exam 1** last, timed. Afterwards, sort every lost point as the [[0-toolkit/05-midterm-2-summary#13-how-to-study-for-it-exam-monday-october-19|Midterm 2 plan]] describes, and fix the cheapest pile first.
-4. For Exam 3, do **Practice 7**'s question for each lecture right after it is taught, then again before the exam with a new variant.
+- **Midterm 3 quick-fire: six short multiple-choice items** (Lectures 21–30). Six one-concept items drawn from fourteen: a phasor, a loss tangent, a skin depth, a depth of penetration, a polarization, a standing wave, a reflection coefficient, a backward wave on a line, an injection coefficient, a current echo, a steady state, an echo time, a junction, a parallel-plate line. Work each on paper before looking at the choices, because the wrong choices are the usual slips.
+- **A damped wave in a magnetic, conducting medium** (Lectures 21–23). Read the direction, $\alpha$ and $\beta$ from the exponent, then $\lambda$, $v_p$ and $\delta$. Get $\eta$ in polar form from $\gamma\eta = j\omega\mu$, with this medium's $\mu$. For $\tilde{\mathbf{H}}$: divide by $\lvert\eta\rvert$, let it lag by $\tau$, and fix its direction with the right-hand rule. $\langle\mathbf{S}\rangle$ carries the squared envelope and $\cos\tau$. The loss tangent follows from $\tau$; at the new frequency, rescale it before classifying.
+- **Power against depth in a good conductor** (Lectures 22–23). Equal $\alpha$ and $\beta$ mark a good conductor, which fixes $\tau$. Then $\delta = 1/\alpha$, $\lambda$ from $\beta$, $f$ from the good-conductor formula for $\alpha$, and $\lvert\eta\rvert$. The power density falls twice as fast as the field; convert to decibels at the end. The heat in a layer is the power that enters it minus the power that leaves. For the last part, ask how $\delta$ depends on the quantity that changed.
+- **A two-component wave: phasors, power and handedness** (Lectures 21, 24). Convert the sine to a cosine before writing the phasor. Get $\mathbf{H}$ from $\hat u\times\mathbf{E}/\eta$, component by component. The powers of the two components add. Circular needs equal amplitudes and a quarter-cycle phase; the hand follows from which component leads and from the travel direction. A wave given through $\mathbf{H}$ has the polarization of its $\mathbf{E}$.
+- **Working back from a transmitted wave** (Lecture 25). $\beta_1 = \omega/c$ in free space; read $\beta_2$ off the transmitted phasor for $\epsilon_r$ and $\eta_t$. Then $\Gamma$ and $\tau = 1+\Gamma$, with region 1 the side the wave comes from. Divide by $\tau$ for the incident amplitude, multiply by $\Gamma$ for the reflected one. The reflected wave travels back with region 1's $\beta$, and its $\mathbf{H}$ takes the other sign. Check the power split: the reflected and transmitted fractions add to one.
+- **A parallel-plate line: impedance, fields, plate currents and power** (Lecture 27). $Z_0$ from $\eta$ and the geometry, $v$ from the filling. For the pulse: the plate current gives $H$, the travel direction turns $\mathbf{H}$ into $\mathbf{E}$, then $V$ from $E$ and the plate charge from $\mathbf{D}$. Keep three signs apart: which plate, which way its current flows, which way the pulse travels. $V/I$ is $+Z_0$ or $-Z_0$ according to the travel direction. For the sinusoid, the average power follows from the voltage amplitude and $Z_0$.
+- **Reading a line from two pulses seen at a probe** (Lectures 27–29). The first arrival time gives $v$, and $v$ gives $\epsilon_r$. The ratio of the second pulse to the first is $\Gamma_L$, which gives $R_L$. A missing third pulse tells you about the generator; then the first height fixes the launched pulse. At the load, the incident pulse and its echo appear together. With the new $R_g$, redo the injection and follow the echo once more around the line.
+- **Voltage and current bounce diagrams, and the voltage at both ends** (Lectures 28–29). Three coefficients and the one-way delay first. Number the waves; each reflection multiplies the voltage by $\Gamma$ and the current by $-\Gamma$. At an end, add every wave that has arrived there, each together with its reflection. Choose the load-end plot by the size and time of its first step. Check the late-time values against the DC circuit.
+- **A matched source on a shorted or open line: steady state, then a pulse and its echo** (Lectures 28–29). Steady state first: at DC the line is two wires. With a matched generator there are only two waves, the launched one and one echo. A pulse is a step minus a delayed step: superpose the two step responses at each time asked. The current echo has the opposite sign to the voltage echo. For the energy question, ask where the echo can deliver its energy.
+- **Three line sections in cascade: coefficients, timing and the first echoes** (Lectures 28, 30). The injection uses the first section alone. At a junction, the section beyond acts as a load equal to its $Z_0$; keep the subscripts in the order of travel, and take the current coefficients from the voltage ones. Times are sums of one-way delays along the path. An echo's height is the product of every coefficient it met on the way out and back. At the generator end, add the arriving echo and its re-reflection.
+- *Pools in Practice Exam 2:* the quick-fire set, then one of the two lossy-media problems, one of the two-component wave and the transmitted wave, one of the parallel-plate line and the two pulses, and one of the last three (both-ends diagram, matched source, three sections).
+
+## 5. A way to use it for a review
+
+The same three steps for either exam: the concept checks, then the exam-style set untimed, then the timed practice exam.
+
+| step | Midterm 2 | Midterm 3 |
+|---|---|---|
+| 1. One variant of each concept question, to find your weak lectures | Practice 5 | Practice 7 |
+| 2. The exam-style set, untimed: one variant of each problem; redo the ones you missed with **New variant** until one is right first try | Practice 6 | Practice 8 |
+| 3. The timed practice exam, last | Practice Exam 1 | Practice Exam 2 |
+
+Afterwards, sort every lost point the way the past-paper recipe does ([[exams/midterm-2#past-papers|Midterm 2]], [[exams/midterm-3#past-papers|Midterm 3]]) and fix the cheapest pile first. For Midterm 1 there is no timed set: Practice 4 first, then Practice 1 and Practice 2 ([[exams/midterm-1#where-to-practise|Midterm 1 review]]).

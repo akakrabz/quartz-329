@@ -183,7 +183,7 @@ For $f_i = V_0u(t)$ each crossing adds a step, so $V(z,t)$ is a staircase. As $t
 > - Weights 60, 20, −4, −4/3 V; currents 1, $-\tfrac13$, $-\tfrac1{15}$ A. The diagram's regions hold 60, 80, 76 V (slide 16).
 > - Snapshots (slides 17–19): at 0.25 μs, 60 V on $0<z<\ell/4$ and 0 beyond; at 0.75 μs, 60 V up to $3\ell/4$; at 1.5 μs, 60 V on $z<\ell/2$ and 80 V on $\ell/2<z<\ell$, the echo halfway back.
 > - At $z = \ell/4$ (slides 20–21, ink): crossings at 0.25, 1.75, 2.25 μs; $V$ steps 0, 60, 80, 76 V and $I$ steps 0, 1, $\tfrac23$, $\tfrac35$ A. Next: 74.7 V from 3.75 μs.
-> - The in-class method (two inked copies of slide 16): from the point, look back in time up the vertical line and add the arrows crossed. At $z = 0$, $t = 2$ μs three arrows meet: $60+20-4 = 76$ V.
+> - The method in the ink (two inked copies of slide 16): from the point, look back in time up the vertical line and add the arrows crossed. At $z = 0$, $t = 2$ μs three arrows meet: $60+20-4 = 76$ V.
 > - Steady state: 75 V and 0.625 A ([[4-transmission-lines/29-bounce-diagram-examples#4-the-dc-limit|Lecture 29 §4]]).
 >
 > Challenge (slide 22, ink): 30 V behind 20 Ω, $Z_0 = 10\ \Omega$, $T = 1$ μs, a 30 Ω load. $\tau_g = \tfrac13$ gives $V^+ = 10$ V and $\Gamma_L = \tfrac12$, so $V(L, 1.01\ \mu\text{s}) = 10+5 = 15$ V: answer (b).

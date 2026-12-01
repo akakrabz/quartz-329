@@ -121,5 +121,7 @@ The lectures tell the story in order; the **topic pages** are where the content 
 - [[concepts/line-resonances|Resonances of a line segment]] — like ends hold half wavelengths, unlike ends odd quarter wavelengths
 - [[concepts/stub-input-impedance|Input impedance of a stub]] — jZ₀ tan βℓ and −jZ₀ cot βℓ; series and parallel resonance
 - [[concepts/quarter-wave-transformer|Quarter- and half-wave transformers]] — Z_in Z_L = Z₀², current forcing; a half wave repeats the load
+- [[concepts/line-impedance-and-reflection-coefficient|Line impedance and the generalized reflection coefficient]] — Γ(d) = Γ_L e^(−2jβd) turns clockwise toward the generator; Z(d) = Z₀(1 + Γ)/(1 − Γ)
+- [[concepts/smith-chart|Smith chart]] — the Γ plane ruled in r and x: read z or Γ, rotate along the line, opposite point for y
 
 The electrostatic ↔ magnetostatic pairs (Coulomb ↔ Biot–Savart, Gauss ↔ Ampère, $V$ ↔ $\mathbf{A}$, $C$ ↔ $L$, …) are collected in the [[2-magnetostatics/index#the-dictionary-electrostatics--magnetostatics|dictionary]] on the Unit 2 page; the polarization ↔ magnetization pairs are on [[concepts/magnetization|Magnetization M and magnetization current]]. Following the course week by week? Use the [[index#by-lecture|lecture map]] on the home page.

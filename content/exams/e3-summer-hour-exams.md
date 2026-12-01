@@ -4,12 +4,12 @@ description: "The four Summer-session third hour exams (and the 2019 conflict pa
 tags: [exam-3, past-exam]
 ---
 
-*Part of the [[exams/index|Midterm 3 review]] · Summer-session papers by Prof. Kudeki: July 28, 2017 · July 25, 2018 · July 24, 2019 (open book; a conflict version is in the same file) · Summer 2020 (no cover page) · 3 problems each · calculators allowed · **no transmission lines** · files: `Exams/e3/329sum17he3sol.pdf` … `329sum20he3sol.pdf` (solutions written on the papers)*
+*[[exams/index|Exams]] · part of the [[exams/midterm-3|Midterm 3 review]] · Summer-session papers by Prof. Kudeki: July 28, 2017 · July 25, 2018 · July 24, 2019 (open book; a conflict version is in the same file) · Summer 2020 (no cover page) · 3 problems each · calculators allowed · **no transmission lines** · files: `Exams/e3/329sum17he3sol.pdf` … `329sum20he3sol.pdf` (solutions written on the papers)*
 
 > [!recipe] How to use this page
-> These papers are not models of your exam: they allowed calculators, stop at Lecture 25 with no transmission lines, and about a third of each is current-sheet radiation from Lecture 19, which Midterm 2 examined. They are good **untimed drill** for three types that every Exam 3 has: circular-wave phasors, lossy-media classification, and working back from a transmitted wave. The current-sheet problems are background for this exam, worth one pass. Work a problem, check it against the PDF, and use the method here for what you missed. This page does not repeat the keys.
+> These papers are not models of a Spring or Fall Exam 3: they allowed calculators, stop at Lecture 25 with no transmission lines, and about a third of each is current-sheet radiation from Lecture 19, which was in Midterm 2's scope in Fall 2026. They are good **untimed drill** for three types that every Exam 3 has: circular-wave phasors, lossy-media classification, and working back from a transmitted wave. The current-sheet problems belong with the [[exams/midterm-2|Midterm 2]] material and are worth one pass here. Work a problem, check it against the PDF, and use the method here for what you missed. This page does not repeat the keys.
 
-| paper | # | what it is | lectures | on FA26 Midterm 3? ([[exams/index#the-scope\|scope]]) | twin |
+| paper | # | what it is | lectures | in FA26 Midterm 3's scope? ([[exams/midterm-3#scope-by-lecture\|scope]]) | twin |
 |---|---|---|---|---|---|
 | 2017 | 1 | switched-on sine sheet: $\mathbf{E}$, $\mathbf{H}$, $T$, $\lambda$, a record, a snapshot | 18, 19 | background (Midterm 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
 | 2017 | 2a | phasor of a left-circular wave toward $-\hat x$; $\langle\mathbf{S}\rangle$ | 21, 24 | yes | [[practice/24-group-velocity-and-polarization#249-building-a-right-circular-wave\|24.9]] |
@@ -77,7 +77,7 @@ The 2019 conflict paper has the same five types with other axes; its #3b is the 
 
 ## 4. A worked twin: a switched-on sheet in a dielectric
 
-**Asked in** 2017 #1, 2018 #2, 2019 #2, 2020 #2: a sheet $\mathbf{J}_s = u(t)\sin(2\pi ft)$ (or cosine) switched on at $t = 0$ in free space; the fields on one or both sides, $T$, $\lambda$, a record at one place, a snapshot at one time; in 2020 also the power. This is Lecture 19, Midterm 2 material ([[0-toolkit/05-midterm-2-summary#8-plane-waves-and-current-sheets-lectures-1819|Midterm 2 summary §8]]): background for this exam rather than an expected problem. It is worth one pass, because sheets reappear inside polarization problems (HW10 #4) and because records and snapshots of a switched-on sine return on transmission lines ([[practice/29-bounce-diagram-examples#293-a-switched-on-sine|29.3]], [[practice/29-bounce-diagram-examples#299-one-sine-cycle-on-a-mismatched-line|29.9]]).
+**Asked in** 2017 #1, 2018 #2, 2019 #2, 2020 #2: a sheet $\mathbf{J}_s = u(t)\sin(2\pi ft)$ (or cosine) switched on at $t = 0$ in free space; the fields on one or both sides, $T$, $\lambda$, a record at one place, a snapshot at one time; in 2020 also the power. This is Lecture 19, Midterm 2 material ([[0-toolkit/05-midterm-2-summary#8-plane-waves-and-current-sheets-lectures-1819|Midterm 2 summary §8]]): background for an Exam 3 rather than one of its own problem types. It is worth one pass, because sheets reappear inside polarization problems (HW10 #4) and because records and snapshots of a switched-on sine return on transmission lines ([[practice/29-bounce-diagram-examples#293-a-switched-on-sine|29.3]], [[practice/29-bounce-diagram-examples#299-one-sine-cycle-on-a-mismatched-line|29.9]]).
 
 ### Twin: a switched-on sheet in a dielectric
 

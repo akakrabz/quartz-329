@@ -1,0 +1,61 @@
+== 34.1 five loads on 50 ohm
+PASS Gamma_L (a)-(e): [ 0.5+0.j  -1. +0.j   1. +0.j   0. +1.j   0.2-0.4j]
+PASS (d) polar: 1 at 90 deg; (e) polar: |G|, angle [deg]: [  1.       90.        0.44721 -63.43495]
+PASS z_L (a), (d), (e): [3.+0.j 0.+1.j 1.-1.j]
+== 34.2 true or false: 75 ohm line, 25 ohm load
+PASS Gamma_L; (a) |Gamma| at four points: [-0.5  0.5  0.5  0.5  0.5]
+PASS (b) Gamma(lam/4) = +0.5 (not Gamma_L); (c) Gamma(lam/2) = Gamma_L; (e) Gamma(lam/8) = +j0.5: [ 0.5+0.j  -0.5-0.j  -0. +0.5j]
+PASS (d) angle falls toward the generator: angle at d = 0.01 lam minus angle at 0 [deg] (= -7.2): -7.2
+PASS (f) Z(0), Z(lam/4) [ohm] differ: [ 25.+0.j 225.+0.j 225.+0.j]
+== 34.3 find the error: 50 ohm, Z_L = 50 + j50, d = lam/8
+PASS Gamma_L rectangular; |Gamma|, angle [deg]: [ 0.2    +0.4j  0.44721+0.j  63.43495+0.j ]
+PASS student (counter-clockwise): Gamma, angle [deg], z, Z [ohm]: [ -0.4     +0.2j 153.43495 +0.j    0.4     +0.2j  20.     +10.j ]
+PASS correct (clockwise): Gamma, angle [deg], z, Z [ohm]; tangent form: [  0.4     -0.2j -26.56505 +0.j    2.      -1.j  100.     -50.j
+   2.      -1.j ]
+PASS the wrong value is y(lam/8) = 1/z(lam/8), and also z(3 lam/8): [0.4+0.2j 0.4+0.2j]
+== 34.4 multiple choice
+PASS (a) centre is z = 1; (b) resistive loads have Im Gamma = 0; (c) capacitive -> Im Gamma < 0; (e) lam/2 is a full turn: [1. +0.j  0. +0.j  1. +0.j  0.3+0.2j]
+PASS (e) the opposite point is reached after lam/4: (-0.3-0.2j)
+== 34.5 a capacitive load at four distances: 75 ohm, Z_L = 45 - j60
+PASS (a) z_L, Gamma_L, |Gamma|, angle [deg]: [  0.6-0.8j   0. -0.5j   0.5+0.j  -90. +0.j ]
+PASS (b) Gamma at lam/8, lam/4, 3lam/8: [-0.5-0.j  -0. +0.5j  0.5+0.j ]
+PASS     Z there [ohm]; tangent form: [ 25. -0.j  45.+60.j 225. +0.j  25. -0.j  45.+60.j 225. +0.j]
+PASS (c) y(lam/4) = z_L; Y(lam/4) [mS]: [0.6 -0.8j     8. -10.66667j]
+PASS (d) purely resistive first at lam/8: 25 ohm = Z0 (1-|G|)/(1+|G|); 225 = Z0 (1+|G|)/(1-|G|); product = Z0^2: [  25.  225. 5625.]
+== 34.6 the load from the input: 100 ohm line, l = 5 lam/8, Z_in = 80 + j60
+PASS (a) z_in, Gamma_in, |Gamma|, angle [deg]: [ 0.8    +0.6j      0.     +0.33333j  0.33333+0.j      90.     +0.j     ]
+PASS (b) 2 beta l [deg] and what is left after a full turn: [450.  90.]
+PASS (c) Gamma_L, z_L, Z_L [ohm]: [-0.33333+0.j  0.5    +0.j 50.     +0.j]
+PASS (d) y_L, its Gamma-plane point, Y_L [mS]: [ 2.     -0.j  0.33333-0.j 20.     -0.j]
+PASS (e) forward check: Gamma(5 lam/8) from Gamma_L; tangent form of z_in: [0. +0.33333j 0.8+0.6j    ]
+PASS (f) one more lam/8 (l = 3 lam/4): Gamma, Z_in [ohm] = Z0^2/Z_L: [  0.33333+0.j 200.     +0.j 200.     +0.j]
+== 34.7 a driven line: 20 V behind 10 + j30 ohm, 50 ohm line, 0.75 m at 100 MHz (v = 2e8), 25 ohm load
+PASS (a) lambda [m], l/lambda, beta l [deg], 2 beta l [deg]: [  2.      0.375 135.    270.   ]
+PASS (b) Gamma_L, Gamma(l), |Gamma(l)|, angle [deg]: [ -0.33333+0.j        0.     -0.33333j   0.33333+0.j
+ -90.     +0.j     ]
+PASS (c) z(l), Z(l) [ohm]; tangent form: [ 0.8 -0.6j 40. -30.j  40. -30.j ]
+PASS (d) I(l) [A], V(l) [V], |V(l)|, angle [deg]: [  0.4    +0.j  16.    -12.j  20.     +0.j -36.8699 +0.j]
+PASS (e) V+ [V], |V+|, angle [deg]: [ -16.97056-8.48528j   18.97367+0.j      -153.43495+0.j     ]
+PASS (f) V_L [V], |V_L|, angle [deg]; I_L [A], |I_L|; V_L/I_L [ohm]: [ -11.31371-5.65685j   12.64911+0.j      -153.43495+0.j
+   -0.45255-0.22627j    0.50596+0.j        25.     -0.j     ]
+PASS     surds: |V+| = 6 sqrt(10), |V_L| = 4 sqrt(10): [18.97367 12.64911]
+PASS (g) P_L = |V_L|^2/2R_L [W]; P_in = 1/2 |I(l)|^2 Re Z(l) [W]; 1/2 Re{V(l) I(l)*}; available |Vg|^2/8Rg [W]: [3.2 3.2 3.2 5. ]
+PASS     KVL at the source: V(l) + Zg I(l) = Vg: (20-0j)
+PASS     V_L(t) = 12.65 cos(wt - 153.4 deg): at wt = 153.435 deg it equals |V_L|: 12.64911
+== 34.8 a series RLC load at three frequencies: Z0 = 50, R = 50, L = 0.5 uH, C = 50 pF
+PASS resonance 1/sqrt(LC) [rad/s]: 200000000.0
+PASS (a) wL, 1/wC [ohm] at 1e8, 2e8, 4e8: [ 50. 200. 100. 100. 200.  50.]
+PASS     Z_load [ohm]: [50.-150.j 50.  +0.j 50.+150.j]
+PASS     Gamma_L: [0.69231-0.46154j 0.     +0.j      0.69231+0.46154j]
+PASS     decimals and polar: 0.692 -+ j0.462, |G| = 0.832, angle -+33.69 deg: [  0.69231-0.46154j   0.83205+0.j      -33.69007+0.j
+   0.69231+0.46154j   0.83205+0.j       33.69007+0.j     ]
+PASS (b) reflected power fraction |Gamma|^2 at the three frequencies: [0.69231 0.      0.69231]
+PASS     9/13 as a decimal; transmitted fraction: [0.69231 0.30769]
+PASS (c) at 4e8, d = lam/8: Gamma, |G|, angle [deg], z, Z [ohm], y: [  0.46154 -0.69231j   0.83205 +0.j      -56.30993 +0.j
+   0.4     -1.8j      20.     -90.j        0.11765 +0.52941j]
+PASS     tangent form of z(lam/8) for z_L = 1 + j3: (0.4-1.8j)
+PASS (d) f [MHz], lambda [m], lam/8 [m] at 4e8 rad/s with v = 2e8 m/s: [63.66198  3.14159  0.3927 ]
+PASS (e) first purely resistive point: d/lambda, d [m], z, Z [ohm]: [4.6790000e-02+0.j 1.4700000e-01+0.j 1.0908330e+01+0.j 5.4541635e+02+0.j]
+PASS     = (1+|G|)/(1-|G|) with |G| = 3/sqrt(13): 10.90833
+
+SUMMARY: 46 PASS, 0 FAIL

@@ -1,14 +1,14 @@
 ---
 title: "Midterm 3 — equation summary"
-description: "Midterm 3 on one page, mostly equations. Expect mostly the material since Midterm 2, Lectures 21–30: phasors and average power, damped waves and the two regimes, polarization, reflection and standing waves, transmission lines and bounce diagrams, with the sign rules, the traps, the earlier tools these problems use, what to put on the index card, what Homeworks 8–10 drilled, a plan for the days left and a practice list. (Announced scope: Lectures 1–30, Homeworks 1–11, no Smith chart.)"
+description: "Midterm 3 on one page, mostly equations: Lectures 21–30, the material since Midterm 2. Phasors and average power, damped waves and the two regimes, polarization, reflection and standing waves, transmission lines and bounce diagrams, with the sign rules, the traps, the earlier tools these problems use, the index-card short list, what Homeworks 8–11 drilled, a review sequence and a practice list. (Fall 2026: held November 16; announced scope Lectures 1–30, Homeworks 1–11, no Smith chart.)"
 tags: [toolkit, exam-3]
 aliases: ["Midterm 3 summary", "Exam 3 summary", "Exam 3 formula sheet"]
 ---
 
-*Midterm 3, Monday, November 16: **expect mostly Lectures 21–30**, the material since Midterm 2. The announcement says the exam covers Lectures 1–30 and Homeworks 1–11, with no Smith chart; the earlier lectures are the background these problems rely on ([[exams/index#what-the-announcement-says|what it says, and what to expect]]). One 4″×6″ card, closed book, no calculators. Here: the equations of Lectures 21–30 (§1–8), the earlier tools they use (§9), the traps (§10), the index card (§11), the homeworks (§12), a plan for the days left (§13) and a practice list (§14). The past papers and problem types are on the [[exams/index|Midterm 3 review]] page. Each section links to the page that derives it; this page only collects.*
+*The equation summary of the [[exams/midterm-3|Midterm 3 review]] · Midterm 3 was held on November 16, 2026, and this page was written for it as **mostly Lectures 21–30**, the material since Midterm 2. The announcement gave Lectures 1–30 and Homeworks 1–11, with no Smith chart; the earlier lectures are the background these problems rely on ([[exams/midterm-3#what-it-covered|what was announced, and what was expected]]). The rules were one 4″×6″ card, closed book, no calculators. Here: the equations of Lectures 21–30 (§1–8), the earlier tools they use (§9), the traps (§10), the index-card short list (§11), the homeworks (§12), a review sequence (§13) and a practice list (§14). The past papers and the problem types are on the review page. Each section links to the page that derives it; this page only collects.*
 
 > [!recipe] How to use this page
-> Read a section, close the page, and rewrite its equations from memory on scrap paper. Then check. What you could not write is your study list, and the best of it goes on your index card. Every equation here has a sign or direction rule beside it; the rule is the part that costs points.
+> Read a section, close the page, and rewrite its equations from memory on scrap paper. Then check. What you could not write is your study list. Every equation here has a sign or direction rule beside it; the rule is the part that costs points.
 
 ## 1. The whole picture
 
@@ -88,7 +88,7 @@ Compare $\sigma/\omega\epsilon$ with 1 **at the frequency given**:
 - **Good conductor:** $\epsilon$ drops out of every formula; the wave dies within one wavelength ($\lambda = 2\pi\delta$); $v_p = \omega\delta$ depends on frequency.
 - **Decay:** the field falls as $e^{-z/\delta}$, the power as $e^{-2z/\delta}$. After one $\delta$: 37 % of the field, 13.5 % of the power. In decibels, $8.686\,\alpha$ dB per metre for field and power alike.
 - **No-calculator loss tangent:** $\dfrac{\sigma}{\omega\epsilon} = \dfrac{18\times10^9\,\sigma}{f\,\epsilon_r}$. Seawater ($\sigma = 4$ S/m, $\epsilon_r = 81$) crosses 1 at 889 MHz; at 1 kHz it is a good conductor with $\delta = 25/\pi\approx8$ m and $\lambda = 50$ m. Copper at 60 Hz: $\delta\approx8.5$ mm.
-- SP17–SP19 printed this table on the exam; FA23 did not. Put it on your card.
+- SP17–SP19 printed this table on the exam; FA23 did not. The printed Midterm 3 formula page in the course folder has it too, with a perfect-conductor row ([[exams/midterm-3#equation-summary|what that page prints]]).
 
 ## 5. Polarization and group velocity (Lecture 24)
 
@@ -224,23 +224,7 @@ Lecture 21–30 problems are built with a handful of tools from before Midterm 2
 
 If one of these feels shaky, read the linked lecture's key box and do one problem: [[practice/18-wave-equation-and-plane-waves#189-triangle-pulse-in-a-magnetic-medium|18.9]] (pulse, partner field), [[practice/19-radiation-from-current-sheets#198-a-cosine-current-in-a-dielectric|19.8]] (cosine sheet), [[practice/20-poynting-theorem-and-power#202-joule-heating-at-a-point|20.2]] ($\mathbf{J}\cdot\mathbf{E}$), [[practice/16-charge-conservation-and-displacement-current#1612-four-conditions-at-a-tilted-interface|16.12]] (all four boundary conditions).
 
-**Formally in scope: everything from Lectures 1–20.** The announcement says the exam covers Lectures 1–30, so nothing earlier is excluded. The expectation, yours and the past papers', is that it shows up as background like the table above, not as separate problems ([[exams/index#what-the-announcement-says|what to expect]]). If you want a fuller refresh: the [[0-toolkit/05-midterm-2-summary|Midterm 2 summary]] has Lectures 11–20 on one page, and the box below has Lectures 1–10.
-
-> [!note]- Lectures 1–10 on one screen (secondary)
-> | tool | equations | lecture |
-> |---|---|---|
-> | Coulomb, superposition | $\mathbf{E} = \dfrac{Q}{4\pi\epsilon_0R^2}\hat R$, $\hat R$ from the charge to the field point; fields add as vectors | [[1-electrostatics/02-coulombs-law-superposition-and-gauss\|L2]] |
-> | Gauss's law | $\oint_S\mathbf{D}\cdot d\mathbf{S} = Q_{\text{enc}}$; point $D_r = \dfrac{Q}{4\pi r^2}$; line $D_r = \dfrac{\rho_l}{2\pi r}$; sheet $D = \dfrac{\rho_s}{2}$ on each side | [[1-electrostatics/03-gauss-law-at-work\|L3]] |
-> | … inside uniform charge | slab (from the mid-plane) $D_x = \rho x$; cylinder $D_r = \dfrac{\rho r}{2}$; sphere $D_r = \dfrac{\rho r}{3}$; outside, use the total charge | [[1-electrostatics/03-gauss-law-at-work\|L3]] |
-> | divergence and curl | $\rho = \nabla\cdot\mathbf{D}$; a static $\mathbf{E}$ must have $\nabla\times\mathbf{E} = 0$ | [[1-electrostatics/04-divergence-and-curl\|L4]] |
-> | potential | $V(b)-V(a) = -\displaystyle\int_a^b\mathbf{E}\cdot d\mathbf{l}$; $\mathbf{E} = -\nabla V$; point charge $V = \dfrac{Q}{4\pi\epsilon_0R}$ | [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential\|L5]] |
-> | Poisson, Laplace | $\nabla^2V = -\rho/\epsilon$; with no charge: $V$ linear between plates, $\propto\ln r$ in a coax, $\propto1/r$ between spheres | [[1-electrostatics/07-poisson-and-laplace\|L7]] |
-> | conductors | static: $\mathbf{E} = 0$ inside, one potential; $\mathbf{J} = \sigma\mathbf{E}$; relaxation $\rho = \rho_0e^{-\sigma t/\epsilon}$ | [[1-electrostatics/08-conductors-dielectrics-and-polarization\|L8]] |
-> | dielectrics | $\mathbf{P} = \epsilon_0\chi_e\mathbf{E}$; $\mathbf{D} = \epsilon_0\mathbf{E}+\mathbf{P} = \epsilon\mathbf{E}$; $\rho_b = -\nabla\cdot\mathbf{P}$; $\rho_{sb} = \mathbf{P}\cdot\hat n_{\text{out}}$ | [[1-electrostatics/08-conductors-dielectrics-and-polarization\|L8]], [[1-electrostatics/09-static-fields-in-dielectric-media\|L9]] |
-> | capacitance | $C = Q/V$; plates $\dfrac{\epsilon A}{d}$; coax $\dfrac{2\pi\epsilon\ell}{\ln(b/a)}$; spheres $\dfrac{4\pi\epsilon ab}{b-a}$ | [[1-electrostatics/10-capacitance-and-conductance\|L10]] |
-> | conductance, energy | $G = \dfrac\sigma\epsilon C$; $RC = \dfrac\epsilon\sigma$; $W = \tfrac12CV^2 = \displaystyle\int\tfrac12\epsilon E^2\,dV$ | [[1-electrostatics/10-capacitance-and-conductance\|L10]] |
->
-> The four problems of your Exam 1 have worked twins: [[problems/curl-potential-and-charge-from-a-field|a field given by a formula]] · [[problems/charged-slab-with-a-power-law-profile|a non-uniform charged slab]] · [[problems/fields-across-a-dielectric-interface|a dielectric interface]] · [[problems/two-layer-coaxial-capacitor|a two-layer coaxial capacitor]].
+**Formally in scope: everything from Lectures 1–20.** The announcement gave Lectures 1–30, so nothing earlier was excluded. The expectation, the student's and the past papers', was that it would show up as background like the table above, not as separate problems ([[exams/midterm-3#what-it-covered|what was expected]]). For a fuller refresh: the [[0-toolkit/05-midterm-2-summary|Midterm 2 summary]] has Lectures 11–20 on one page, and the [[exams/midterm-1#equation-summary|Midterm 1 review]] has Lectures 1–10 on one screen, with a worked twin of each FA26 Exam 1 problem.
 
 ## 10. The traps that cost the most points
 
@@ -267,9 +251,9 @@ If one of these feels shaky, read the linked lecture's key box and do one proble
 > - **Speed from an expression is a ratio of coefficients:** $\cos(\omega t-\beta z)$ moves at $\omega/\beta$, not at $\beta$.
 > - **A snapshot of a forward wave is its time record mirrored:** what left first is farthest along.
 
-## 11. What to put on the index card
+## 11. The index card: a short list
 
-One 4″×6″ card. Whether a formula page is also handed out is not stated, so the card should stand alone. Write it yourself: making it is a review session. Build it around Lectures 21–30, in order of value per square centimetre:
+Midterm 3 allowed one 4″×6″ card, and the announcement did not say whether a formula page would be handed out, so the card had to stand alone. This is what earned a place on it, built around Lectures 21–30, in order of value per square centimetre. It doubles as the shortest summary of those lectures, and writing such a card by hand is a review session in itself.
 
 1. **The regime table of §4** (six rows, three columns). It was printed on some past third exams and not on others.
 2. $\gamma\eta = j\omega\mu$, $\ \gamma/\eta = \sigma+j\omega\epsilon$, $\ \sigma/\omega\epsilon = \tan2\tau$, $\ \langle S\rangle = \dfrac{\lvert E_0\rvert^2}{2\lvert\eta\rvert}e^{-2\alpha z}\cos\tau$.
@@ -285,15 +269,15 @@ One 4″×6″ card. Whether a formula page is also handed out is not stated, so
 9. The four boundary conditions with "$\hat n$ from 2 into 1"; at a perfect conductor $\rho_s = \hat n\cdot\mathbf{D}$, $\mathbf{J}_s = \hat n\times\mathbf{H}$.
 10. $\mathcal{C} = \epsilon W/d$, $\mathcal{L} = \mu d/W$, $\mathcal{L}\mathcal{C} = \mu\epsilon$.
 
-Leave off what you can rebuild in ten seconds ($\lambda = 2\pi/\beta$, $v_p = \omega/\beta$) and the [[0-toolkit/04-errata-in-the-course-materials|known slips in the course materials]]. If you still have room and want insurance on the earlier units, the Maxwell table from your Midterm 2 card is the densest thing to add.
+Left off: what can be rebuilt in ten seconds ($\lambda = 2\pi/\beta$, $v_p = \omega/\beta$) and the [[0-toolkit/04-errata-in-the-course-materials|known slips in the course materials]]. For insurance on the earlier units, the densest thing to add is the Maxwell table of the [[0-toolkit/05-midterm-2-summary#1-the-whole-picture-maxwells-equations|Midterm 2 summary, §1]].
 
 ## 12. What the homeworks drilled
 
-The announcement says the problems will be like "past exams or questions from HWs". The homeworks since Midterm 2 are HW8–HW11, and they are the ones to redo. Exams reuse the homework's *moves*, not its numbers: redo a problem on blank paper before looking at your old answer.
+The announcement said the problems would be like "past exams or questions from HWs". The homeworks since Midterm 2 are HW8–HW11. Exams reuse the homework's *moves*, not its numbers: redo a problem on blank paper before looking at your old answer.
 
 - **HW8–HW10:** problem by problem in the table below. HW10's official solutions are not in the course folder, so its rows give the method only.
-- **HW11:** in scope, but not in the course folder yet, so it is **not mapped here**. By the weekly pattern it is on transmission lines; the [[practice/28-bounce-diagrams|Lecture 28]], [[practice/29-bounce-diagram-examples|29]] and [[practice/30-multi-line-circuits|30]] practice sets are the closest practice.
-- **HW1–HW7** are named by the announcement too. They are background here: HW5–HW7 are mapped problem by problem in the [[0-toolkit/05-midterm-2-summary#12-what-homeworks-57-drilled|Midterm 2 summary, §12]], and HW1–HW4 by set in the folded box at the end of this section.
+- **HW11** (due November 12) reached the course folder after this page was written. It is mapped by set, from its statement only: reflection and transmission at a dielectric interface, with the power fractions (#1, #2); a wave on a perfect conductor and the surface current it drives (#3); $\mathcal{L}$, $\mathcal{C}$, $Z_0$ and $v$ of a coax, and the wire spacing of a twin lead for a given $Z_0$ (#4, #5); a cosine wave put through the telegrapher's equations (#6); an impulse bounce diagram, the step response built from it, and the steady state (#7). Read: [[3-maxwell-and-waves/25-wave-reflection-and-transmission|Lecture 25]], [[3-maxwell-and-waves/26-standing-waves-and-radiation-pressure|26]], [[4-transmission-lines/27-guided-tem-waves-on-transmission-lines|27]], [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|28]]. Practise: [[practice/25-reflection-and-transmission#251-four-interfaces|25.1]], [[practice/25-reflection-and-transmission#2512-identifying-a-material|25.12]], [[practice/26-standing-waves-and-radiation-pressure#261-nodes-in-front-of-a-mirror|26.1]], [[practice/27-transmission-line-basics#271-strip-line-parameters|27.1]], [[practice/27-transmission-line-basics#272-telegraphers-equations-true-or-false|27.2]], [[practice/28-bounce-diagrams#2811-impulse-response-at-a-third-point|28.11]].
+- **HW1–HW7** were named by the announcement too. They are background here: HW5–HW7 are mapped problem by problem in the [[0-toolkit/05-midterm-2-summary#12-what-homeworks-57-drilled|Midterm 2 summary, §12]], and HW1–HW4 by set on the [[exams/midterm-1#where-to-practise|Midterm 1 review]].
 
 | problem | what it asked | the method | read · practise |
 |---|---|---|---|
@@ -311,47 +295,37 @@ The announcement says the problems will be like "past exams or questions from HW
 | HW10 #3 | five waves given through $\mathbf{E}$ or $\mathbf{H}$: both phasors, and the polarization | sines to cosines; the other field by $\hat u\times$; then the table of §5 and the handedness rule | [[3-maxwell-and-waves/24-signal-transmission-and-circular-polarization\|Lecture 24]] · [[practice/24-group-velocity-and-polarization#243-name-four-polarizations\|24.3]], [[practice/24-group-velocity-and-polarization#248-starting-from-h\|24.8]] |
 | HW10 #4 | two sheets a quarter wavelength apart with a free phase: the phase for right circular, left circular and linear; $\langle\mathbf{S}\rangle$ for circular and for linear | write each sheet's wave in the region beyond both; the farther sheet's wave has travelled $\lambda/4$ more, a factor $e^{-j\pi/2} = -j$; then §5; circular carries twice the linear power for the same peak field | [[problems/two-sheets-a-quarter-wave-apart\|worked problem]] · [[practice/21-phasors-and-monochromatic-waves#2110-two-sheets-two-current-directions\|21.10]], [[practice/24-group-velocity-and-polarization#2412-an-elliptically-rotating-sheet-current\|24.12]] |
 
-> [!note]- Homeworks 1–4 by set (background)
-> | set | what it drilled | read · practise |
-> |---|---|---|
-> | HW1 | vector algebra; force and field of point charges; fields deduced from measured forces; the flux of a current density through the faces of a cube; charge and current densities of a plasma | [[1-electrostatics/01-fields-forces-and-the-maxwell-roadmap\|L1]], [[1-electrostatics/02-coulombs-law-superposition-and-gauss\|L2]] · [[practice/02-coulombs-law-superposition-and-gauss#21-coulomb-force-as-a-vector\|2.1]], [[practice/02-coulombs-law-superposition-and-gauss#22-where-the-field-vanishes\|2.2]], [[practice/02-coulombs-law-superposition-and-gauss#23-charge-at-a-cube-corner\|2.3]] |
-> | HW2 | a charge moving in a field; Gauss's law for sheets, slabs and a charged cylinder; two unknown charges from the field they make; sketching and computing divergence and curl; $\mathbf{E}$, its curl and its divergence from a potential | [[1-electrostatics/02-coulombs-law-superposition-and-gauss\|L2]]–[[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential\|L5]] · [[practice/02-coulombs-law-superposition-and-gauss#212-two-charges-one-given-field\|2.12]], [[practice/03-gauss-law-at-work#31-two-sheets-of-charge\|3.1]], [[practice/03-gauss-law-at-work#39-two-slabs-and-a-sheet\|3.9]], [[practice/04-divergence-and-curl#41-faucet-or-whirlpool\|4.1]], [[practice/05-electrostatic-potential#54-field-from-a-potential\|5.4]] |
-> | HW3 | the vacuum diode (Poisson's equation); $\nabla\cdot\mathbf{E}$ from a potential; circulation of two fields around a triangle; $\mathbf{D}$ from sheet charges written with $\delta$ functions; a charged metal sphere | [[1-electrostatics/04-divergence-and-curl\|L4]]–[[1-electrostatics/08-conductors-dielectrics-and-polarization\|L8]] · [[practice/07-poisson-and-laplace#710-space-charge-limited-vacuum-diode\|7.10]], [[practice/05-electrostatic-potential#56-two-fields-three-paths\|5.6]], [[practice/03-gauss-law-at-work#34-charges-written-with-delta-functions\|3.4]], [[practice/04-divergence-and-curl#410-charge-layers-from-a-piecewise-d\|4.10]] |
-> | HW4 | charged parallel plates; plates with a charged sheet between them; two dielectric slabs between plates; the discharge of a lossy capacitor; a slab slid between charged plates; a coax with layered materials | [[1-electrostatics/06-circulation-and-boundary-conditions\|L6]]–[[1-electrostatics/10-capacitance-and-conductance\|L10]] · [[practice/07-poisson-and-laplace#78-plates-and-a-charged-sheet\|7.8]], [[practice/10-capacitance-and-conductance#106-two-layers-between-charged-plates\|10.6]], [[practice/10-capacitance-and-conductance#107-one-slab-two-placements\|10.7]], [[practice/10-capacitance-and-conductance#1011-two-lossy-layers-in-series\|10.11]], [[problems/two-layer-coaxial-capacitor\|worked problem]] |
+## 13. A review sequence
 
-## 13. The days left: a plan
+The order this page proposed for the last days before the exam, kept as a sequence without its dates. Most of the time goes to Lectures 21–30, to Homeworks 8–11 and to past Exam 3 papers worked timed. One short block refreshes the earlier tools of §9.
 
-Most of the time goes to Lectures 21–30, to Homeworks 8–10 (and 11 when you have it back) and to past Exam 3 papers worked timed. One short slot refreshes the earlier tools of §9.
-
-> [!tip] Wednesday to Monday
-> Short weekday blocks, two timed papers at the weekend. If a block runs over, stop: the next day's block matters more than finishing this one.
+> [!recipe] Five blocks
+> Three short blocks, then two timed papers. If a block runs over, stop: the next block matters more than finishing this one.
 >
-> **Wednesday, November 11 (about 90 min): where do I stand, and lossy media.**
+> **Block 1 (about 90 min): where do I stand, and lossy media.**
 > 1. *20 min.* Read §1–4, close the page, write the regime table and the equations of §3 from memory. Mark what was missing.
 > 2. *70 min.* [[practice/22-damped-waves-in-conducting-media#223-reading-a-damped-wave|22.3]] (easy), then [[practice/22-damped-waves-in-conducting-media#229-decoding-a-wave-toward-minus-y|22.9]] (modelled on a past paper's 27-point decode problem), then [[practice/23-imperfect-dielectrics-and-good-conductors#235-power-against-depth-in-seawater|23.5]] and [[practice/23-imperfect-dielectrics-and-good-conductors#236-wavelength-and-depth-measured-underground|23.6]].
 >
-> **Thursday, November 12 (about 90 min): polarization and reflection.**
+> **Block 2 (about 90 min): polarization and reflection.**
 > 3. [[practice/24-group-velocity-and-polarization#243-name-four-polarizations|24.3]], [[practice/24-group-velocity-and-polarization#244-true-or-false-on-one-wave|24.4]], then [[practice/24-group-velocity-and-polarization#2410-a-wave-with-a-free-phase|24.10]] (a past paper's 18-point problem).
-> 4. [[practice/25-reflection-and-transmission#251-four-interfaces|25.1]], [[practice/25-reflection-and-transmission#259-out-of-the-glass|25.9]] (work back from the transmitted wave), [[practice/26-standing-waves-and-radiation-pressure#262-standing-waves-true-or-false|26.2]]. If Homework 11 is due tonight, finishing it carefully counts as Friday's first step.
+> 4. [[practice/25-reflection-and-transmission#251-four-interfaces|25.1]], [[practice/25-reflection-and-transmission#259-out-of-the-glass|25.9]] (work back from the transmitted wave), [[practice/26-standing-waves-and-radiation-pressure#262-standing-waves-true-or-false|26.2]].
 >
-> **Friday, November 13 (about 2 h): bounce diagrams.**
+> **Block 3 (about 2 h): bounce diagrams.**
 > 5. Read the recipe in §8, then [[practice/28-bounce-diagrams#281-three-coefficients|28.1]], [[practice/28-bounce-diagrams#289-voltage-and-current-diagrams|28.9]], [[practice/29-bounce-diagram-examples#296-both-ends-of-a-short-line|29.6]], [[practice/29-bounce-diagram-examples#298-one-pulse-and-nothing-else|29.8]].
 > 6. [[practice/30-multi-line-circuits#301-coefficients-both-ways|30.1]] and [[practice/30-multi-line-circuits#308-three-sections-and-the-first-echoes|30.8]], then the slide examples of [[4-transmission-lines/30-multi-line-circuits|Lecture 30]]: cover the answers and rebuild the three-line cascade and the reflectometry problem.
 >
-> **Saturday, November 14: first timed paper, and the homeworks.**
-> 7. *Morning.* **SP18 Exam 3** from the blank copy, skipping #1(vi), (viii)–(x) and #4 (Lectures 31–34, not on your exam): about 50 minutes, no calculator, a draft of your card. Grade it with the [[exams/e3-sp18|SP18 guide]] open.
-> 8. *Afternoon.* For each part you missed, its method and its twin. Then redo, on blank paper, the HW8–HW10 problems you lost points on (§12), and HW11's.
-> 9. *Late afternoon (30–40 min): the earlier tools.* Read the table in §9 and do two of its four problems. This is the only block on pre-Midterm 2 material; it is enough unless the table surprises you.
-> 10. *Evening.* Write the real index card (§11).
+> **Block 4: a first timed paper, and the homeworks.**
+> 7. **SP18 Exam 3** from the blank copy, its Lecture 21–30 part (everything except #1(vi), (viii)–(x) and #4): about 50 minutes, no calculator, one 4″×6″ card. Grade it with the [[exams/e3-sp18|SP18 guide]] open.
+> 8. For each part you missed, its method and its twin. Then redo, on blank paper, the HW8–HW11 problems you lost points on (§12).
+> 9. *30–40 min: the earlier tools.* Read the table in §9 and do two of its four problems. This is the only block on pre-Midterm 2 material; it is enough unless the table surprises you.
+> 10. Write the card (§11).
 >
-> **Sunday, November 15: second timed paper, then stop.**
-> 11. *Morning.* **FA23 Exam 3**, #1–#6 ([[exams/e3-fa23|guide]]), covering the written answers, using the card you made.
-> 12. *Afternoon.* Fix what you missed. If energy is left: SP19 #1, #2 and #4 ([[exams/e3-sp19|guide]]).
-> 13. *Evening, light.* Reread §10 and your card. Stop by 11 pm; sleep is worth more than a third paper.
->
-> **Monday, November 16 (45 min at most before the exam).** Write the card's contents from memory once, redo two problems you got wrong. Nothing new.
+> **Block 5: a second timed paper.**
+> 11. **FA23 Exam 3**, #1–#6 ([[exams/e3-fa23|guide]]), covering the written answers, with the card.
+> 12. Fix what you missed. With time left: SP19 #1, #2 and #4 ([[exams/e3-sp19|guide]]), or the timed Midterm 3 practice exam on [pl.vops.ch](https://pl.vops.ch) (Practice Exam 2 in the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]).
+> 13. Last, and light: reread §10 and the card, write the card's contents from memory once, and redo two problems you got wrong. Nothing new.
 
-If you have less time than this, keep steps 1, 5, 7 and 8. On the past third exams on hand, bounce diagrams are 25 to 54 points and the damped-wave decode was a 25- or 27-point problem on two of the four. Both are procedures: they reward practice more than anything else here.
+The short version is steps 1, 5, 7 and 8. On the past third exams on hand, bounce diagrams are 25 to 54 points and the damped-wave decode was a 25- or 27-point problem on two of the four. Both are procedures: they reward practice more than anything else here.
 
 ## 14. The practice list
 
@@ -371,10 +345,12 @@ Two to five problems per lecture, chosen to match the past papers: *exam* marks 
 
 **Worked problems** (full write-ups, one per type): [[problems/decoding-a-damped-wave|decoding a damped wave]] · [[problems/a-radio-wave-into-moist-ground|a radio wave into moist ground]] · [[problems/two-sheets-a-quarter-wave-apart|two sheets a quarter wave apart]] · [[problems/working-back-from-a-transmitted-wave|working back from a transmitted wave]] · [[problems/a-circular-wave-meets-a-mirror|a circular wave meets a mirror]] · [[problems/a-backward-pulse-on-a-parallel-plate-line|a backward pulse on a parallel-plate line]] · [[problems/reading-a-line-from-two-pulses|reading a line from two pulses]] · [[problems/a-ramp-pulse-meets-its-echo|a ramp pulse meets its echo]] · [[problems/echoes-trapped-on-the-second-line|echoes trapped on the second line]]
 
-**Past papers:** which to work, in what order and how, is on the [[exams/index#the-papers|Midterm 3 review]] page. The randomized concept checks for Lectures 20–30 on [pl.vops.ch](https://pl.vops.ch) (Practice 7 in the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]) make a good ten-minute warm-up.
+**Past papers:** which to work, in what order and how, is on the [[exams/midterm-3#past-papers|Midterm 3 review]] page.
 
-**If you want more from before Midterm 2:** the practice list in the [[0-toolkit/05-midterm-2-summary#13-how-to-study-for-it-exam-monday-october-19|Midterm 2 summary, §13]] for Lectures 11–20, and the [[practice/index|practice hub]] for Lectures 2–10. Lectures 31–33 and their practice sets are on the site but are **not on this exam**.
+**PrairieLearn** ([pl.vops.ch](https://pl.vops.ch); [[0-toolkit/06-prairielearn-guide|guide]]): the randomized concept checks for Lectures 20–30 (Practice 7) make a good ten-minute warm-up; Practice 8 has ten exam-style problems that follow the past papers' types; Practice Exam 2 draws five of them under a 75-minute timer.
+
+**Before and after these lectures:** the practice list in the [[0-toolkit/05-midterm-2-summary#14-the-practice-list|Midterm 2 summary, §14]] for Lectures 11–20, and the [[exams/midterm-1#where-to-practise|Midterm 1 review]] for Lectures 2–10. Lectures 31–34 came after Midterm 3's scope and are final-exam material: their practice sets are on the [[exams/final#where-to-practise|final exam]] entry.
 
 ### Sources for this page
 
-The site's Lecture 21–30 pages and topic pages, which follow the course notes and slides; the earlier lecture pages for §9; Homeworks 8–10 as posted (HW9 with its posted solutions, re-solved in `tools/build14/checks/hw9.py`; HW10 from its statement only; HW1–4 summarized by set). Numbers and formulas quoted here are computed in `tools/build14/checks/twins.py` and `summary3.py`. The scope and the rules in the header line are the announcement's, as the student passed it on; that the exam is expected to be mostly post-Midterm 2 material is the student's understanding of the course, consistent with the four past Exam 3 papers on hand.
+The site's Lecture 21–30 pages and topic pages, which follow the course notes and slides; the earlier lecture pages for §9; Homeworks 8–11 as posted (HW9 with its posted solutions, re-solved in `tools/build14/checks/hw9.py`; HW10 and HW11 from their statements only). The Lectures 1–10 table and the HW1–4 map that this page carried before the exam are now on the [[exams/midterm-1|Midterm 1 review]]. Numbers and formulas quoted here are computed in `tools/build14/checks/twins.py` and `summary3.py`. The scope and the rules in the header line are the announcement's, as the student passed it on; that the exam was expected to be mostly post-Midterm 2 material was the student's understanding of the course, consistent with the four past Exam 3 papers on hand.

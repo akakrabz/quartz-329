@@ -5,7 +5,7 @@ tags: [lecture, transmission-lines]
 lecture: 30
 ---
 
-*Lecture 30 · course notes §30 · slides "Multi-line Circuits; TL Discontinuities" (in-class ink on slides 2–11, Nov 2) · prev: [[4-transmission-lines/29-bounce-diagram-examples|Lecture 29]] · next: [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]] · worked problem: [[problems/echoes-trapped-on-the-second-line|Echoes trapped on the second line]] · practice: [[practice/30-multi-line-circuits|12 problems]]*
+*Lecture 30 · course notes §30 · slides "Multi-line Circuits; TL Discontinuities" (ink on slides 2–11, Nov 2) · prev: [[4-transmission-lines/29-bounce-diagram-examples|Lecture 29]] · next: [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]] · worked problem: [[problems/echoes-trapped-on-the-second-line|Echoes trapped on the second line]] · practice: [[practice/30-multi-line-circuits|12 problems]]*
 
 > [!abstract] In one breath
 > Two lines joined end to end form a junction. A wave arriving on line $j$ sees line $k$ as a resistor $Z_k$, until an echo comes back from beyond it. Continuity of $V$ and $I$ splits the wave: $\Gamma_{jk} = (Z_k-Z_j)/(Z_k+Z_j)$ travels back and $\tau_{jk} = 1+\Gamma_{jk}$ travels on. A bounce diagram now spans several lines, each with its own slope, and every arrival at a junction spawns two impulses. Resistors at a junction enter through the impedance the wave sees; a series resistor breaks $\tau = 1+\Gamma$.
@@ -34,7 +34,7 @@ What the formulas say:
 - Power ratios: $\Gamma_{jk}^2$ reflects and $\tau_{jk}^2Z_j/Z_k = 1-\Gamma_{jk}^2$ is transmitted. So $\tau>1$ (for $Z_k>Z_j$) is not a gain. Example: 50 Ω into a matched 75 Ω line, $\Gamma = 0.2$, $\tau = 1.2$: 4 % reflected, $1.2^2\cdot50/75 = 96$ % transmitted; from the 75 Ω side $\Gamma = -0.2$, $\tau = 0.8$, the same 96 % ([rfengineer.net](https://rfengineer.net/basic-concepts/reflection-and-transmission-coefficients/)).
 - $Z_k = Z_j$: no reflection, whatever the speeds.
 
-**Slides 2–7.** The same derivation, with $\Gamma\equiv V^-/V^+$ and $\tau\equiv V^{++}/V^+$ put into the two boundary equations. They write $Z_{01}$, $Z_{02}$ for the two lines, $\tau_v = 1+\Gamma$ for voltage, and $\Gamma_c = -\Gamma_v$, $\tau_c = 1-\Gamma$ for current. In-class ink: the $Z_{02}$ that comes first in the numerator is "the impedance being bumped into"; $P_{\text{reflected}} = V^-I^- = -\Gamma^2P_{\text{incident}}$, the minus sign being its direction, and $P_{\text{transmitted}} = (1-\Gamma^2)P_{\text{incident}}$. A junction reflects exactly like a load resistor $R = Z_{02}$, but the power travels on down line 2 instead of being dissipated (slide 7).
+**Slides 2–7.** The same derivation, with $\Gamma\equiv V^-/V^+$ and $\tau\equiv V^{++}/V^+$ put into the two boundary equations. They write $Z_{01}$, $Z_{02}$ for the two lines, $\tau_v = 1+\Gamma$ for voltage, and $\Gamma_c = -\Gamma_v$, $\tau_c = 1-\Gamma$ for current. Ink: the $Z_{02}$ that comes first in the numerator is "the impedance being bumped into"; $P_{\text{reflected}} = V^-I^- = -\Gamma^2P_{\text{incident}}$, the minus sign being its direction, and $P_{\text{transmitted}} = (1-\Gamma^2)P_{\text{incident}}$. A junction reflects exactly like a load resistor $R = Z_{02}$, but the power travels on down line 2 instead of being dissipated (slide 7).
 
 > [!trap] Junction coefficients
 > - $\Gamma_{jk}$ is "far side minus arriving side": the subscripts follow the wave.
@@ -190,7 +190,7 @@ The rule behind all three: $\Gamma$ uses the resistance the arriving wave sees; 
 - Example 1: $\mathcal{L}_2 = \mathcal{L}_1$, $\mathcal{C}_2 = \mathcal{C}_1/4$. Example 2: the wavelength doubles on line 2, where the late amplitude is $\tfrac12$.
 - Shunt $R$: $Z_{eq} = R\parallel Z_2$ and $\tau = 1+\Gamma$. Series $R$: $Z_{eq} = R+Z_2$ and $\tau = (1+\Gamma)Z_2/(R+Z_2)$.
 - Slides: a three-line cascade under an impulse (load pulses $\tfrac49$, $\tfrac4{81}$, …); reflectometry reads $Z_{02}$, the delay and the far-end load off three echoes.
-- Next, [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]]: source-free oscillations and periodic steady state on lossless lines.
+- Next, [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]]: sinusoidal steady state, with the standing waves on shorted and open lines and the resonances of stubs.
 
 Concept pages: [[concepts/bounce-diagram]] · [[concepts/characteristic-impedance]] · [[concepts/reflection-and-transmission]] · [[concepts/telegraphers-equations]].
 
@@ -203,4 +203,4 @@ Concept pages: [[concepts/bounce-diagram]] · [[concepts/characteristic-impedanc
 ### Sources for this page
 Kudeki notes, Lecture 30 (6 pages): the two-line circuit and bounce diagram, $\Gamma_{jk}$ and $\tau_{jk}$ with their verification, Examples 1–3, the series-resistor exercise and its hint. Rao (2009) §7.2, eqs. 7.20–7.26, for cross-checks, including the current coefficients. This site's own: the figures, the recipe, the DC and late-time sums, the $T_1$-form of the impulse response, the power ratios, the dielectric realization, the shunt-matching example; numbers checked by script. Slips in the notes (a $Z_2 = 2Z_2$ typo, a mislabelled plot) are on the errata page.
 
-Slides "Multi-line Circuits; TL Discontinuities" (24 slides; in-class ink on slides 2–11): the coefficient derivation and the power split (2–7), the splitter challenge (8), Example 1 (9–16), Example 2 (17–19), time-domain reflectometry (20–23). Numbers checked in `tools/build14/checks/slides27_32.py`, the bounce diagrams by line simulation. The ink's $\tfrac89$ on slide 8 is on the errata page.
+Slides "Multi-line Circuits; TL Discontinuities" (24 slides; ink on slides 2–11): the coefficient derivation and the power split (2–7), the splitter challenge (8), Example 1 (9–16), Example 2 (17–19), time-domain reflectometry (20–23). Numbers checked in `tools/build14/checks/slides27_32.py`, the bounce diagrams by line simulation. The ink's $\tfrac89$ on slide 8 is on the errata page.

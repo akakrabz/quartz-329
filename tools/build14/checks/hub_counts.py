@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Point shares quoted on content/exams/index.md ("The papers" table).
+"""Point shares quoted on content/exams/midterm-3.md ("Past papers" table; on content/exams/index.md until build 16).
 Each part of each Spring/Fall Exam 3 is put in one of four groups:
   A waves in media (Lectures 21-26), B line basics (27), C bounce diagrams (28-30), D Lectures 31-34 (steady state on lines;
   outside the FA26 Midterm 3 scope, which is Lectures 1-30).
@@ -23,6 +23,6 @@ for paper, parts in P.items():
     ok &= good
     print(("PASS " if good else "FAIL ") + f"{paper}: total {tot}; A, B, C, D = {got}; page says {PAGE[paper]}")
 c = [PAGE[k][2] for k in PAGE]; d = [PAGE[k][3] for k in PAGE]
-print(f"bounce-diagram share: {min(c)} to {max(c)} points (a quarter to a half); Lectures 31-34 (not on FA26 Midterm 3): {min(d)} to {max(d)} points")
+print(f"bounce-diagram share: {min(c)} to {max(c)} points (a quarter to a half); Lectures 31-34 (after FA26 Midterm 3's scope): {min(d)} to {max(d)} points")
 print("SP18 without its Lecture 31-34 parts:", 100 - PAGE["SP18"][3], "points (page: 68)")
 print("SUMMARY:", "all PASS" if ok else "FAIL")

@@ -1,10 +1,10 @@
 ---
 title: "Practice problems"
-description: "368 practice problems for Lectures 2–33 — 156 easy, 92 medium, 120 hard — each with a folded hint and a worked solution, and every answer checked numerically twice. Browse by lecture, by difficulty or by topic."
+description: "376 practice problems for Lectures 2–34 — 160 easy, 94 medium, 122 hard — each with a folded hint and a worked solution, and every answer checked numerically twice. Browse by lecture, by difficulty or by topic."
 tags: [practice]
 ---
 
-Understanding a lecture and being able to *do* its problems are different skills, and only the second one is tested. This bank has **368 problems for Lectures 2–33**: short drills that build confidence, standard exam sub-problems, and full exam-length problems. 82 of them are modelled on past ECE 329 exams, with the numbers and a detail changed.
+Understanding a lecture and being able to *do* its problems are different skills, and only the second one is tested. This bank has **376 problems for Lectures 2–34**: short drills that build confidence, standard exam sub-problems, and full exam-length problems. 83 of them are modelled on past ECE 329 exams, with the numbers and a detail changed.
 
 > [!recipe] How to use the bank
 > 1. Pick a lecture you have read and do its **easy** problems first — a few minutes each, one idea per problem.
@@ -14,7 +14,7 @@ Understanding a lecture and being able to *do* its problems are different skills
 > 5. A day later, redo every problem you got wrong, without looking.
 
 > [!tip] If you are behind
-> Go lecture by lecture: read the lecture's *key* and *recipe* boxes, then do its easy problems and one medium — about forty minutes per lecture. Leave the hard problems for a second pass before the exam, starting with the ones [[practice/index#modelled-on-past-exams|modelled on past exams]]. For Midterm 2 (Lectures 11–20), the [[0-toolkit/05-midterm-2-summary#13-how-to-study-for-it-exam-monday-october-19|summary's practice list]] picks two to five problems per lecture; keep the [[0-toolkit/05-midterm-2-summary|equation summary]] open while you do the easy problems, then close it for the mediums. For randomized versions with instant grading, and a timed practice exam, see the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]] ([pl.vops.ch](https://pl.vops.ch)).
+> Go lecture by lecture: read the lecture's *key* and *recipe* boxes, then do its easy problems and one medium — about forty minutes per lecture. Leave the hard problems for a second pass before an exam, starting with the ones [[practice/index#modelled-on-past-exams|modelled on past exams]]. For Midterm 2 (Lectures 11–20) and Midterm 3 (Lectures 21–30), the practice lists of the two summaries ([[0-toolkit/05-midterm-2-summary#14-the-practice-list|Midterm 2]], [[0-toolkit/09-midterm-3-summary#14-the-practice-list|Midterm 3]]) pick two to five problems per lecture; keep the equation summary open while you do the easy problems, then close it for the mediums. For randomized versions with instant grading, and two timed practice exams, see the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]] ([pl.vops.ch](https://pl.vops.ch)). Each exam's review is under [[exams/index|Exams]].
 
 ## The tag system
 
@@ -29,7 +29,7 @@ Every problem's title bar carries one **difficulty tag** and one to three **topi
 | <span class="diff medium">medium</span> | a standard exam sub-problem: one modelling decision (which surface, path, coordinates or region), a real integral, or a three- or four-step chain | 8–15 min |
 | <span class="diff hard">hard</span> | exam length, in several parts: superposition of several pieces, several regions with matching conditions, a non-trivial integral, a sign-heavy direction analysis, or two lectures combined | 20–40 min |
 
-Browse: [[practice/easy|all 156 easy]] · [[practice/medium|all 92 medium]] · [[practice/hard|all 120 hard]] · [[practice/topics|by topic]] — 43 topics that cut across lectures, plus the quick multiple-choice checks and the find-the-error items.
+Browse: [[practice/easy|all 160 easy]] · [[practice/medium|all 94 medium]] · [[practice/hard|all 122 hard]] · [[practice/topics|by topic]] — 44 topics that cut across lectures, plus the quick multiple-choice checks and the find-the-error items.
 
 ## By lecture
 
@@ -64,10 +64,11 @@ Browse: [[practice/easy|all 156 easy]] · [[practice/medium|all 92 medium]] · [
 | 28 | [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams\|Distributed circuits and bounce diagrams]] | [[practice/28-bounce-diagrams\|12 problems]] | [[practice/easy#lecture-28--distributed-circuits-and-bounce-diagrams\|5]] | [[practice/medium#lecture-28--distributed-circuits-and-bounce-diagrams\|3]] | [[practice/hard#lecture-28--distributed-circuits-and-bounce-diagrams\|4]] |
 | 29 | [[4-transmission-lines/29-bounce-diagram-examples\|Bounce diagram examples]] | [[practice/29-bounce-diagram-examples\|12 problems]] | [[practice/easy#lecture-29--bounce-diagram-examples\|5]] | [[practice/medium#lecture-29--bounce-diagram-examples\|3]] | [[practice/hard#lecture-29--bounce-diagram-examples\|4]] |
 | 30 | [[4-transmission-lines/30-multi-line-circuits\|Multi-line circuits]] | [[practice/30-multi-line-circuits\|12 problems]] | [[practice/easy#lecture-30--multi-line-circuits\|5]] | [[practice/medium#lecture-30--multi-line-circuits\|3]] | [[practice/hard#lecture-30--multi-line-circuits\|4]] |
-| 31 | [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits\|Periodic oscillations in lossless TL circuits]] | [[practice/31-resonances-of-line-segments\|8 problems]] | [[practice/easy#lecture-31--periodic-oscillations-in-lossless-tl-circuits\|4]] | [[practice/medium#lecture-31--periodic-oscillations-in-lossless-tl-circuits\|2]] | [[practice/hard#lecture-31--periodic-oscillations-in-lossless-tl-circuits\|2]] |
+| 31 | [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits\|Oscillations in short and open stubs]] | [[practice/31-resonances-of-line-segments\|8 problems]] | [[practice/easy#lecture-31--oscillations-in-short-and-open-stubs\|4]] | [[practice/medium#lecture-31--oscillations-in-short-and-open-stubs\|2]] | [[practice/hard#lecture-31--oscillations-in-short-and-open-stubs\|2]] |
 | 32 | [[4-transmission-lines/32-input-impedance-and-microwave-resonators\|Input impedance and microwave resonators]] | [[practice/32-stubs-and-input-impedance\|8 problems]] | [[practice/easy#lecture-32--input-impedance-and-microwave-resonators\|4]] | [[practice/medium#lecture-32--input-impedance-and-microwave-resonators\|2]] | [[practice/hard#lecture-32--input-impedance-and-microwave-resonators\|2]] |
-| 33 | [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers\|TL circuits with half- and quarter-wave transformers]] | [[practice/33-half-and-quarter-wave-transformers\|8 problems]] | [[practice/easy#lecture-33--tl-circuits-with-half--and-quarter-wave-transformers\|4]] | [[practice/medium#lecture-33--tl-circuits-with-half--and-quarter-wave-transformers\|2]] | [[practice/hard#lecture-33--tl-circuits-with-half--and-quarter-wave-transformers\|2]] |
-| | **total** | **368** | **156** | **92** | **120** |
+| 33 | [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers\|Half-wave and quarter-wave transformers]] | [[practice/33-half-and-quarter-wave-transformers\|8 problems]] | [[practice/easy#lecture-33--half-wave-and-quarter-wave-transformers\|4]] | [[practice/medium#lecture-33--half-wave-and-quarter-wave-transformers\|2]] | [[practice/hard#lecture-33--half-wave-and-quarter-wave-transformers\|2]] |
+| 34 | [[4-transmission-lines/34-line-termination\|Line termination: line impedance and the generalized reflection coefficient]] | [[practice/34-line-impedance-and-reflection-coefficient\|8 problems]] | [[practice/easy#lecture-34--line-termination-line-impedance-and-the-generalized-reflection-coefficient\|4]] | [[practice/medium#lecture-34--line-termination-line-impedance-and-the-generalized-reflection-coefficient\|2]] | [[practice/hard#lecture-34--line-termination-line-impedance-and-the-generalized-reflection-coefficient\|2]] |
+| | **total** | **376** | **160** | **94** | **122** |
 
 Exam 1 covered Lectures 1–10. Lecture 1 has no practice page: its content (fields defined by force, the Maxwell roadmap) is exercised from Lecture 2 on.
 
@@ -159,6 +160,7 @@ These follow a past ECE 329 exam problem (Spring 2018 midterms, Summer 2017–20
 | [[practice/31-resonances-of-line-segments#317-a-resonator-from-two-zero-readings\|31.7 A resonator from two zero readings]] | <span class="diff hard">hard</span> | SP19 Exam 3 #5 |
 | [[practice/32-stubs-and-input-impedance#327-a-shorted-line-that-stops-the-current\|32.7 A shorted line that stops the current]] | <span class="diff hard">hard</span> | SP17 Exam 3 #6 |
 | [[practice/33-half-and-quarter-wave-transformers#337-one-line-at-three-frequencies\|33.7 One line at three frequencies]] | <span class="diff hard">hard</span> | SP18 Exam 3 #4(b) |
+| [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false\|34.2 Gamma along the line, true or false]] | <span class="diff easy">easy</span> | SP18 Exam 3 #1(vi) |
 
 ## How the answers were checked
 

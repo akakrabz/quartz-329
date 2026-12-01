@@ -1,0 +1,50 @@
+== 34.1
+PASS Gamma_L of 150, short, open, j50, 50-j50 on 50 ohm (from V, I at the load): computed [ 0.5+0.j  -1. +0.j   1. +0.j   0. +1.j   0.2-0.4j], page [0.5, -1, 1, 1j, (0.2-0.4j)]
+PASS (e) magnitude and angle [deg]: computed [  0.4472 -63.4349], page [0.447, -63.4]
+== 34.2
+PASS (a) |Gamma| along the 75 ohm line with 25 ohm: at 0.05, 0.2, 0.4 lambda: computed [0.5 0.5 0.5], page [0.5, 0.5, 0.5]
+PASS (b), (c), (e): Gamma at lam/4, lam/2, lam/8: computed [ 0.5-0.j  -0.5+0.j  -0. +0.5j], page [0.5, -0.5, 0.5j]
+PASS (d) angle of Gamma at 0.02 lam minus angle at 0.01 lam [deg] (negative: clockwise): computed -7.2, page -7.2
+PASS (f) Z(0), Z(lam/4) [ohm]: computed [ 25.+0.j 225.-0.j], page [25, 225]
+PASS     time domain (tlsim): Z at lam/4 [ohm] and Gamma there: computed [225. +0.j   0.5+0.j], page [225, 0.5]
+== 34.3
+PASS correct: Gamma(lam/8), Z(lam/8) [ohm] for 50+j50 on 50 ohm: computed [  0.4 -0.2j 100. -50.j ], page [(0.4-0.2j), (100-50j)]
+PASS the student's 20+j10 ohm is 50/z(lam/8) (the admittance point) and Z(3lam/8): computed [20.+10.j 20.+10.j], page [(20+10j), (20+10j)]
+PASS Gamma_L: rectangular, magnitude, angle [deg]: computed [ 0.2   +0.4j  0.4472+0.j  63.4349+0.j ], page [(0.2+0.4j), 0.447, 63.4]
+== 34.4
+PASS (a) the centre (Gamma = 0) is the matched load: Gamma of Z0 on Z0: computed 0j, page 0
+PASS (b) resistive loads have real Gamma; a reactive load has |Gamma| = 1: computed [0. 0. 1.], page [0, 0, 1]
+PASS (c) capacitive loads have Im Gamma < 0 (three samples): computed [1. 1. 1.], page [1, 1, 1]
+PASS (e) after lam/2 the same Gamma; after lam/4 the opposite one: computed [ 1.-0.j -1.+0.j], page [1, -1]
+== 34.5
+PASS (a) Gamma_L: computed -0.5j, page (-0-0.5j)
+PASS (b) Gamma at lam/8, lam/4, 3lam/8: computed [-0.5-0.j  -0. +0.5j  0.5-0.j ], page [-0.5, 0.5j, 0.5]
+PASS     Z at lam/8, lam/4, 3lam/8 [ohm]: computed [ 25. -0.j  45.+60.j 225. -0.j], page [25, (45+60j), 225]
+PASS (c) y(lam/4) = Z0/Z(lam/4); Y [mS]: computed [0.6 -0.8j    8. -10.6667j], page [(0.6-0.8j), (8-10.67j)]
+PASS (d) first distance at which Z is purely resistive [lambda] (scan, sign change of Im Z): computed 0.1247, page 0.125
+== 34.6
+PASS the answer checked forward: 50 ohm behind 5/8 lambda of 100 ohm line gives Z_in [ohm]: computed (80+60j), page (80+60j)
+PASS     time domain (tlsim): Z_in [ohm], Gamma_in: computed [80.+60.j     -0. +0.3333j], page [(80+60j), 0.3333333333333333j]
+PASS (a) Gamma_in from V and I at the input: computed 0.3333j, page 0.3333333333333333j
+PASS (c) Gamma_L of the 50 ohm load; (d) y_L = Z0/Z_L, Y_L [mS]: computed [-0.3333+0.j  2.    +0.j 20.    +0.j], page [-0.3333333333333333, 2, 20]
+PASS (f) l = 3 lam/4: Z_in [ohm]: computed (200-0j), page 200
+== 34.7
+PASS (a) l/lambda: computed 0.375, page 0.375
+PASS (b) Gamma(l) from V, I at the input: computed (-0-0.3333j), page (-0-0.3333333333333333j)
+PASS (c) Z(l) = V(l)/I(l) [ohm]: computed (40-30j), page (40-30j)
+PASS (d) I(l) [A], V(l) [V], |V(l)|, angle [deg]: computed [  0.4    -0.j  16.    -12.j  20.     +0.j -36.8699 +0.j], page [0.4, (16-12j), 20, -36.87]
+PASS (e) V+ [V]: rectangular, magnitude, angle [deg]: computed [ -16.9706-8.4853j   18.9737+0.j     -153.4349+0.j    ], page [(-16.97-8.49j), 18.97, -153.4]
+PASS (f) V_L [V], |V_L|, angle [deg], |I_L| [A]: computed [ -11.3137-5.6569j   12.6491+0.j     -153.4349+0.j        0.506 +0.j    ], page [(-11.31-5.66j), 12.65, -153.4, 0.506]
+PASS (g) P_L, P_in [W]; available power [W]: computed [3.2 3.2 5. ], page [3.2, 3.2, 5]
+PASS     2x2 system: V+, V-/V+, V_L = V+ + V-: computed [-16.9706-8.4853j  -0.3333-0.j     -11.3137-5.6569j], page [(-16.97-8.49j), -0.3333333333333333, (-11.31-5.66j)]
+== 34.8
+PASS (a) Z_load at 1e8, 2e8, 4e8 rad/s [ohm]: computed [50.-150.j 50.  +0.j 50.+150.j], page [(50-150j), 50, (50+150j)]
+PASS     Gamma_L: computed [0.6923-0.4615j 0.    +0.j     0.6923+0.4615j], page [(0.692-0.462j), 0, (0.692+0.462j)]
+PASS     |Gamma|, angle [deg] at 1e8 and 4e8: computed [  0.8321 -33.6901   0.8321  33.6901], page [0.832, -33.7, 0.832, 33.7]
+PASS (b) reflected power fraction, by power bookkeeping 1 - P_load/P_forward: computed [0.6923 0.     0.6923], page [0.692, 0, 0.692]
+PASS (c) at 4e8: Z(lam/8) [ohm], y(lam/8), Gamma(lam/8): computed [20.    -90.j      0.1176 +0.5294j  0.4615 -0.6923j], page [(20-90j), (0.1176+0.5294j), (0.4615-0.6923j)]
+PASS     its magnitude and angle [deg]: computed [  0.8321 -56.3099], page [0.832, -56.3]
+PASS (d) lambda = v/f [m], lam/8 [m]: computed [3.1416 0.3927], page [3.142, 0.393]
+PASS (e) first purely resistive point [lambda], [m], and Z there [ohm]: computed [4.680000e-02 1.470000e-01 5.454163e+02], page [0.0468, 0.147, 545]
+
+SUMMARY: 40 PASS, 0 FAIL
