@@ -71,12 +71,15 @@ LECTURES = {
     32: ("4-transmission-lines/32-input-impedance-and-microwave-resonators", "Input impedance and microwave resonators"),
     33: ("4-transmission-lines/33-half-wave-and-quarter-wave-transformers", "Half-wave and quarter-wave transformers"),
     34: ("4-transmission-lines/34-line-termination", "Line termination: line impedance and the generalized reflection coefficient"),
+    35: ("4-transmission-lines/35-smith-chart-examples", "Smith chart examples"),
+    36: ("4-transmission-lines/36-standing-waves-and-vswr", "Standing waves on a line and the VSWR"),
+    37: ("4-transmission-lines/37-average-power-and-quarter-wave-matching", "Average power and quarter-wave matching"),
 }   # build 15: titles of 31-33 follow the slide decks (the file names keep the earlier slugs)
 UNIT_INDEXES = ["1-electrostatics/index.md", "2-magnetostatics/index.md", "3-maxwell-and-waves/index.md", "4-transmission-lines/index.md"]
 LEVELS = ["easy", "medium", "hard"]
 EXPECT = {L: (5, 3, 4) for L in LECTURES}
 EXPECT[11] = (4, 2, 2)
-for _L in (31, 32, 33, 34):      # builds 14-15: eight problems each
+for _L in (31, 32, 33, 34, 35, 36, 37):      # builds 14-17: eight problems each
     EXPECT[_L] = (4, 2, 2)
 
 # ------------------------------------------------------------------ topics
@@ -126,6 +129,8 @@ TOPICS = [
     ("stubs", "Stubs and input impedance"),
     ("transformers", "Half- and quarter-wave transformers"),
     ("lineimp", "Line impedance and the Smith chart"),
+    ("vswr", "VSWR and standing waves on lines"),
+    ("matching", "Power on lines and impedance matching"),
 ]
 TOPIC_TITLE = dict(TYPES + TOPICS)
 
@@ -234,9 +239,11 @@ RULES = {
     "stub input impedance": ["stubs"], "lumped equivalents": ["stubs"], "stub filters": ["stubs"],
     "series and parallel resonance": ["stubs"],
     "quarter-wave transformer": ["transformers"], "half-wave transformer": ["transformers"],
-    "current forcing": ["transformers"], "impedance matching": ["transformers"],
+    "current forcing": ["transformers"], "impedance matching": [("transformers", 1, 36), ("matching", 37, 99)],
     "line impedance": ["lineimp"], "generalized reflection coefficient": ["lineimp"], "normalized impedance": ["lineimp"],
-    "Smith chart": ["lineimp"],
+    "Smith chart": ["lineimp"], "shunt elements": ["lineimp"],
+    "VSWR": ["vswr"], "voltage maximum and minimum": ["vswr"], "slotted-line measurement": ["vswr"],
+    "quarter-wave matching": ["matching"], "power reflection": ["matching"], "average power on a line": ["matching"],
     "multiple choice": ["mc"], "true or false": ["mc"], "find the error": ["fte"],
 }
 # geometry words that carry no topic of their own (the problem's other tags place it)
@@ -272,6 +279,7 @@ CONCEPT_TOPICS = {
     "telegraphers-equations": ["tlines"], "characteristic-impedance": ["tlines"], "bounce-diagram": ["bounce"],
     "line-resonances": ["resonances"], "stub-input-impedance": ["stubs"], "quarter-wave-transformer": ["transformers"],
     "line-impedance-and-reflection-coefficient": ["lineimp"], "smith-chart": ["lineimp"],
+    "vswr": ["vswr"], "impedance-matching": ["matching"],
 }
 
 # lecture to draw a concept page's example problems from (default: where its topic has most problems)

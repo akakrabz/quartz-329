@@ -1,6 +1,6 @@
 ---
 title: "Problems by topic"
-description: "The 376 practice problems grouped by topic across lectures: follow one idea from its first appearance to exam level. Also the quick multiple-choice and true-or-false checks, and the find-the-error items."
+description: "The 400 practice problems grouped by topic across lectures: follow one idea from its first appearance to exam level. Also the quick multiple-choice and true-or-false checks, and the find-the-error items."
 tags: [practice]
 ---
 
@@ -77,6 +77,9 @@ Two-minute concept checks — every wrong option is explained in the solution. G
 - [[practice/33-half-and-quarter-wave-transformers#332-transformer-facts-true-or-false|33.2 Transformer facts, true or false]] <span class="diff easy">easy</span>
 - [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false|34.2 Gamma along the line, true or false]] <span class="diff easy">easy</span>
 - [[practice/34-line-impedance-and-reflection-coefficient#344-where-on-the-chart|34.4 Where on the chart]] <span class="diff easy">easy</span>
+- [[practice/35-smith-chart-examples#353-rotation-facts-true-or-false|35.3 Rotation facts, true or false]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#363-vswr-facts-true-or-false|36.3 VSWR facts, true or false]] <span class="diff easy">easy</span>
+- [[practice/37-quarter-wave-matching#373-the-matched-line-true-or-false|37.3 The matched line, true or false]] <span class="diff easy">easy</span>
 
 ## Find the error
 
@@ -881,3 +884,41 @@ A short student solution with one classic slip (a sign, a missing ε, a wrong no
 - [[practice/34-line-impedance-and-reflection-coefficient#346-the-load-from-the-input|34.6 The load from the input]] <span class="diff medium">medium</span>
 - [[practice/34-line-impedance-and-reflection-coefficient#347-a-driven-line-from-source-to-load|34.7 A driven line from source to load]] <span class="diff hard">hard</span>
 - [[practice/34-line-impedance-and-reflection-coefficient#348-a-series-rlc-load-at-three-frequencies|34.8 A series RLC load at three frequencies]] <span class="diff hard">hard</span>
+- [[practice/35-smith-chart-examples#351-opposite-points|35.1 Opposite points]] <span class="diff easy">easy</span>
+- [[practice/35-smith-chart-examples#352-load-to-input-on-a-75-ω-line|35.2 Load to input on a 75 Ω line]] <span class="diff easy">easy</span>
+- [[practice/35-smith-chart-examples#353-rotation-facts-true-or-false|35.3 Rotation facts, true or false]] <span class="diff easy">easy</span>
+- [[practice/35-smith-chart-examples#354-input-to-load|35.4 Input to load]] <span class="diff easy">easy</span>
+- [[practice/35-smith-chart-examples#355-a-capacitor-across-the-input|35.5 A capacitor across the input]] <span class="diff medium">medium</span>
+- [[practice/35-smith-chart-examples#356-a-driven-line-and-its-power|35.6 A driven line and its power]] <span class="diff medium">medium</span>
+- [[practice/35-smith-chart-examples#357-a-stub-across-the-line|35.7 A stub across the line]] <span class="diff hard">hard</span>
+- [[practice/35-smith-chart-examples#358-two-branches-of-different-impedance|35.8 Two branches of different impedance]] <span class="diff hard">hard</span>
+- [[practice/36-vswr#361-five-loads-five-vswrs|36.1 Five loads, five VSWRs]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#364-read-it-off-the-chart|36.4 Read it off the chart]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#366-vswr-γ-and-the-input-impedance|36.6 VSWR, Γ and the input impedance]] <span class="diff medium">medium</span>
+- [[practice/36-vswr#367-the-whole-pattern-of-a-driven-line|36.7 The whole pattern of a driven line]] <span class="diff hard">hard</span>
+- [[practice/37-quarter-wave-matching#375-both-choices-for-a-capacitive-load|37.5 Both choices for a capacitive load]] <span class="diff medium">medium</span>
+
+## VSWR and standing waves on lines
+
+- [[practice/36-vswr#361-five-loads-five-vswrs|36.1 Five loads, five VSWRs]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#362-where-are-the-peaks|36.2 Where are the peaks?]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#363-vswr-facts-true-or-false|36.3 VSWR facts, true or false]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#364-read-it-off-the-chart|36.4 Read it off the chart]] <span class="diff easy">easy</span>
+- [[practice/36-vswr#365-the-load-from-a-slotted-line|36.5 The load from a slotted line]] <span class="diff medium">medium</span>
+- [[practice/36-vswr#366-vswr-γ-and-the-input-impedance|36.6 VSWR, Γ and the input impedance]] <span class="diff medium">medium</span>
+- [[practice/36-vswr#367-the-whole-pattern-of-a-driven-line|36.7 The whole pattern of a driven line]] <span class="diff hard">hard</span>
+- [[practice/36-vswr#368-from-a-measurement-to-the-load-voltage-and-current|36.8 From a measurement to the load voltage and current]] <span class="diff hard">hard</span>
+- [[practice/37-quarter-wave-matching#371-from-vswr-to-power|37.1 From VSWR to power]] <span class="diff easy">easy</span>
+- [[practice/37-quarter-wave-matching#376-three-circles-for-a-small-load|37.6 Three circles for a small load]] <span class="diff medium">medium</span>
+
+## Power on lines and impedance matching
+
+- [[practice/35-smith-chart-examples#356-a-driven-line-and-its-power|35.6 A driven line and its power]] <span class="diff medium">medium</span>
+- [[practice/37-quarter-wave-matching#371-from-vswr-to-power|37.1 From VSWR to power]] <span class="diff easy">easy</span>
+- [[practice/37-quarter-wave-matching#372-quarter-wave-sections-for-resistive-loads|37.2 Quarter-wave sections for resistive loads]] <span class="diff easy">easy</span>
+- [[practice/37-quarter-wave-matching#373-the-matched-line-true-or-false|37.3 The matched line, true or false]] <span class="diff easy">easy</span>
+- [[practice/37-quarter-wave-matching#374-one-watt-forward|37.4 One watt forward]] <span class="diff easy">easy</span>
+- [[practice/37-quarter-wave-matching#375-both-choices-for-a-capacitive-load|37.5 Both choices for a capacitive load]] <span class="diff medium">medium</span>
+- [[practice/37-quarter-wave-matching#376-three-circles-for-a-small-load|37.6 Three circles for a small load]] <span class="diff medium">medium</span>
+- [[practice/37-quarter-wave-matching#377-away-from-the-design-frequency|37.7 Away from the design frequency]] <span class="diff hard">hard</span>
+- [[practice/37-quarter-wave-matching#378-what-matching-buys|37.8 What matching buys]] <span class="diff hard">hard</span>

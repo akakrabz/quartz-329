@@ -1,10 +1,10 @@
 ---
 title: "Practice problems"
-description: "376 practice problems for Lectures 2–34 — 160 easy, 94 medium, 122 hard — each with a folded hint and a worked solution, and every answer checked numerically twice. Browse by lecture, by difficulty or by topic."
+description: "400 practice problems for Lectures 2–37 — 172 easy, 100 medium, 128 hard — each with a folded hint and a worked solution, and every answer checked numerically twice. Browse by lecture, by difficulty or by topic."
 tags: [practice]
 ---
 
-Understanding a lecture and being able to *do* its problems are different skills, and only the second one is tested. This bank has **376 problems for Lectures 2–34**: short drills that build confidence, standard exam sub-problems, and full exam-length problems. 83 of them are modelled on past ECE 329 exams, with the numbers and a detail changed.
+Understanding a lecture and being able to *do* its problems are different skills, and only the second one is tested. This bank has **400 problems for Lectures 2–37**: short drills that build confidence, standard exam sub-problems, and full exam-length problems. 83 of them are modelled on past ECE 329 exams, with the numbers and a detail changed.
 
 > [!recipe] How to use the bank
 > 1. Pick a lecture you have read and do its **easy** problems first — a few minutes each, one idea per problem.
@@ -29,7 +29,7 @@ Every problem's title bar carries one **difficulty tag** and one to three **topi
 | <span class="diff medium">medium</span> | a standard exam sub-problem: one modelling decision (which surface, path, coordinates or region), a real integral, or a three- or four-step chain | 8–15 min |
 | <span class="diff hard">hard</span> | exam length, in several parts: superposition of several pieces, several regions with matching conditions, a non-trivial integral, a sign-heavy direction analysis, or two lectures combined | 20–40 min |
 
-Browse: [[practice/easy|all 160 easy]] · [[practice/medium|all 94 medium]] · [[practice/hard|all 122 hard]] · [[practice/topics|by topic]] — 44 topics that cut across lectures, plus the quick multiple-choice checks and the find-the-error items.
+Browse: [[practice/easy|all 172 easy]] · [[practice/medium|all 100 medium]] · [[practice/hard|all 128 hard]] · [[practice/topics|by topic]] — 46 topics that cut across lectures, plus the quick multiple-choice checks and the find-the-error items.
 
 ## By lecture
 
@@ -68,7 +68,10 @@ Browse: [[practice/easy|all 160 easy]] · [[practice/medium|all 94 medium]] · [
 | 32 | [[4-transmission-lines/32-input-impedance-and-microwave-resonators\|Input impedance and microwave resonators]] | [[practice/32-stubs-and-input-impedance\|8 problems]] | [[practice/easy#lecture-32--input-impedance-and-microwave-resonators\|4]] | [[practice/medium#lecture-32--input-impedance-and-microwave-resonators\|2]] | [[practice/hard#lecture-32--input-impedance-and-microwave-resonators\|2]] |
 | 33 | [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers\|Half-wave and quarter-wave transformers]] | [[practice/33-half-and-quarter-wave-transformers\|8 problems]] | [[practice/easy#lecture-33--half-wave-and-quarter-wave-transformers\|4]] | [[practice/medium#lecture-33--half-wave-and-quarter-wave-transformers\|2]] | [[practice/hard#lecture-33--half-wave-and-quarter-wave-transformers\|2]] |
 | 34 | [[4-transmission-lines/34-line-termination\|Line termination: line impedance and the generalized reflection coefficient]] | [[practice/34-line-impedance-and-reflection-coefficient\|8 problems]] | [[practice/easy#lecture-34--line-termination-line-impedance-and-the-generalized-reflection-coefficient\|4]] | [[practice/medium#lecture-34--line-termination-line-impedance-and-the-generalized-reflection-coefficient\|2]] | [[practice/hard#lecture-34--line-termination-line-impedance-and-the-generalized-reflection-coefficient\|2]] |
-| | **total** | **376** | **160** | **94** | **122** |
+| 35 | [[4-transmission-lines/35-smith-chart-examples\|Smith chart examples]] | [[practice/35-smith-chart-examples\|8 problems]] | [[practice/easy#lecture-35--smith-chart-examples\|4]] | [[practice/medium#lecture-35--smith-chart-examples\|2]] | [[practice/hard#lecture-35--smith-chart-examples\|2]] |
+| 36 | [[4-transmission-lines/36-standing-waves-and-vswr\|Standing waves on a line and the VSWR]] | [[practice/36-vswr\|8 problems]] | [[practice/easy#lecture-36--standing-waves-on-a-line-and-the-vswr\|4]] | [[practice/medium#lecture-36--standing-waves-on-a-line-and-the-vswr\|2]] | [[practice/hard#lecture-36--standing-waves-on-a-line-and-the-vswr\|2]] |
+| 37 | [[4-transmission-lines/37-average-power-and-quarter-wave-matching\|Average power and quarter-wave matching]] | [[practice/37-quarter-wave-matching\|8 problems]] | [[practice/easy#lecture-37--average-power-and-quarter-wave-matching\|4]] | [[practice/medium#lecture-37--average-power-and-quarter-wave-matching\|2]] | [[practice/hard#lecture-37--average-power-and-quarter-wave-matching\|2]] |
+| | **total** | **400** | **172** | **100** | **128** |
 
 Exam 1 covered Lectures 1–10. Lecture 1 has no practice page: its content (fields defined by force, the Maxwell roadmap) is exercised from Lecture 2 on.
 

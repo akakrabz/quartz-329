@@ -1,11 +1,11 @@
 ---
 title: "Errata in the course materials"
-description: "Slips found in the lecture slides (Lectures 1–34), the course notes (Lectures 1–34), the FA26 Exam 1 key, two past Exam 3 keys and the homework solutions while writing these notes — each with the correct statement. None of them is propagated into this site; several are the exact mistakes students make."
+description: "Slips found in the lecture slides (Lectures 1–37), the course notes (Lectures 1–37), the FA26 Exam 1 key, two past Exam 3 keys and the homework solutions while writing these notes — each with the correct statement. None of them is propagated into this site; several are the exact mistakes students make."
 tags: [toolkit, exam-1]
 aliases: ["errata", "known errors in the slides", "errors in the exam key"]
 ---
 
-Course materials are written fast and by hand, and every set has a few slips. This page lists the ones found while digesting the sources for Lectures 1–34 (the Lecture 20–29 slides were added in build 13; the Lecture 30–32 decks and the annotated Lecture 27 and 29 decks in build 14; the annotated Lecture 31–34 decks in build 15), so that you (a) do not copy them onto your notecard and (b) recognize them for what they are when a formula on a slide looks wrong. Only substantive items are listed — things that would change an answer or a sign — not spelling. Each entry gives the source, what it says, and what it should say.
+Course materials are written fast and by hand, and every set has a few slips. This page lists the ones found while digesting the sources for Lectures 1–37 (the Lecture 20–29 slides were added in build 13; the Lecture 30–32 decks and the annotated Lecture 27 and 29 decks in build 14; the annotated Lecture 31–34 decks in build 15; the annotated Lecture 35–37 decks and the notes for Lectures 36–37 in build 17), so that you (a) do not copy them onto your notecard and (b) recognize them for what they are when a formula on a slide looks wrong. Only substantive items are listed — things that would change an answer or a sign — not spelling. Each entry gives the source, what it says, and what it should say.
 
 > [!tip] How to read this page
 > "Slide" means the annotated lecture decks (Shao, after Goddard and Cunningham); "notes" means Prof. Kudeki's lecture notes; "key" means the FA26 Exam 1 solutions (and, in their own section, two past Exam 3 keys); "HW sol." means the FA26 homework solution sets. Nothing here is a criticism of the materials — most of these are momentary hand slips that the authors corrected verbally or on the next line. They are listed because they are copied verbatim into notecards every semester.
@@ -92,6 +92,8 @@ Course materials are written fast and by hand, and every set has a few slips. Th
 | L32 slide 15 | "$n = 0, 1, 2, \ldots$" under $f_n = nv_p/2l$ | $n = 1, 2, \ldots$ for a resonance; $n = 0$ is DC | at DC a shorted line is a short and an open line an open for any length, with no standing wave; the Lecture 31 deck (slides 13–14) has $n\ge1$ |
 | L32 slide 20 | "An open TL stub of length $l$ is connected in series with C and $R_L$", under the title "Parallel network" | the stub is in parallel with $C$, and that pair is in series with $R_L$ (the figure and the ink) | read as printed it is a different circuit, $R_L+1/j\omega C-jZ_0\cot\beta\ell$ |
 | L33 slide 14 | "Determine $V_{L1}, V_{L2}, I_{L1}, I_{L2}, \langle P_{L1}\rangle, \langle P_{L1}\rangle$, and $Z_{in}$" | $\langle P_{L1}\rangle, \langle P_{L2}\rangle$ | a repeated subscript; the ink finds both, 1 W and 2 W |
+| L35 slide 11 (ink) | $\langle P\rangle = \frac12\cdot\frac{75\cdot100}{85^2+35^2}$ W, which is 0.444 W | $\frac12\cdot\frac{100^2\cdot75}{85^2+35^2} = 44.4$ W | the source voltage enters $\tilde V_{in}\tilde I_{in}^*$ twice, once through $\tilde V_{in}$ and once through $\tilde I_{in}$; the inked line is low by a factor of 100 ([[4-transmission-lines/35-smith-chart-examples#6-example-3-a-general-line-problem-slides-912-and-the-third-inked-chart\|Lecture 35 §6]]) |
+| L36 slide 12 (ink, read carefully) | $z_{in} = 1-j0.85$ read off the chart | $0.990-j0.901$ by formula (the VSWR 2.4 and $\Gamma_L = 0.42e^{j24^\circ}$ inked on the same chart are right) | a reading one grid line off on the reactance arc; to two figures the answer is $Z_{in} = 49.5-j45.0\ \Omega$ ([[4-transmission-lines/36-standing-waves-and-vswr#7-example-vswr-load-reflection-coefficient-and-input-impedance-slides-1112\|Lecture 36 §7]]) |
 
 ## Course notes (Kudeki)
 
@@ -163,6 +165,7 @@ Course materials are written fast and by hand, and every set has a few slips. Th
 | L30 p. 1 | "$Z_2 = 2Z_2$" | $Z_2 = 2Z_1$ |
 | L30 p. 4, margin plot | labelled "$V(z, 3\,\mu\text{s})$" | at 3 µs the front is only at 450 m; the curve is a late snapshot |
 | L31 p. 8, Example 1(c) | voltage-mode amplitude written "$300\mathcal{L}$" | a mixed-unit shorthand ($v = 300$ m/µs times $\mathcal{L}$): the amplitude is $v\mathcal{L} = Z_0 = 50$ V per ampere of current mode ([[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#notes-example-1-a-600-m-segment-open-at-z--0-and-shorted-at-z--ℓ\|Lecture 31, closing section]]) |
+| L36 p. 8, Example 4 | "$V(d) = V^+e^{j\beta d}-V^-e^{-j\beta d}$" | $V(d) = V^+e^{j\beta d}+V^-e^{-j\beta d}$; only the current has the minus sign, and the next line ($V_L = V^++V^-$) and the numbers use the correct sign ([[4-transmission-lines/36-standing-waves-and-vswr#beyond-the-slides-course-notes\|Lecture 36, closing section]]) |
 
 ## FA26 Exam 1 solution key
 

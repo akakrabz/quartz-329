@@ -1,6 +1,6 @@
 ---
 title: "Medium problems"
-description: "All 94 medium practice problems for Lectures 2–34, by lecture. Medium = a standard exam sub-problem; about 8–15 min each."
+description: "All 100 medium practice problems for Lectures 2–37, by lecture. Medium = a standard exam sub-problem; about 8–15 min each."
 tags: [practice]
 ---
 
@@ -200,3 +200,18 @@ tags: [practice]
 
 - [[practice/34-line-impedance-and-reflection-coefficient#345-a-capacitive-load-at-four-distances|34.5 A capacitive load at four distances]] — line impedance · generalized reflection coefficient
 - [[practice/34-line-impedance-and-reflection-coefficient#346-the-load-from-the-input|34.6 The load from the input]] — Smith chart · generalized reflection coefficient
+
+## Lecture 35 · Smith chart examples
+
+- [[practice/35-smith-chart-examples#355-a-capacitor-across-the-input|35.5 A capacitor across the input]] — Smith chart · line impedance · shunt elements
+- [[practice/35-smith-chart-examples#356-a-driven-line-and-its-power|35.6 A driven line and its power]] — Smith chart · line impedance · average power on a line
+
+## Lecture 36 · Standing waves on a line and the VSWR
+
+- [[practice/36-vswr#365-the-load-from-a-slotted-line|36.5 The load from a slotted line]] — VSWR · slotted-line measurement
+- [[practice/36-vswr#366-vswr-γ-and-the-input-impedance|36.6 VSWR, Γ and the input impedance]] — VSWR · Smith chart · line impedance
+
+## Lecture 37 · Average power and quarter-wave matching
+
+- [[practice/37-quarter-wave-matching#375-both-choices-for-a-capacitive-load|37.5 Both choices for a capacitive load]] — quarter-wave matching · Smith chart
+- [[practice/37-quarter-wave-matching#376-three-circles-for-a-small-load|37.6 Three circles for a small load]] — quarter-wave matching · VSWR

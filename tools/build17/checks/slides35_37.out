@@ -1,0 +1,101 @@
+== Lecture 35, slides 2-4: the Gamma plane, rotation, admittance by a half turn
+PASS lambda/2 is a full turn: z(d + lambda/2) = z(d): (0.7+0.4j)
+PASS a half turn (lambda/4) gives the reciprocal: z(d + lambda/4) = 1/z(d); and y(d + lambda/4) = z(d): [1.0769-0.6154j 0.7   +0.4j   ]
+PASS y = (1 - Gamma)/(1 + Gamma) = z evaluated at -Gamma: (1.0769-0.6154j)
+PASS landmarks: short Gamma = -1, match Gamma = 0, open Gamma = 1: [-1.  0.  1.]
+PASS clockwise toward the generator: angle of Gamma(0.01 lam) - angle of Gamma(0) [deg]: -7.2
+== Lecture 35, Example 1: Z_L = 100 + j50, Z0 = 50, l = 0.4 lam, shunt 100 ohm at the input
+PASS z_L; Gamma_L; |Gamma_L|, angle [deg]: [ 2.    +1.j   0.4   +0.2j  0.4472+0.j  26.5651+0.j ]
+PASS WTG scale: start 0.2131 lam, end (0.2131 + 0.4) mod 0.5 = 0.1131 lam: [0.2131 0.1131]
+PASS z_in,TL by rotation = by the tangent form = by an ABCD matrix: [0.6001+0.6634j 0.6001+0.6634j 0.6001+0.6634j]
+PASS y_in,TL; y_in = y_in,TL + 0.5; z_in = 1/y_in: [0.7499-0.8291j 1.2499-0.8291j 0.5556+0.3685j]
+PASS Z_in [ohm] = parallel combination of 100 ohm and Z_in,TL; Y_in [mS]: [27.7802+18.4268j 27.7802+18.4268j 24.9983-16.5815j]
+INK  z_in,TL (ink 0.6 + j0.65): computed (0.6001+0.6634j) vs ink (0.6+0.65j)
+INK  y_in,TL (ink 0.75 - j0.82): computed (0.7499-0.8291j) vs ink (0.75-0.82j)
+INK  y_in (ink 1.25 - j0.82): computed (1.2499-0.8291j) vs ink (1.25-0.82j)
+INK  z_in,tot (ink 0.55 + j0.35): computed (0.5556+0.3685j) vs ink (0.55+0.35j)
+== Lecture 35, Example 2: Z_in = 50 + j50 on a 0.3 lam, 50 ohm line; find the load
+PASS Gamma_in; |Gamma|, angle [deg]; WTL reading of z_in 0.3381 lam; end (0.3381 + 0.3) mod 0.5: [ 0.2   +0.4j  0.4472+0.j  63.4349+0.j   0.3381+0.j   0.1381+0.j ]
+PASS Gamma_L: |Gamma|, angle [deg]: [  0.4472 -80.5651]
+PASS z_L, and the check: z_L carried 0.3 lam toward the generator gives back 1 + j1 (tangent form): [0.7595-0.8376j 1.    +1.j    ]
+PASS Z_L [ohm]; y_L; Y_L [mS]: [37.9731-41.8808j  0.5941 +0.6552j 11.8816+13.1043j]
+INK  z_L (ink 0.75 - j0.85): computed (0.7595-0.8376j) vs ink (0.75-0.85j)
+INK  y_L (ink 0.6 + j0.65): computed (0.5941+0.6552j) vs ink (0.6+0.65j)
+INK  |Gamma_L| (ink 0.46), angle in units of 100 deg (ink -80 deg): computed [ 0.4472+0.j -0.8057+0.j] vs ink [ 0.46+0.j -0.8 +0.j]
+== Lecture 35, Example 3: R_g = 10, L_g = 100 nH, V_g = 100 V, w = 1e8, Z0 = 50, v_p = 1e8, l = 1.5 pi m, R_L = 30 || series C_L = 1 nF
+PASS Z_L = 30 - j10 [ohm]; z_L; lambda = 2 pi [m]; l/lambda: [30.    -10.j   0.6    -0.2j  6.2832 +0.j   0.75   +0.j ]
+PASS (b) Gamma(0) = -0.2308 - j0.1538; |Gamma|, angle [deg]: [  -0.2308-0.1538j    0.2774+0.j     -146.3099+0.j    ]
+PASS (c) Gamma(l) = -Gamma(0): |Gamma|, angle [deg]; WTG 0.4532 -> 0.2032 lam: [ 0.2774 33.6901  0.4532  0.2032]
+PASS (d) z_in = 1/z_L = 1.5 + j0.5 (three quarter waves), by the tangent form and by ABCD; Z_in [ohm]: [ 1.5 +0.5j  1.5 +0.5j  1.5 +0.5j 75. +25.j ]
+PASS Z_g = 10 + j10 [ohm]; (e) V(l) [V]; |V(l)|, angle [deg]: [10.    +10.j     85.7988 -5.9172j 86.0026 +0.j     -3.9452 +0.j    ]
+PASS (f) I(l) = 100/(85 + j35) [A]; |I(l)|, angle [deg]: [  1.0059-0.4142j   1.0879+0.j     -22.3801+0.j    ]
+PASS (g) <P> = (1/2)|I|^2 R_in = (1/2)(100^2)(75)/(85^2 + 35^2) [W]: [44.3787 44.3787]
+SLIP slide 11 ink: <P> = (1/2)(75 x 100)/(85^2 + 35^2) W (one factor of 100 missing): source (0.4438+0j) vs recomputed (44.3787+0j)
+PASS load power from V(0), I(0) obtained by inverting the line's ABCD matrix [W]; V(0)/I(0) [ohm]: [44.3787 +0.j 30.    -10.j]
+INK  (a) z_L (ink 0.6 - j0.2); (b) |Gamma_L| (ink 0.28); (c) angle Gamma_in /100 deg (ink 35 deg); (d) z_in (ink 1.5 + j0.5): computed [0.6   -0.2j 0.2774+0.j  0.3369+0.j  1.5   +0.5j] vs ink [0.6 -0.2j 0.28+0.j  0.35+0.j  1.5 +0.5j]
+== Lecture 35, Example 4: Gamma_L = 0.5, l = 0.5 lam, branch at d = 0.2 lam: 0.3 lam line with Gamma_Ls = -0.5
+PASS z_L1 = 3, z_L2 = 1/3 (slide 17: Z_Ls = 50/3 = 16.67 ohm): [ 3.      0.3333 16.6667]
+PASS step 1: Gamma_in1 at -144 deg; z_in1; y_in1: [-144.    +0.j        0.3643-0.2855j    1.7007+1.3329j]
+PASS step 2: Gamma_in2 at -36 deg; z_in2; y_in2: [-36.    +0.j       1.7007-1.3329j   0.3643+0.2855j]
+PASS both branches by the tangent form: [0.3643-0.2855j 1.7007-1.3329j]
+PASS step 3: y11 = y_in1 + y_in2; WTG of y11 0.2100 lam: [2.065+1.6184j 0.21 +0.j    ]
+PASS step 4: y_in after 0.3 lam (admittance rotates like impedance); z_in; Z_in [ohm]: [  0.2839 +0.0577j   3.3822 -0.6875j 169.1081-34.3769j]
+PASS Z_in from Z11 = Z_in1 || Z_in2 through a 0.3 lam ABCD section [ohm]: (169.1081-34.3769j)
+INK  y_in1 (ink 1.7 + j1.4), y_in2 (ink 0.35 + j0.28), y11 (ink 2.05 + j1.68): computed [1.7007+1.3329j 0.3643+0.2855j 2.065 +1.6184j] vs ink [1.7 +1.4j  0.35+0.28j 2.05+1.68j]
+INK  WTG start of y11 (ink 0.209 lam); end (0.509 mod 0.5) = 0.009 lam: computed [0.21+0.j 0.01+0.j] vs ink [0.209+0.j 0.009+0.j]
+INK  z_in (ink 3.5 - j0.6): chart reading near the rim, read to 0.15: computed (3.3822-0.6875j) vs ink (3.5-0.6j)
+PASS when the branch lines differ in Z0 (ink note): Y_in1 = y_in1/Z01, Y_in2 = y_in2/Z02 add in siemens (example: Z02 = 75 ohm): (15.9371-12.4901j)
+== Lecture 36, slides 2-5, 8, 10: standing-wave pattern and VSWR
+PASS Gamma = 0.75 e^(j pi/4): Vmax, Vmin; VSWR = Vmax/Vmin = (1+|G|)/(1-|G|): [1.75 0.25 7.   7.  ]
+PASS    first Vmax at d = lam theta/(4 pi) = lam/16, first Vmin a quarter wave later; current maximum at the voltage minimum: [0.0625 0.3125 0.3125]
+PASS Gamma = 0.5 e^(j pi/4): Vmax, Vmin; VSWR = Vmax/Vmin = (1+|G|)/(1-|G|): [1.5 0.5 3.  3. ]
+PASS    first Vmax at d = lam theta/(4 pi) = lam/16, first Vmin a quarter wave later; current maximum at the voltage minimum: [0.0625 0.3125 0.3125]
+PASS slide 5 ink: Vmax = 1.75|V+|, Vmin = 0.25|V+| for |Gamma| = 0.75; |V(0)|, Z0|I(0)| on slide 4's plots: [1.75   0.25   1.6196 0.7084]
+PASS slide 6: |Gamma| = 1 (z = jx) gives VSWR infinite; slide 7: Gamma = 0 gives VSWR = 1: [1. 1.]
+PASS z(d_max) = VSWR and y(d_min) = VSWR: z at Gamma = +|Gamma|, 1/z at Gamma = -|Gamma|: [2.62 2.62]
+PASS challenge (slide 9): Z_L = Z0 gives VSWR = 1 whatever Z_g: 1.0
+== Lecture 36, example (slides 11-12): Z0 = 50, Z_L = 100 + j40, l = 0.125 lam
+PASS z_L; Gamma_L; |Gamma|, angle [deg]; VSWR: [ 2.    +0.8j    0.3776+0.166j  0.4125+0.j    23.7284+0.j
+  2.404 +0.j   ]
+PASS VSWR = z(d_max), the real crossing of the |Gamma| circle: (2.404+0j)
+PASS z_in by rotation = by the tangent form; Z_in [ohm]; WTG 0.2170 + 0.125 = 0.3420 lam: [ 0.9901 -0.901j   0.9901 -0.901j  49.505 -45.0495j  0.217  +0.j
+  0.342  +0.j    ]
+INK  Gamma_L (ink 0.42 at 24 deg, angle /100), VSWR (ink 2.4): computed [0.4125+0.j 0.2373+0.j 2.404 +0.j] vs ink [0.42+0.j 0.24+0.j 2.4 +0.j]
+INK  z_in real part (ink 1): computed (0.9901+0j) vs ink (1+0j)
+SLIP slide 12 ink: z_in = 1 - j0.85 read off the chart (formula: 0.990 - j0.901): source (1-0.85j) vs recomputed (0.9901-0.901j)
+== Notes 329lect36, Examples 1-4: VSWR = 4, d_min = 0.125 lam, V(d_min) = 20 V, Z0 = 50, Zg = 50, l = 0.625 lam
+PASS |Gamma_L| = 0.6; z(d_min) = 1/4; z_L = 0.4706 - j0.8824; Z_L [ohm]: [ 0.6    +0.j      0.25   +0.j      0.4706 -0.8824j 23.5294-44.1176j]
+PASS z_L carried back to d_min by the tangent form is 0.25 (real, a minimum): (0.25-0j)
+PASS Ex. 1(b): P_L = (1/2) 20^2 / 12.5 = 16 W: 16.0
+PASS Ex. 2: Vin = -V(d_min) (half wave), Vg = Vin (Zg + Zin)/Zin = -100 V: -100.0
+PASS Ex. 3: V+ = 50 e^(-j pi/4), V- = Gamma_L V+ = -30 e^(j pi/4): [ 35.3553-35.3553j -21.2132-21.2132j]
+PASS Ex. 4: V_L = V+ + V-, I_L = (V+ - V-)/Z0; V_L/I_L = Z_L; (1/2)Re{V_L I_L*} = 16 W: [14.1421-56.5685j  1.1314 -0.2828j 23.5294-44.1176j 16.     +0.j    ]
+SLIP notes p. 8: V(d) = V+ e^(j beta d) - V- e^(-j beta d) would give V(0) = V+ - V- (not the notes' own V_L): source (56.5685-14.1421j) vs recomputed (14.1421-56.5685j)
+== Lecture 37, slide 2: average power on a lossless line
+PASS <P(d)> = (1/2)Re{V I*} = |V+|^2/2Z0 - |V-|^2/2Z0 = |V+|^2 (1 - |Gamma_L|^2)/2Z0, the same at every d: [0.75 0.75]
+PASS hint Re[z - z*] = 0: the cross terms are imaginary: 0.0
+== Lecture 37, slides 6-9 and 15-16: the quarter-wave matching transformer
+PASS Z_L = 25.0: at d = 0.2500 lam, Z2 is real = 100.000; Zq = sqrt(Z0 Z2) = 70.711; matched input = 50: [100.+0.j  50.-0.j]
+PASS Z_L = 25.0: at d = 0.0000 lam, Z2 is real = 25.000; Zq = sqrt(Z0 Z2) = 35.355; matched input = 50: [25.+0.j 50.+0.j]
+PASS Z_L = 100.0: at d = 0.0000 lam, Z2 is real = 100.000; Zq = sqrt(Z0 Z2) = 70.711; matched input = 50: [100.+0.j  50.-0.j]
+PASS Z_L = 100.0: at d = 0.2500 lam, Z2 is real = 25.000; Zq = sqrt(Z0 Z2) = 35.355; matched input = 50: [25.-0.j 50.+0.j]
+PASS Z_L = (30+60j): at d = 0.0994 lam, Z2 is real = 222.076; Zq = sqrt(Z0 Z2) = 105.375; matched input = 50: [222.0759-0.j  50.    +0.j]
+PASS Z_L = (30+60j): at d = 0.3494 lam, Z2 is real = 11.257; Zq = sqrt(Z0 Z2) = 23.725; matched input = 50: [11.2574+0.j 50.    -0.j]
+PASS Z_L = (50+50j): at d = 0.0881 lam, Z2 is real = 130.902; Zq = sqrt(Z0 Z2) = 80.902; matched input = 50: [130.9017+0.j  50.    -0.j]
+PASS Z_L = (50+50j): at d = 0.3381 lam, Z2 is real = 19.098; Zq = sqrt(Z0 Z2) = 30.902; matched input = 50: [19.0983-0.j 50.    +0.j]
+PASS resistive load: d_q = 0 (Z_L > Z0, a maximum at the load), Zq = sqrt(Z_L Z0); notes Ex. 1: Zq = sqrt(25 x 50) = 35.36 ohm: [35.3553+0.j 50.    +0.j]
+PASS slide 10 design: Gamma_L = 0.2 + j0.6; |Gamma|, angle [deg]; VSWR: [ 0.2   +0.6j  0.6325+0.j  71.5651+0.j   4.4415+0.j ]
+PASS    d_max = 0.0994 lam, z = 4.4415, Zq = 105.37 ohm; d_min = 0.3494 lam, z = 0.22515, Zq = 23.72 ohm: [9.940000e-02+0.j 4.441500e+00-0.j 1.053746e+02+0.j 3.494000e-01+0.j
+ 2.251000e-01+0.j 2.372490e+01+0.j]
+PASS    slide 8's d_q from theta: d_max = lam theta/4pi; d_min = lam theta/4pi + lam/4 (mod lam/2): [0.0994 0.3494]
+PASS notes Ex. 2: Z_L = 50 + j50: VSWR 2.618, d1 = 0.25 - 0.162 = 0.0881 lam, Z(d1) = 130.9 ohm, Zq = 80.9 ohm: [2.618000e+00+0.j 8.810000e-02+0.j 1.309017e+02+0.j 8.090170e+01+0.j]
+== Lecture 37, slides 12-14: z_L = 4 matched at the nearest voltage minimum
+PASS Gamma_L = 0.6 (real, positive: a voltage maximum at the load); nearest minimum at d_q = lam/4; z2 = 0.25: [0.6 +0.j 0.25+0.j 0.25-0.j]
+PASS segment 2: Zq = Z0 sqrt(z2) = 0.5 Z0; load normalized to Zq = 0.5; input normalized to Zq = 2; Z_in,2 = 2 Zq = Z0: [0.5+0.j 0.5+0.j 2. +0.j 1. +0.j]
+PASS VSWR in segments 3, 2, 1 = 4, 2, 1: [4. 2. 1.]
+PASS the whole cascade by ABCD: Z_in = 50 ohm: (50+0j)
+PASS challenge (slide 12): Gamma in segment 3 has |Gamma| = 0.6, not 1 (so (d) is the false statement); d_q + lam/2 still matches: [ 0.6+0.j 50. +0.j]
+== Lecture 37, slide 11: anti-reflection coating (air n = 1, glass n = 1.8, MgF2 n = 1.38)
+PASS ideal coating index sqrt(1 x 1.8); bare-glass power reflectance; with a quarter-wave MgF2 layer: [1.3416e+00 8.1600e-02 8.0000e-04]
+
+SUMMARY: 68 PASS, 13 INK (chart readings within reading accuracy), 3 SLIP (documented slips), 0 FAIL

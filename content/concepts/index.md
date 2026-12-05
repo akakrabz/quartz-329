@@ -123,5 +123,7 @@ The lectures tell the story in order; the **topic pages** are where the content 
 - [[concepts/quarter-wave-transformer|Quarter- and half-wave transformers]] — Z_in Z_L = Z₀², current forcing; a half wave repeats the load
 - [[concepts/line-impedance-and-reflection-coefficient|Line impedance and the generalized reflection coefficient]] — Γ(d) = Γ_L e^(−2jβd) turns clockwise toward the generator; Z(d) = Z₀(1 + Γ)/(1 − Γ)
 - [[concepts/smith-chart|Smith chart]] — the Γ plane ruled in r and x: read z or Γ, rotate along the line, opposite point for y
+- [[concepts/vswr|Standing waves on a line and the VSWR]] — |V| swings by (1 ± |Γ|); VSWR = (1 + |Γ|)/(1 − |Γ|) = z(d_max); maxima at θλ/4π
+- [[concepts/impedance-matching|Power on a line and impedance matching]] — ⟨P⟩ = |V⁺|²(1 − |Γ_L|²)/2Z₀; a λ/4 section Z_q = √(Z₀Z₂) where Z₂ is real
 
 The electrostatic ↔ magnetostatic pairs (Coulomb ↔ Biot–Savart, Gauss ↔ Ampère, $V$ ↔ $\mathbf{A}$, $C$ ↔ $L$, …) are collected in the [[2-magnetostatics/index#the-dictionary-electrostatics--magnetostatics|dictionary]] on the Unit 2 page; the polarization ↔ magnetization pairs are on [[concepts/magnetization|Magnetization M and magnetization current]]. Following the course week by week? Use the [[index#by-lecture|lecture map]] on the home page.

@@ -38,7 +38,7 @@ The site is organized by **topic**. Each theme below groups the [[concepts/index
 
 **[[concepts/index#polarization-reflection-standing-waves|Polarization, reflection, standing waves]]** — [[concepts/group-velocity|Group velocity]] · [[concepts/wave-polarization|Wave polarization]] · [[concepts/reflection-and-transmission|Reflection and transmission]] · [[concepts/standing-waves|Standing waves]] · [[concepts/radiation-pressure|Radiation pressure]]
 
-**[[concepts/index#transmission-lines|Transmission lines]]** — [[concepts/telegraphers-equations|Telegrapher's equations]] · [[concepts/characteristic-impedance|Characteristic impedance]] · [[concepts/bounce-diagram|Bounce diagram]] · [[concepts/line-resonances|Line resonances]] · [[concepts/stub-input-impedance|Stub input impedance]] · [[concepts/quarter-wave-transformer|Quarter- and half-wave transformers]] · [[concepts/line-impedance-and-reflection-coefficient|Line impedance and Γ(d)]] · [[concepts/smith-chart|Smith chart]]
+**[[concepts/index#transmission-lines|Transmission lines]]** — [[concepts/telegraphers-equations|Telegrapher's equations]] · [[concepts/characteristic-impedance|Characteristic impedance]] · [[concepts/bounce-diagram|Bounce diagram]] · [[concepts/line-resonances|Line resonances]] · [[concepts/stub-input-impedance|Stub input impedance]] · [[concepts/quarter-wave-transformer|Quarter- and half-wave transformers]] · [[concepts/line-impedance-and-reflection-coefficient|Line impedance and Γ(d)]] · [[concepts/smith-chart|Smith chart]] · [[concepts/vswr|VSWR]] · [[concepts/impedance-matching|Power on a line and impedance matching]]
 
 ### [[0-toolkit/index|Toolkit]] — the mathematics assumed
 [[0-toolkit/01-coordinates-and-differential-elements|Coordinates and differential elements]] · [[0-toolkit/02-vector-calculus-cheatsheet|Vector calculus cheat sheet]] · [[0-toolkit/03-units-and-constants|Units and constants]] · [[0-toolkit/04-errata-in-the-course-materials|Errata in the course materials]] · **[[0-toolkit/05-midterm-2-summary|Midterm 2 equation summary]]** · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide (pl.vops.ch)]] · **[[0-toolkit/07-wave-parameters-map|Wave parameters on one page]]** · **[[0-toolkit/08-waves-in-media-figures|Waves in media — figures]]** · **[[0-toolkit/09-midterm-3-summary|Midterm 3 equation summary]]**
@@ -101,8 +101,11 @@ Lectures 20–26 were written from the course notes; their slides were added aft
 32. [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Input impedance and microwave resonators]]
 33. [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Half-wave and quarter-wave transformers]]
 34. [[4-transmission-lines/34-line-termination|Line termination: line impedance and the generalized reflection coefficient]]
+35. [[4-transmission-lines/35-smith-chart-examples|Smith chart examples]]
+36. [[4-transmission-lines/36-standing-waves-and-vswr|Standing waves on a line and the VSWR]]
+37. [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Average power and quarter-wave matching]]
 
-Lectures 31–34 came after Midterm 3, which stopped at multi-line circuits (Lecture 30); they are final-exam material. Not on the site yet: VSWR, impedance matching on the Smith chart, and distribution networks.
+Lectures 31–37 came after Midterm 3, which stopped at multi-line circuits (Lecture 30); they are final-exam material. Not on the site yet: single-stub matching (Lecture 38) and distribution networks.
 
 ## Conventions used throughout
 

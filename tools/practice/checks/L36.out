@@ -1,0 +1,45 @@
+== 36.1 five loads on 50 ohm
+PASS |Gamma_L|: [0.      0.33333 0.33333 0.44721 1.     ]
+PASS VSWR for the first four (the fifth is infinite): [1.      2.      2.      2.61803]
+PASS first voltage maximum: 100 ohm at the load, 25 ohm at lam/4, 50 + j50 at 0.0881 lam, j50 at lam/8: [0.     0.25   0.0881 0.125 ]
+== 36.2 Gamma_L = 0.4 at -90 deg, |V+| = 5 V, Z0 = 50
+PASS theta = 270 deg; d_max = 0.375 lam; d_min = 0.125 lam; VSWR = 7/3: [2.70000e+02 3.75000e-01 1.25000e-01 2.33333e+00]
+PASS sampled: d_max, V_max, d_min, V_min, current maximum position: [0.375 7.    0.125 3.    0.125]
+PASS current extremes: 7/50 = 0.14 A at d_min, 3/50 = 0.06 A at d_max; z(d_min) = 3/7: [0.14   +0.j 0.06   +0.j 0.42857-0.j]
+PASS z_L = (1 + Gamma_L)/(1 - Gamma_L) = 0.724 - j0.690: (0.72414-0.68966j)
+== 36.3 true or false
+PASS (a) |Gamma| does not depend on the generator: VSWR for two source voltages is the same: [2. 2.]
+PASS (b) same |Gamma|, different angles: same VSWR: [3. 3.]
+PASS (d) z(d_min) = 1/VSWR, real (example Gamma = 0.5j): (0.33333-0j)
+PASS (e) consecutive maxima lam/2 apart (sampled over 1 lam): [0.5]
+PASS (f) |Gamma| = 1 for z = -j3: 1.0
+== 36.4 z_L = 0.4 - j0.8
+PASS Gamma_L; |.|, angle; VSWR: [-7.692000e-02-0.61538j  6.201700e-01+0.j      -9.712502e+01+0.j
+  4.265560e+00+0.j     ]
+PASS theta = 262.9 deg -> d_max = 0.3651 lam; d_min = 0.1151 lam (first); WTG of z_L 0.3849: [0.3651 0.1151 0.3849]
+PASS z(d_max) = VSWR; y(d_min) = VSWR: [4.26556+0.j 4.26556+0.j]
+== 36.5 slotted line: VSWR = 3, first minimum 0.1 lam from the load, |V_min| = 6 V, Z0 = 50
+PASS |Gamma| = 0.5; Gamma_L |.|, angle; z_L; Z_L [ohm]: [   0.5     +0.j         0.5     +0.j      -108.      +0.j
+    0.48107 -0.61004j   24.05362-30.5018j ]
+PASS check: z_L carried 0.1 lam toward the generator is 1/3 (the minimum): (0.33333+0j)
+PASS P_L = (1/2)(6^2)/(50/3) = 1.08 W; |V+| = 6/0.5 = 12 V; V_max = 18 V; P from |V+|: 144/100 x 0.75: [ 1.08 12.   18.    1.08]
+== 36.6 Z0 = 50, Z_L = 30 + j40, l = 0.3 lam
+PASS Gamma_L = j0.5; VSWR = 3; d_max = lam/8; d_min = 3 lam/8: [0.   +0.5j 3.   +0.j  0.125+0.j  0.375+0.j ]
+PASS z_in (tangent form) = rotation; Z_in [ohm]: [ 0.4081 -0.44021j  0.4081 -0.44021j 20.405 -22.01065j]
+PASS |V| ratio between the maximum and the input: |1 + 0.5| / |1 + Gamma(0.3 lam)|: 1.84328
+== 36.7 V_g = 10 V, Z_g = 50, Z0 = 50, Z_L = 100 - j100, l = 0.5 lam
+PASS Gamma_L; |.|, angle; VSWR: [  0.53846-0.30769j   0.62017+0.j      -29.74488+0.j
+   4.26556+0.j     ]
+PASS half wave: Z_in = Z_L; V(l) [V]; |V(l)|: [100.     -100.j        7.69231  -1.53846j   7.84465  +0.j     ]
+PASS |V+| = 5 V (Z_g = Z0 launches V_g/2, then half a wavelength to the load); angle of V+ [deg]: [  5. 180.]
+PASS theta = 330.3 deg: d_max = 0.4587 lam, d_min = 0.2087 lam; V_max = 8.10 V, V_min = 1.90 V (sampled): [0.45869 0.20869 8.10087 1.89913]
+PASS |V_L| = 5|1 + Gamma_L| = |V(l)|; P_L = (25/100)(1 - |Gamma_L|^2): [7.84465 0.15385 0.15385]
+== 36.8 Z0 = 75, VSWR = 2, first maximum at 0.05 lam, |V(d_max)| = 12 V, Z_g = 75, l = 0.55 lam
+PASS Gamma_L = (1/3) at 36 deg; z_L; Z_L [ohm]: [  0.33333 +0.j       36.      +0.j        1.55464 +0.68534j
+ 116.59772+51.40082j]
+PASS Z(d_max) = 150 ohm; P_L = (1/2)(144/150) = 0.48 W; V_g = -12 (75 + 150)/150 = -18 V: [150.  +0.j   0.48+0.j -18.  +0.j]
+PASS V+ = 9 at -18 deg; V- = 3 at +18 deg: [  9. -18.   3.  18.]
+PASS V_L; I_L; V_L/I_L = Z_L; (1/2)Re{V_L I_L*}: [1.1412680e+01-1.854100e+00j 7.6080000e-02-4.944000e-02j
+ 1.1659772e+02+5.140082e+01j 4.8000000e-01+0.000000e+00j]
+
+SUMMARY: 30 PASS, 0 FAIL

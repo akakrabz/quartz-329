@@ -1,0 +1,25 @@
+== 36.1
+PASS VSWR for 100, 25, 50+j50 ohm: computed [2.    2.    2.618], page [2, 2, 2.62]
+PASS first maximum for 100, 25, 50+j50 ohm [lam]: computed [0.     0.25   0.0881], page [0, 0.25, 0.088]
+PASS j50: max at lam/8, a null at 3 lam/8 (min/max ratio about 0): computed [0.125 0.375 0.   ], page [0.125, 0.375, 0]
+== 36.2
+PASS d_max, d_min, VSWR, current maximum position: computed [0.375  0.125  2.3333 0.125 ], page [0.375, 0.125, 2.3333333333333335, 0.125]
+PASS with |V+| = 5 V: V_max, V_min [V]; I_max, I_min [A]: computed [7.   3.   0.14 0.06], page [7, 3, 0.14, 0.06]
+== 36.4
+PASS VSWR; d_min (first); d_max: computed [4.2656 0.1151 0.3651], page [4.27, 0.115, 0.365]
+== 36.5
+PASS Z_L [ohm]: computed (24.0536-30.5018j), page (24.1-30.5j)
+PASS check: VSWR 3, first minimum 0.1 lam: computed [3.  0.1], page [3, 0.1]
+PASS P_L [W]; V_max [V]; |V+| = (Vmax+Vmin)/2 [V]: computed [ 1.08 18.   12.  ], page [1.08, 18, 12]
+== 36.6
+PASS VSWR; d_max; d_min; Z_in at 0.3 lam [ohm]: computed [ 3.    +0.j      0.125 +0.j      0.375 +0.j     20.405-22.0106j], page [3, 0.125, 0.375, (20.4-22j)]
+== 36.7
+PASS V(l) [V]; |V_L| [V]; V_max, V_min [V]; d_max, d_min [lam]: computed [7.6923-1.5385j 7.8446+0.j     8.1009+0.j     1.8991+0.j
+ 0.4588+0.j     0.2088+0.j    ], page [(7.69-1.54j), 7.84, 8.1, 1.9, 0.459, 0.209]
+PASS |V+| = (Vmax + Vmin)/2 [V]; P_L [W]: computed [5.     0.1538], page [5, 0.154]
+== 36.8
+PASS Z_L [ohm]; V_L [V]; I_L [A]; P_L [W]: computed [1.165977e+02+5.14008e+01j 1.141270e+01-1.85410e+00j
+ 7.610000e-02-4.94000e-02j 4.800000e-01+0.00000e+00j], page [(116.6+51.4j), (11.41-1.85j), (0.0761-0.0494j), 0.48]
+PASS V_in [V]; V_g = V_in + 75 I_in [V]; first maximum [lam]: computed [-12.  -0.j -18.  -0.j   0.05+0.j], page [-12, -18, 0.05]
+
+SUMMARY: 14 PASS, 0 FAIL

@@ -1,0 +1,28 @@
+== 37.1
+PASS VSWR 1.5: fraction reflected (Pf - PL)/Pf: computed 0.04, page 0.04
+PASS VSWR 2: fraction reflected (Pf - PL)/Pf: computed 0.1111, page 0.1111111111111111
+PASS VSWR 3: fraction reflected (Pf - PL)/Pf: computed 0.25, page 0.25
+PASS VSWR 5.83: fraction reflected (Pf - PL)/Pf: computed 0.5, page 0.5
+== 37.2
+PASS inputs with Z_q = 100, 25, 61.24 ohm: computed [50.    +0.j 50.    -0.j 49.9996+0.j], page [50, 50, 50]
+== 37.3
+PASS (e) section moved lam/4 farther: Z_in [ohm]: computed (342.7045+0.2003j), page 342.7
+PASS (e) moved lam/2 farther: still 50 ohm: computed (49.9999-0.0292j), page 50
+== 37.4
+PASS |V+| = 10 V; P_forward, P_reflected, P_L [W]: computed [10.    1.    0.25  0.75], page [10, 1, 0.25, 0.75]
+== 37.5
+PASS real points: (d, Z) = (0.088, 19.1) and (0.338, 130.9): computed [8.810000e-02 1.909830e+01 3.381000e-01 1.309015e+02], page [0.088, 19.1, 0.338, 130.9]
+PASS both designs give 50 ohm: computed [49.9945+0.0029j 49.9979-0.0029j], page [50, 50]
+== 37.6
+PASS Z at lam/4 from 12.5 ohm [ohm]; 100 ohm section there; 25 ohm section at the load: computed [200.-0.j  50.+0.j  50.-0.j], page [200, 50, 50]
+== 37.7
+PASS 1.2 GHz: Z_in [ohm]; |Gamma|; fraction reflected: computed [5.2507e+01+10.9117j 1.0860e-01 +0.j     1.1800e-02 +0.j    ], page [(52.5+10.9j), 0.109, 0.0118]
+PASS 0.8 GHz: Z_in [ohm]; |Gamma|; fraction reflected: computed [5.2507e+01-10.9117j 1.0860e-01 +0.j     1.1800e-02 +0.j    ], page [(52.5-10.9j), 0.109, 0.0118]
+== 37.8
+PASS unmatched: P_L [W] (any length): computed 0.15, page 0.15
+PASS design: d_max [lam]; Z_q [ohm]: computed [9.940000e-02 1.053743e+02], page [0.099, 105.4]
+PASS matched: P_L [W]: computed 0.25, page 0.25
+PASS segment 3: largest (at the section), smallest (at the load) [V]: computed [10.5375  8.6603  8.6603], page [10.54, 8.66, 8.66]
+PASS section: V_max (load end), V_min (input end) [V]: computed [10.5375  5.     10.5375  5.    ], page [10.54, 5.0, 10.54, 5.0]
+
+SUMMARY: 18 PASS, 0 FAIL

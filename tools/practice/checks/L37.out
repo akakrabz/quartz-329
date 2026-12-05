@@ -1,0 +1,41 @@
+== 37.1 from VSWR to power
+PASS |Gamma| for VSWR 1.5, 2, 3, 5.83: [0.2     0.33333 0.5     0.70711]
+PASS fraction reflected |Gamma|^2: [0.04    0.11111 0.25    0.5    ]
+PASS fraction delivered 1 - |Gamma|^2: [0.96    0.88889 0.75    0.5    ]
+== 37.2 resistive loads on 50 ohm; section at 2.5 GHz with v = 2e8 m/s
+PASS Z_q for 200, 12.5, 75 ohm: [100.       25.       61.23724]
+PASS each input is 50 ohm: [50.-0.j 50.+0.j 50.-0.j]
+PASS lambda in the section = 8 cm; length = 2 cm: [0.08 0.02]
+== 37.3 true or false (z_L = 4 matched at the nearest minimum as the example)
+PASS (a) |Gamma| in segment 2 = 1/3, not |Gamma_L| = 0.6: [0.33333 0.6    ]
+PASS (b) Z looking into segment 2 = 50: (50+0j)
+PASS (c) at a maximum Z2 = Z0 S > Z0, so Z_q = Z0 sqrt(S) > Z0 (S = 2.618 example): [1.]
+PASS (e) the same Z_q a quarter wave farther out: Z_in = Z_q^2/(Z0/S) = Z0 S^2 = 342.7 ohm, no match: (342.7051+0j)
+== 37.4 |V+| = 10 V, Z0 = 50, Z_L = 150
+PASS P_forward = 1 W; Gamma = 0.5; P_reflected = 0.25 W; P_L = 0.75 W: [1.   0.5  0.25 0.75]
+PASS V_L = 15 V, I_L = 0.1 A, (1/2) V_L I_L = 0.75 W; V_max = 15 V at the load, V_min = 5 V at lam/4: [15.    0.1   0.75 15.    5.  ]
+== 37.5 Z_L = 25 - j25: both choices
+PASS Gamma_L; |.|, angle; VSWR: [  -0.2    -0.4j    0.44721+0.j  -116.56505+0.j     2.61803+0.j ]
+PASS theta = 243.4 deg: d_max = 0.3381 lam; d_min = 0.0881 lam (comes first): [0.3381 0.0881]
+PASS Z2 at d_min = 19.10 ohm, Z_q = 30.90 ohm; at d_max Z2 = 130.9 ohm, Z_q = 80.90 ohm: [ 19.0983-0.j  30.9017+0.j 130.9017+0.j  80.9017+0.j]
+PASS both cascades give 50 ohm: [50.+0.j 50.-0.j]
+PASS product of the two Z_q = Z0^2: 2500.0
+== 37.6 Z_L = 12.5 ohm on 50 ohm
+PASS Gamma_L = -0.6: a minimum at the load, nearest maximum at lam/4 where Z = 200 ohm: [ -0.6+0.j 200. +0.j]
+PASS section at the maximum: Z_q = 100 ohm; its load normalized to Z_q = 2; VSWR 2; input 50 ohm: [100.+0.j   2.+0.j   2.+0.j  50.-0.j]
+PASS section at the load instead: Z_q = 25 ohm; load normalized to 25 = 0.5; VSWR 2; input 50: [25. +0.j  0.5+0.j  2. +0.j 50. +0.j]
+PASS VSWR in segment 3 (load to section) = 4 in the first design: 4.0
+== 37.7 Z_L = 100, Z0 = 50, Z_q = 70.71 at 1 GHz; at 1.2 GHz
+PASS section is 0.3 lam at 1.2 GHz; Z_in [ohm]; Gamma_in |.|, angle; VSWR; fraction reflected: [3.000000e-01 +0.j      5.250699e+01+10.91166j 1.086100e-01 +0.j
+ 7.098454e+01 +0.j      1.243680e+00 +0.j      1.180000e-02 +0.j     ]
+PASS without the section: |Gamma| = 1/3, fraction 1/9: [0.33333 0.11111]
+PASS at 0.8 GHz (0.2 lam): Z_in is the conjugate, same |Gamma|: [52.50699-10.91166j  0.10861 +0.j     ]
+== 37.8 V_g = 10 V, Z_g = 50, Z0 = 50, Z_L = 30 + j60; QWT at d_max
+PASS |V+| = 5 V, P_forward = 0.25 W; |Gamma_L|^2 = 0.4; P_L unmatched = 0.15 W, matched 0.25 W: [5.   0.25 0.4  0.15 0.25]
+PASS Z_q = 105.37 ohm at d_max = 0.0994 lam; VSWR in segment 3 = 4.442, in segment 2: Z2/Z_q = 2.107: [1.0537455e+02 9.9400000e-02 4.4415200e+00 2.1074900e+00]
+PASS segment 3 forward amplitude |V3+| = 6.455 V; V_max = 10.54 V (at the section); the pattern minimum 2.37 V would be at d_min = 0.349 lam, beyond the section: [ 6.45497 10.53746  2.37249  0.3494 ]
+PASS smallest amplitude on segment 3 (0 <= d <= d_max) is at the load: |V_L| = |V3+||1 + Gamma_L| = 8.66 V (sampled): [8.66025 8.66025]
+PASS check: at the section Z2 = 222.1 ohm carries 0.25 W, so |V| = sqrt(2 P Z2): 10.53746
+PASS segment 2: |V2+| = 7.769 V, V_max = 10.54 V (load end), V_min = 5 V (input end, where Z = 50): [ 7.76873 10.53746  5.     ]
+
+SUMMARY: 30 PASS, 0 FAIL

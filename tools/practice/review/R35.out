@@ -1,0 +1,25 @@
+== 35.1
+PASS y for z = 1+j, 0.5-j0.5, 2, j (Y0 = 1): computed [0.5-0.5j 1. +1.j  0.5+0.j  0. -1.j ], page [(0.5-0.5j), (1+1j), 0.5, (-0-1j)]
+PASS a quarter-wave ladder turns z = 1+j into its reciprocal: computed (0.5-0.5j), page (0.5-0.5j)
+== 35.2
+PASS Z_in [ohm]; y_in: computed [104.8284-83.5009j   0.4377 +0.3487j], page [(104.8-83.5j), (0.44+0.35j)]
+== 35.3
+PASS (a) 0.3 lam backward = 0.2 lam forward: ladder 0.5 lam returns the load: computed (37-12j), page (37-12j)
+PASS (d) a reactive load stays reactive after any length: computed -0.0, page 0
+== 35.4
+PASS Z_L [ohm]; y_L: computed [98.4821+50.7306j  0.4012 -0.2067j], page [(98.5+50.7j), (0.4-0.21j)]
+== 35.5
+PASS Z_in [ohm]; Y_in [mS]: computed [13.3709-51.4659j  4.7288+18.2018j], page [(13.4-51.5j), (4.73+18.2j)]
+== 35.6
+PASS Z_in [ohm]; V(l) [V]; I(l) [A]; <P> [W]: computed [20.  -10.j    6.   -2.j    0.28 +0.04j  0.8  +0.j  ], page [(20-10j), (6-2j), (0.28+0.04j), 0.8]
+PASS V_L [V]; I_L [A]; load power [W]: computed [ 2.  -14.j   -0.04 -0.12j  0.8  +0.j  ], page [(2-14j), (-0.04-0.12j), 0.8]
+== 35.7
+PASS (a) z at 0.125 lam (Z0 = 50, load 100 ohm): computed (0.8-0.6j), page (0.8-0.6j)
+PASS (b) open stub 0.1 lam: y_stub: computed (-0+0.7265j), page 0.727j
+PASS (c), (d) y11 = z_in; Z_in [ohm]: computed [ 0.8 +1.3265j 40. +66.3271j], page [(0.8+1.327j), (40+66.3j)]
+PASS (e) without the stub [ohm]: computed (40+30j), page (40+30j)
+== 35.8
+PASS Z_A, Z_B, Z_J [ohm]; Z_in [ohm]: computed [ 25.     +0.j      0.    +75.j     22.5    +7.5j   106.7169+25.236j], page [25, 75j, (22.5+7.5j), (106.7+25.2j)]
+PASS (d) the wrong normalization (B treated as 50 ohm line) [ohm]: computed (125.9159+23.0775j), page (125.9+23.1j)
+
+SUMMARY: 15 PASS, 0 FAIL

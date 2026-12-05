@@ -1,6 +1,6 @@
 ---
 title: "Hard problems"
-description: "All 122 hard practice problems for Lectures 2–34, by lecture. Hard = exam length, in several parts; about 20–40 min each."
+description: "All 128 hard practice problems for Lectures 2–37, by lecture. Hard = exam length, in several parts; about 20–40 min each."
 tags: [practice]
 ---
 
@@ -228,3 +228,18 @@ tags: [practice]
 
 - [[practice/34-line-impedance-and-reflection-coefficient#347-a-driven-line-from-source-to-load|34.7 A driven line from source to load]] — line impedance · generalized reflection coefficient
 - [[practice/34-line-impedance-and-reflection-coefficient#348-a-series-rlc-load-at-three-frequencies|34.8 A series RLC load at three frequencies]] — load reflection coefficient · line impedance · Smith chart
+
+## Lecture 35 · Smith chart examples
+
+- [[practice/35-smith-chart-examples#357-a-stub-across-the-line|35.7 A stub across the line]] — Smith chart · line impedance · shunt elements
+- [[practice/35-smith-chart-examples#358-two-branches-of-different-impedance|35.8 Two branches of different impedance]] — Smith chart · line impedance · shunt elements
+
+## Lecture 36 · Standing waves on a line and the VSWR
+
+- [[practice/36-vswr#367-the-whole-pattern-of-a-driven-line|36.7 The whole pattern of a driven line]] — VSWR · voltage maximum and minimum · line impedance
+- [[practice/36-vswr#368-from-a-measurement-to-the-load-voltage-and-current|36.8 From a measurement to the load voltage and current]] — VSWR · slotted-line measurement · voltage maximum and minimum
+
+## Lecture 37 · Average power and quarter-wave matching
+
+- [[practice/37-quarter-wave-matching#377-away-from-the-design-frequency|37.7 Away from the design frequency]] — quarter-wave matching · impedance matching
+- [[practice/37-quarter-wave-matching#378-what-matching-buys|37.8 What matching buys]] — quarter-wave matching · average power on a line

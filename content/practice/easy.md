@@ -1,6 +1,6 @@
 ---
 title: "Easy problems"
-description: "All 160 easy practice problems for Lectures 2–34, by lecture. Easy = one law or definition and at most two steps; about 2–5 min each."
+description: "All 172 easy practice problems for Lectures 2–37, by lecture. Easy = one law or definition and at most two steps; about 2–5 min each."
 tags: [practice]
 ---
 
@@ -266,3 +266,24 @@ tags: [practice]
 - [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false|34.2 Gamma along the line, true or false]] — true or false · generalized reflection coefficient · *modelled on SP18 Exam 3 #1(vi)*
 - [[practice/34-line-impedance-and-reflection-coefficient#343-the-rotation-that-went-the-wrong-way|34.3 The rotation that went the wrong way]] — find the error · generalized reflection coefficient
 - [[practice/34-line-impedance-and-reflection-coefficient#344-where-on-the-chart|34.4 Where on the chart]] — multiple choice · Smith chart
+
+## Lecture 35 · Smith chart examples
+
+- [[practice/35-smith-chart-examples#351-opposite-points|35.1 Opposite points]] — Smith chart · normalized impedance
+- [[practice/35-smith-chart-examples#352-load-to-input-on-a-75-ω-line|35.2 Load to input on a 75 Ω line]] — Smith chart · line impedance
+- [[practice/35-smith-chart-examples#353-rotation-facts-true-or-false|35.3 Rotation facts, true or false]] — Smith chart · true or false
+- [[practice/35-smith-chart-examples#354-input-to-load|35.4 Input to load]] — Smith chart · line impedance
+
+## Lecture 36 · Standing waves on a line and the VSWR
+
+- [[practice/36-vswr#361-five-loads-five-vswrs|36.1 Five loads, five VSWRs]] — VSWR · load reflection coefficient
+- [[practice/36-vswr#362-where-are-the-peaks|36.2 Where are the peaks?]] — VSWR · voltage maximum and minimum
+- [[practice/36-vswr#363-vswr-facts-true-or-false|36.3 VSWR facts, true or false]] — VSWR · true or false
+- [[practice/36-vswr#364-read-it-off-the-chart|36.4 Read it off the chart]] — VSWR · Smith chart
+
+## Lecture 37 · Average power and quarter-wave matching
+
+- [[practice/37-quarter-wave-matching#371-from-vswr-to-power|37.1 From VSWR to power]] — power reflection · VSWR
+- [[practice/37-quarter-wave-matching#372-quarter-wave-sections-for-resistive-loads|37.2 Quarter-wave sections for resistive loads]] — quarter-wave matching · impedance matching
+- [[practice/37-quarter-wave-matching#373-the-matched-line-true-or-false|37.3 The matched line, true or false]] — quarter-wave matching · true or false
+- [[practice/37-quarter-wave-matching#374-one-watt-forward|37.4 One watt forward]] — average power on a line · power reflection

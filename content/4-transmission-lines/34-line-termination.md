@@ -6,7 +6,7 @@ lecture: 34
 aliases: ["Line termination", "Lect34 Line termination", "Line impedance and generalized reflection coefficient"]
 ---
 
-*Lecture 34 · slides "Lecture 34 — Line Impedance; Generalized Reflection Coefficient" (`Lect34-Line termination.pdf`, 10 slides; annotated copy of Nov 13, ink on slides 2–6) · prev: [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] · next: Smith chart and VSWR, not on the site yet · worked twin: [[exams/e3-steady-state-lines#s5-the-reflection-coefficient-along-the-line|The reflection coefficient along the line]] · practice: [[practice/34-line-impedance-and-reflection-coefficient|8 problems]]*
+*Lecture 34 · slides "Lecture 34 — Line Impedance; Generalized Reflection Coefficient" (`Lect34-Line termination.pdf`, 10 slides; annotated copy of Nov 13, ink on slides 2–6) · prev: [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] · next: [[4-transmission-lines/35-smith-chart-examples|Lecture 35]] · worked twin: [[exams/e3-steady-state-lines#s5-the-reflection-coefficient-along-the-line|The reflection coefficient along the line]] · practice: [[practice/34-line-impedance-and-reflection-coefficient|8 problems]]*
 
 *After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
 
@@ -239,7 +239,7 @@ The first is a circle for each $r$, the second a circle for each $x$: a bilinear
 >
 > Check: the power into the line, $\tfrac12\text{Re}\{\tilde V(\ell)\tilde I(\ell)^*\}$ with $\tilde I(\ell) = \tilde V(\ell)/Z(\ell)$, is also 0.222 W.
 
-The notes close by pointing to the course's Smith-chart tool, which marks $z(d)$ and, across from it, $y(d)$ on the constant-$\lvert\Gamma_L\rvert$ circle. It also prints the real value $z(d_{\max})$, the VSWR, which is the subject of the lectures that follow.
+The notes close by pointing to the course's Smith-chart tool, which marks $z(d)$ and, across from it, $y(d)$ on the constant-$\lvert\Gamma_L\rvert$ circle. It also prints the real value $z(d_{\max})$, the VSWR, which is the subject of [[4-transmission-lines/36-standing-waves-and-vswr|Lecture 36]].
 
 > [!tip] Practice this lecture
 > [[practice/34-line-impedance-and-reflection-coefficient|8 practice problems]] — 4 easy, 2 medium, 2 hard — each with a folded hint and a worked solution. Start with [[practice/34-line-impedance-and-reflection-coefficient#341-five-loads|34.1 Five loads]]; the [[practice/index|practice hub]] has the whole bank by difficulty and by topic.

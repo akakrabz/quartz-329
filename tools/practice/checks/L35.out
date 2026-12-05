@@ -1,0 +1,51 @@
+== 35.1 opposite points
+PASS y = 1/z for (a)-(d): [0.5-0.5j 1. +1.j  0.5+0.j  0. -1.j ]
+PASS Y = y/50 [mS] for (a)-(d): [10.-10.j 20.+20.j 10. +0.j  0.-20.j]
+PASS opposite point: Gamma(y) = -Gamma(z); a quarter wave of line gives the same point: [-0.2-0.4j  0.5-0.5j]
+PASS (e) z = 0 (short) -> Gamma = -1, opposite Gamma = +1: y infinite (an open in admittance terms): -1.0
+== 35.2 75 ohm line, Z_L = 150 + j75, l = 0.1 lam
+PASS z_L; Gamma_L; |Gamma|, angle; WTG start, end: [ 2.     +1.j   0.4    +0.2j  0.44721+0.j  26.56505+0.j   0.2131 +0.j
+  0.3131 +0.j ]
+PASS z_in (rotation) = tangent form; Z_in [ohm]; y_in: [  1.39771 -1.11335j   1.39771 -1.11335j 104.82843-83.50088j
+   0.43772 +0.34867j]
+   z_in = 1.3977-1.1133j, Z_in = 104.828-83.501j, y_in = 0.4377+0.3487j, Gamma_in angle = -45.43
+== 35.3 true or false
+PASS (a) 0.3 lam toward the load = 0.2 lam toward the generator: (0.06275-0.39505j)
+PASS (b) opposite point = z a quarter wave away, either direction: [1.-1.j 1.-1.j]
+PASS (c) 0.45 + 0.2 = 0.65 -> 0.15 on the WTG scale: 0.15
+PASS (d) a rim point stays on the rim: |Gamma| after 0.17 lam for z = j2: 1.0
+PASS (e) parallel: y = y1 + y2 (Z1 = 50, Z2 = -j50 on a 50 ohm system): y; check 1/(1/Z1 + 1/Z2)/50: [1. +1.j  0.5-0.5j]
+PASS (f) counter-clockwise is toward the load: z at 0.1 lam toward the load differs from toward the generator: [1.]
+== 35.4 Z_in = 25 - j25 on 50 ohm, l = 0.2 lam: the load
+PASS Gamma_in; |Gamma|, angle; WTL start, end: [-2.0000000e-01-0.4j  4.4721000e-01+0.j  -1.1656505e+02+0.j
+  8.8100000e-02+0.j   2.8810000e-01+0.j ]
+PASS Gamma_L |.|, angle; z_L; Z_L [ohm]; y_L: [ 0.44721 +0.j      27.43495 +0.j       1.96964 +1.01461j
+ 98.48214+50.73055j  0.40124 -0.20669j]
+PASS check: z_L carried 0.2 lam toward the generator is 0.5 - j0.5: (0.5-0.5j)
+== 35.5 Z_L = 25 + j50, l = 0.1 lam, capacitor -j50 ohm across the input
+PASS z_in,TL = rotation; Gamma_L |.|, angle; WTG start, end: [ 3.69504+1.40511j  0.62017+0.j      82.87498+0.j       0.1349 +0.j
+  0.2349 +0.j     ]
+PASS z_in,TL; y_in,TL; y_s = j1; y_in; z_in: [3.69504+1.40511j 0.23644-0.08991j 0.     +1.j      0.23644+0.91009j
+ 0.26742-1.02932j]
+PASS Z_in [ohm]; Y_in [mS]: [13.37091-51.46595j  4.72884+18.20176j]
+PASS Z_in = (-j50) || Z_in,TL: (13.37091-51.46595j)
+== 35.6 driven line: V_g = 20 V, R_g = 50, Z0 = 50, l = 1.25 lam, Z_L = 100 + j50
+PASS Gamma_L; Gamma_in = -Gamma_L (two and a half turns); z_in = 1/z_L; Z_in [ohm]: [ 0.4 +0.2j -0.4 -0.2j  0.4 -0.2j  0.4 -0.2j 20. -10.j ]
+PASS V(l) [V]; |V(l)|, angle; I(l) [A]; |I(l)|, angle: [  6.     -2.j     6.32456+0.j   -18.43495+0.j     0.28   +0.04j
+   0.28284+0.j     8.1301 +0.j  ]
+PASS <P> = (1/2)|I|^2 R_in = 0.8 W; = (|V_g|^2/8Z0)(1 - |Gamma_L|^2) because Z_g = Z0: [0.8 0.8 0.8]
+PASS V_L, I_L from the line's chain matrix; V_L/I_L = Z_L; load power: [ 2.e+00-14.j   -4.e-02 -0.12j  1.e+02+50.j    8.e-01 +0.j  ]
+== 35.7 main line z_L = 2, total 0.375 lam; open stub 0.1 lam across at d = 0.125 lam
+PASS z(0.125 lam) = rotation; y there: [0.8-0.6j 0.8-0.6j 0.8+0.6j]
+PASS open stub 0.1 lam: y_stub = j tan(36 deg): 0.72654j
+PASS y11; then a quarter wave more: z_in = 1/z11 = y11; Z_in [ohm]: [ 0.8 +1.32654j  0.8 +1.32654j 40. +66.32713j]
+PASS Gamma at the input |.|, angle; VSWR on the first 0.25 lam: [ 0.59997 62.18476  3.99962]
+PASS without the stub the input would be z = 1/(0.8 - j0.6) = 0.8 + j0.6: (0.8+0.6j)
+== 35.8 two branches of different Z0, fed by 0.2 lam of 50 ohm
+PASS Z_A = 25 ohm; Z_B = j75 ohm; Y_J [S]; Z_J [ohm]: [25.  +0.000e+00j  0.  +7.500e+01j  0.04-1.333e-02j 22.5 +7.500e+00j]
+PASS z_J; Gamma_J |.|, angle; z_in; Z_in [ohm]: [  0.45    +0.15j      0.39108 +0.j      158.83874 +0.j
+   2.13434 +0.50472j 106.71694+25.236j  ]
+PASS the wrong way (stub B normalized as if it were 50 ohm): z_J, Z_in [ohm]: [  0.4     +0.2j     125.91592+23.07746j]
+PASS    its value [ohm] (about 18% off in resistance): (125.91592+23.07746j)
+
+SUMMARY: 32 PASS, 0 FAIL
