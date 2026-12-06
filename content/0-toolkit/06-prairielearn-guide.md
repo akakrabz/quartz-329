@@ -153,3 +153,5 @@ The same three steps for either exam: the concept checks, then the exam-style se
 | 3. The timed practice exam, last | Practice Exam 1 | Practice Exam 2 |
 
 Afterwards, sort every lost point the way the past-paper recipe does ([[exams/midterm-2#past-papers|Midterm 2]], [[exams/midterm-3#past-papers|Midterm 3]]) and fix the cheapest pile first. For Midterm 1 there is no timed set: Practice 4 first, then Practice 1 and Practice 2 ([[exams/midterm-1#where-to-practise|Midterm 1 review]]).
+
+**For the final** ([[exams/final#where-to-practise|Final exam]]): nothing on the server covers Lectures 31–37, which the student's note gives six of the nine questions. For the three questions from the midterms, one timed run of each is enough: Practice 1 (the Exam 1 problems), Practice Exam 1 (Midterm 2) and Practice Exam 2 (Midterm 3). The Smith-chart practice is on the site: practice sets 34–37 and the [[exams/final-practice|practice final]].

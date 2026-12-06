@@ -1,0 +1,44 @@
+PASS  P1 Z_in by matrix [ohm]: computed (39.16397-69.12363j), page (39.2-69.1j)
+PASS  P1 Z_in by tangent formula [ohm]: computed (39.16397-69.12363j), page (39.2-69.1j)
+PASS  P1 Y_in [mS]: computed (6.20479+10.95133j), page (6.2+10.95j)
+PASS  P1 first V_max by scan [lambda]: computed 0.11511, page 0.115
+PASS  P1 first V_min by scan [lambda]: computed 0.3651, page 0.365
+PASS  P1 VSWR by scan: computed 4.26556, page 4.27
+PASS  P2 Z_L by inverse tangent formula [ohm]: computed (23.87642+24.69202j), page (23.9+24.7j)
+PASS  P2 forward again by matrix gives Z_in [ohm]: computed (30-45j), page (30-45j)
+PASS  P2 Y_L [mS]: computed (20.23804-20.92936j), page (20.2-20.9j)
+PASS  P3 load angle found by search [deg]: computed -72.00859, page -72.0
+PASS  P3 Z_L [ohm]: computed (44.41752-44.35791j), page (44.4-44.4j)
+PASS  P3 first maximum by scan [cm]: computed 16.0, page 16.0
+PASS  P3 V_max, V_min, |V_L| [V]: computed [5.71429 2.28571 4.81402], page [5.71, 2.29, 4.81]
+PASS  P3 |I_L| [mA]: computed 76.68842, page 76.7
+PASS  P4 positions where Z is real [lambda]: computed [0.15528 0.40528], page [0.155, 0.405]
+PASS  P4 Z there [ohm]: computed [175.77747  14.22253], page [175.8, 14.2]
+PASS  P4 a 93.7 ohm quarter-wave at 0.155 lambda gives 50 ohm: computed (50-0j), page 50
+PASS  P4 a 26.7 ohm quarter-wave at 0.405 lambda gives 50 ohm: computed (50-0j), page 50
+PASS  P4 the two section impedances [ohm]: computed [93.74899 26.66695], page [93.7, 26.7]
+PASS  P4 fraction delivered without the match: computed 0.68966, page 0.69
+PASS  P5 Z of the loaded branch [ohm]: computed (40-30j), page (40-30j)
+PASS  P5 Z at the junction [ohm]: computed (50+25j), page (50+25j)
+PASS  P5 stub length that cancels the susceptance [lambda]: computed 0.16399, page 0.164
+PASS  P5 Z at the junction then [ohm]: computed (62.5-0j), page 62.5
+PASS  P5 the 55.9 ohm quarter-wave section gives 50 ohm: computed (49.99696+0j), page 50
+PASS  P6 Z_in [ohm]: computed (37.97305+41.88084j), page (37.97+41.88j)
+PASS  P6 |V_in|, angle [V, deg]: computed [ 5.8022  22.34418], page [5.8, 22.3]
+PASS  P6 |I_in|, angle [A, deg]: computed [  0.10263 -25.45746], page [0.103, -25.5]
+PASS  P6 |V_L| [V], |I_L| [mA]: computed [ 6.32456 89.44272], page [6.32, 89.4]
+PASS  P6 power at the input = power in the load [W]: computed [0.2 0.2], page [0.2, 0.2]
+PASS  P6 V_max, V_min on the line by scan [V]: computed [7.23607 2.76393], page [7.24, 2.76]
+PASS  P7 free rho_s = jump in D_r at 1, 2, 3 m: computed [ 0.15915 -0.03979  0.01768], page [0.159, -0.0398, 0.0177]
+PASS  P7 bound rho_s = -(jump in P_r) at 1 and 2 m: computed [-0.1061   0.02653], page [-0.106, 0.0265]
+PASS  P7 no bound volume charge in the dielectric: computed 0.0, page 0.0
+PASS  P7 total bound charge [C]: computed 0.0, page 0.0
+PASS  P8 emf (counter-clockwise from +z) [V]: computed 2.0, page 2.0
+PASS  P8 current [A], M1 [V], M2 [V]: computed [ 0.5  0.5 -1.5], page [0.5, 0.5, -1.5]
+PASS  P9 junction plateaus 1-3, 3-5, 5-7 us [V]: computed [6.66424 8.88857 8.51825], page [6.67, 8.89, 8.52]
+PASS  P9 load plateaus 2-4, 4-6 us [V]: computed [9.99927 8.33292], page [10.0, 8.333]
+PASS  P9 junction before 1 us [V]: computed 0.0, page 0.0
+PASS  P9 load voltage after five round trips, near the steady state [V]: computed 8.57234, page 8.57
+PASS  P9 load current then [mA]: computed 28.57448, page 28.6
+
+SUMMARY: 42 PASS, 0 FAIL

@@ -1,0 +1,128 @@
+Problem 1: load to input, Z0 = 50, ZL = 25 + j50, 0.2 lambda
+PASS  z_L: computed 0.5+1j, page (0.5+1j)
+PASS  Gamma_L: computed 0.0769231+0.615385j, page (0.077+0.615j)
+PASS  |Gamma_L|: computed 0.620174, page 0.62
+PASS  angle Gamma_L [deg]: computed 82.875, page 82.9
+PASS  VSWR: computed 4.26556, page 4.27
+PASS  WTG reading of z_L [lambda]: computed 0.134896, page 0.135
+PASS  WTG reading at the input [lambda]: computed 0.334896, page 0.335
+PASS  z_in: computed 0.783279-1.38247j, page (0.783-1.382j)
+PASS  Z_in [ohm]: computed 39.164-69.1236j, page (39.2-69.1j)
+PASS  y_in: computed 0.310239+0.547567j, page (0.31+0.548j)
+PASS  Y_in [mS]: computed 6.20479+10.9513j, page (6.2+10.95j)
+PASS  d_max [lambda]: computed 0.115104, page 0.115
+PASS  d_min [lambda]: computed 0.365104, page 0.365
+PASS  z at d_max equals VSWR: computed 4.26556-9.61945e-16j, page 4.265564437074638
+Problem 2: input to load, Z0 = 75, Zin = 30 - j45, 0.35 lambda
+PASS  z_in: computed 0.4-0.6j, page (0.4-0.6j)
+PASS  |Gamma_in|: computed 0.557086, page 0.557
+PASS  angle Gamma_in [deg]: computed -111.801, page -111.8
+PASS  WTL reading of z_in [lambda]: computed 0.0947203, page 0.095
+PASS  WTL reading after 0.35 lambda [lambda]: computed 0.44472, page 0.445
+PASS  angle Gamma_L [deg]: computed 140.199, page 140.2
+PASS  z_L: computed 0.318352+0.329227j, page (0.318+0.329j)
+PASS  Z_L [ohm]: computed 23.8764+24.692j, page (23.9+24.7j)
+PASS  y_L: computed 1.51785-1.5697j, page (1.52-1.57j)
+PASS  Y_L [mS]: computed 20.238-20.9294j, page (20.2-20.9j)
+Problem 3: VSWR 2.5, minima 20 cm apart, first minimum 6 cm from the load, |V+| = 4 V
+PASS  lambda [cm]: computed 40, page 40
+PASS  |Gamma_L|: computed 0.428571, page 0.42857142857142855
+PASS  |Gamma_L| decimal: computed 0.428571, page 0.429
+PASS  d_max [cm]: computed 16, page 16
+PASS  theta [deg]: computed 288, page 288
+PASS  Gamma_L: computed 0.132436-0.407596j, page (0.132-0.408j)
+PASS  Gamma_L from d_min: theta = 4 pi d_min/lambda - pi: computed 0.132436-0.407596j, page (0.13243585473212025-0.4075956498407801j)
+PASS  z_L: computed 0.888469-0.887233j, page (0.888-0.887j)
+PASS  Z_L [ohm]: computed 44.4234-44.3617j, page (44.4-44.4j)
+PASS  z at d_min = 1/VSWR: computed 0.4+2.72005e-17j, page 0.4
+PASS  V_max [V]: computed 5.71429, page 5.71
+PASS  V_min [V]: computed 2.28571, page 2.29
+PASS  |V_L| [V]: computed 4.81422, page 4.81
+PASS  |I_L| [mA]: computed 76.6833, page 76.7
+Problem 4: quarter-wave match of ZL = 20 + j30 on 50 ohm
+PASS  Gamma_L: computed -0.206897+0.517241j, page (-0.207+0.517j)
+PASS  Gamma_L exact (-6 + j15)/29: computed -0.206897+0.517241j, page (-0.20689655172413793+0.5172413793103449j)
+PASS  |Gamma_L|: computed 0.557086, page 0.557
+PASS  angle Gamma_L [deg]: computed 111.801, page 111.8
+PASS  VSWR: computed 3.51555, page 3.52
+PASS  d_max [lambda]: computed 0.15528, page 0.155
+PASS  d_min [lambda]: computed 0.40528, page 0.405
+PASS  Z(d_max) [ohm]: computed 175.777+5.65941e-14j, page 175.8
+PASS  Z_q at d_max [ohm]: computed 93.749, page 93.7
+PASS  Z(d_min) [ohm]: computed 14.2225-3.43436e-15j, page 14.2
+PASS  Z_q at d_min [ohm]: computed 26.667, page 26.7
+PASS  the two Z_q multiply to Z0^2: computed 2500, page 2500
+PASS  fraction of power reflected unmatched: computed 0.310345, page 0.31
+PASS  fraction delivered unmatched: computed 0.689655, page 0.69
+PASS  fraction reflected exact 9/29: computed 0.310345, page 0.3103448275862069
+Problem 5: a line and a shorted stub in parallel
+PASS  z of the loaded branch at the junction: computed 0.8-0.6j, page (0.8-0.6j)
+PASS  y of the loaded branch: computed 0.8+0.6j, page (0.8+0.6j)
+PASS  y of the lambda/8 shorted stub: computed 0-1j, page (-0-1j)
+PASS  y total: computed 0.8-0.4j, page (0.8-0.4j)
+PASS  z total: computed 1+0.5j, page (1+0.5j)
+PASS  Z total [ohm]: computed 50+25j, page (50+25j)
+PASS  stub beta l [deg]: computed 59.0362, page 59.0
+PASS  stub length [lambda]: computed 0.16399, page 0.164
+PASS  stub admittance at that length: computed 0-0.6j, page (-0-0.6j)
+PASS  Z at the junction then [ohm]: computed 62.5, page 62.5
+PASS  Z_q to match 62.5 ohm [ohm]: computed 55.9017, page 55.9
+Problem 6: driven line, Vg = 10, Rg = 50, Z0 = 50, ZL = 50 - j50, 0.3 lambda
+PASS  Gamma_L: computed 0.2-0.4j, page (0.2-0.4j)
+PASS  |Gamma_L|: computed 0.447214, page 0.447
+PASS  angle Gamma_L [deg]: computed -63.4349, page -63.4
+PASS  |Gamma_L|^2: computed 0.2, page 0.2
+PASS  VSWR: computed 2.61803, page 2.62
+PASS  Z_in [ohm]: computed 37.9731+41.8808j, page (37.97+41.88j)
+PASS  |V_in| [V]: computed 5.8022, page 5.8
+PASS  angle V_in [deg]: computed 22.3442, page 22.3
+PASS  |I_in| [A]: computed 0.102634, page 0.103
+PASS  angle I_in [deg]: computed -25.4575, page -25.5
+PASS  power into the line [W]: computed 0.2, page 0.2
+PASS  forward wave amplitude, matched source [V]: computed 5, page 5
+PASS  forward power [W]: computed 0.25, page 0.25
+PASS  power by |V+|^2 (1 - |Gamma|^2)/2Z0 [W]: computed 0.2, page 0.2
+PASS  |V_L| [V]: computed 6.32456, page 6.32
+PASS  |V_L| exact 2 sqrt 10: computed 6.32456, page 6.324555320336759
+PASS  |I_L| [mA]: computed 89.4427, page 89.4
+PASS  load power from |I_L|^2 R_L/2 [W]: computed 0.2, page 0.2
+PASS  V_max [V]: computed 7.23607, page 7.24
+PASS  V_min [V]: computed 2.76393, page 2.76
+Problem 7: spherical composite, Q = 2 C
+PASS  D coefficient 1/(2 pi) [C]: computed 0.159155, page 0.15915494309189535
+PASS  P coefficient in the dielectric (1 - 1/3) D r^2: computed 0.106103, page 0.1061032953945969
+PASS  free rho_s at r = 1 [C/m^2]: computed 0.159155, page 0.159
+PASS  free rho_s at r = 2 [C/m^2]: computed -0.0397887, page -0.0398
+PASS  free rho_s at r = 3 [C/m^2]: computed 0.0176839, page 0.0177
+PASS  bound rho_s at r = 1 [C/m^2]: computed -0.106103, page -0.106
+PASS  bound rho_s at r = 2 [C/m^2]: computed 0.0265258, page 0.0265
+PASS  bound charge totals zero: computed 0, page 0
+PASS  free charge on the shell totals zero: computed 0, page 0
+PASS  E in the dielectric at r = 1.5 m [V/m]: computed 2.66667e+09, page 2670000000.0
+Problem 8: loop of 0.5 m^2, B = (2 - 4t) z T, R1 = 1 ohm, R2 = 3 ohm
+PASS  emf counter-clockwise from +z [V]: computed 2, page 2
+PASS  current [A]: computed 0.5, page 0.5
+PASS  M1 reading, + on A [V]: computed 0.5, page 0.5
+PASS  M2 reading, + on A [V]: computed -1.5, page -1.5
+PASS  M1 - M2 = emf [V]: computed 2, page 2
+Problem 9: two lines in cascade, 10u(t) V behind 50 ohm, 50 then 100 ohm, 300 ohm load
+PASS  tau_g: computed 0.5, page 0.5
+PASS  Gamma_12: computed 0.333333, page 0.3333333333333333
+PASS  tau_12: computed 1.33333, page 1.3333333333333333
+PASS  Gamma_21: computed -0.333333, page -0.3333333333333333
+PASS  tau_21: computed 0.666667, page 0.6666666666666666
+PASS  Gamma_L: computed 0.5, page 0.5
+PASS  Gamma_g: computed 0, page 0
+PASS  junction voltage after 1 us [V]: computed 6.66667, page 6.666666666666667
+PASS  junction voltage after 3 us [V]: computed 8.88889, page 8.88888888888889
+PASS  junction voltage after 5 us [V]: computed 8.51852, page 8.518518518518519
+PASS  junction voltage 1-3 us decimal: computed 6.66667, page 6.67
+PASS  junction voltage 3-5 us decimal: computed 8.88889, page 8.89
+PASS  junction voltage 5-7 us decimal: computed 8.51852, page 8.52
+PASS  load voltage after 2 us [V]: computed 10, page 10
+PASS  load voltage after 4 us [V]: computed 8.33333, page 8.333333333333334
+PASS  steady-state V_L [V]: computed 8.57143, page 8.571428571428571
+PASS  steady-state V_L decimal: computed 8.57143, page 8.57
+PASS  steady-state I_L [mA]: computed 28.5714, page 28.6
+
+SUMMARY: 117 PASS, 0 FAIL
