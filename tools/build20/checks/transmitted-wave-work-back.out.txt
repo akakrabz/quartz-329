@@ -1,0 +1,15 @@
+field: \tilde{\mathbf{E}}_t = \hat{y}\,40\,e^{+j10z}  omega = 1500000000.0  region 1: z \gt 0  region 2: z \lt 0
+PASS  beta1      mine = 5   PL = 5
+PASS  epsr       mine = 4   PL = 4
+PASS  eta_t      mine = 188.496   PL = 188.496
+      cross-check eta_t = omega mu0 / beta_t = 188.496
+PASS  Gam        mine = -0.333333   PL = -0.333333
+PASS  tau        mine = 0.666667   PL = 0.666667
+PASS  Ei         mine = 60   PL = 60
+PASS  Er         mine = -20   PL = -20
+PASS  reflected  mine = $\hat{y}\,(-20)\,e^{-j5z}$   PL = $\hat{y}\,(-20)\,e^{-j5z}$
+PASS  Hr         mine = 53.0516   PL = 53.0516
+PASS  pct        mine = 88.8889   PL = 88.8889
+PASS  St         mine = -4.24413   PL = -4.24413
+      |S_i| = 4.7746, |S_r| = 0.53052, |S_t| = 4.2441 W/m^2; balance 8.88e-16; tau^2 = 0.4444
+ALL PASS

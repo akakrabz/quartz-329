@@ -1,0 +1,14 @@
+check current-slabs-ampere, seed 4980
+PASS (a) H_x(P1) at y = -8 mm [A/m]: mine = -12, PrairieLearn = -12 (rtol 0.01, atol 0.001)
+PASS (a) H_x(P2) at y = -5.0 mm [A/m]: mine = -8, PrairieLearn = -8 (rtol 0.01, atol 0.001)
+PASS (a) H_x(P3) at y = -1.0 mm [A/m]: mine = 4, PrairieLearn = 4 (rtol 0.01, atol 0.001)
+PASS (a) H_x(P4) at y = 2.5 mm [A/m]: mine = 9, PrairieLearn = 9 (rtol 0.01, atol 0.001)
+PASS (a) H_x(P5) at y = 5 mm [A/m]: mine = 12, PrairieLearn = 12 (rtol 0.01, atol 0.001)
+PASS (d) H_x(P5), sheet removed [A/m]: mine = 10, PrairieLearn = 10 (rtol 0.01, atol 0.001)
+PASS (b) components that vanish: mine = ["$H_z = H_y = 0$ everywhere, so only $H_x$ survives: every current filament's field circles that filament (nothing along $\\hat{z}$), and two filaments placed symmetrically in $x$ about the field point cancel each other's $y$-components."], PrairieLearn = ["$H_z = H_y = 0$ everywhere, so only $H_x$ survives: every current filament's field circles that filament (nothing along $\\hat{z}$), and two filaments placed symmetrically in $x$ about the field point cancel each other's $y$-components."]
+PASS (c) slope dH_x/dy inside slab 1 [A/m per mm]: mine = 4, slope in the keyed option = 4 (rtol 0.001, atol 0.001)
+PASS (c) H_x continuous at both faces of slab 1 (largest jump 0.00e+00 A/m)
+PASS jump of H_x across the sheet [A/m]: mine = 4, -K (z x y = -x) = 4 (rtol 1e-06, atol 1e-06)
+PASS (c) shape across slab 1: mine = ['It varies linearly in $y$ with slope $dH_x/dy = 4$ A/m per mm, and it is continuous at both faces.'], PrairieLearn = ['It varies linearly in $y$ with slope $dH_x/dy = 4$ A/m per mm, and it is continuous at both faces.']
+PASS H_x far above the slabs [A/m]: mine = 12, -(J1 w1 + J2 w2 + K)/2 = 12 (rtol 1e-06, atol 1e-06)
+12 PASS, 0 FAIL

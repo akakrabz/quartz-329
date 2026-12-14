@@ -1,0 +1,12 @@
+seed 3909: mode=Q (battery disconnected, Q fixed), E0=9 V/m, eps_r=3, sigma=1 S/m
+PASS rho0: mine=9 PL=9
+PASS D: mine=9 PL=9
+PASS E: mine=3 PL=3
+PASS P: mine=6 PL=6
+PASS Wratio: mine=0.333333 PL=0.333333
+  option 1 [       ]: $\mathbf{E}$, $\mathbf{D}$ and $\mathbf{P}$ are unchanged; a steady current density $\math
+  option 2 [       ]: $\mathbf{E}$ is unchanged, but $\mathbf{D}$ and $\mathbf{P}$ drop to zero because a conduc
+  option 3 [       ]: $\mathbf{E} = 0$ inside the fluid (it is now a conductor), but $\mathbf{D}$ and $\mathbf{P
+  option 4 [correct]: $\mathbf{E} = \mathbf{D} = \mathbf{P} = 0$: the conduction current $\mathbf{J} = \sigma\ma
+PASS steady (MC): expected 'E = D = P = 0'
+  relaxation time of the salted fluid tau = eps/sigma = 2.656e-11 s

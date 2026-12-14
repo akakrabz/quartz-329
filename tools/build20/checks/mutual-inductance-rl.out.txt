@@ -1,0 +1,13 @@
+variant: n1=1200 a1=0.02 l=0.3 N2=40 a2=0.008 rate=500 (increasing) V0=3.0 R=1.5 t1=0.0014 moment=late
+PASS (a) M [uH] dblquad: 12.1278   PL key: 12.1278
+PASS (a) |emf2| [mV] 6.06388   PL key: 6.06388
+PASS (b) reciprocity: Neumann sum over the finite solenoid's turns Neumann (N1=360 turns, coil at centre): 12.0216 uH, roles swapped: 12.0216 uH
+PASS (b) key = 'M, the same value' ['same']
+PASS (c) tau [ms] 1-1/e crossing of the ODE solution: 0.454791   PL key: 0.454791   (L1 = 0.682187 mH)
+PASS (c) I1(t1) [A] ODE: 1.90793   PL key: 1.90793
+PASS (c) W [mJ] (1/2) mu0 H^2 x volume: 1.36437   PL key: 1.36437
+PASS (d) key = late state (I = V0/R, no voltage on L, emf 0) ['late_state']
+PASS (e) select-all verdicts PL: {'energy_field': True, 'scale_n1': True, 'tau63': True, 'm_I': True, 'more_R_slower': False}
+PASS (e) larger R -> shorter tau tau(2R) = 0.2274 ms < tau(R) = 0.4548 ms
+
+numbers for the page: L1 = 0.6822 mH, B per amp = 1.508 mT/A, Psi21 per amp = 303.2 nWb/A, N1 = 360, t1/tau = 3.078, exp(-t1/tau) = 0.04604, Iinf = 2 A, M V0/L1 = 53.33 mV

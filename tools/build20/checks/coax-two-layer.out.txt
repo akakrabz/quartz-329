@@ -1,0 +1,11 @@
+seed 4993: a=2.0 mm, c=5.0 mm, b=15.0 mm, er1=2, er2=4, lambda=2 nC/m
+  r1=3.5 mm, r2=10 mm, ln(c/a)=0.9163, ln(b/c)=1.0986
+  E just inside layer 1 at r=c-: 3595.10 V/m, just inside layer 2 at r=c+: 1797.55 V/m
+  V drop across layer 1: 16.471 V, across layer 2: 9.874 V
+  layer capacitances: C1'=121.43 pF/m, C2'=202.55 pF/m, series=75.916 pF/m
+PASS D_r1: mine=90.9457 PL=90.9457
+PASS E_r2: mine=898.774 PL=898.755
+PASS q_outer: mine=-2 PL=-2
+PASS Vab: mine=26.3448 PL=26.3443
+PASS Cp: mine=75.9164 PL=75.9179
+PASS Cp (series formula): mine=75.9163 PL=75.9179

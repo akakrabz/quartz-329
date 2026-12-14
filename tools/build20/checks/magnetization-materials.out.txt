@@ -1,0 +1,31 @@
+PASS  (a) |J_sM| [kA/m]: mine = 1000, PL = 1000
+PASS  (a) I = M0/n [A]: mine = 400, PL = 400
+PASS  (a) direction: mine minus (J.phi = -1000), PL marks ['minus']
+PASS  (a) choice letters on the page: A ends, B axial, C minus, D none, E plus ['ends', 'axial', 'minus', 'none', 'plus']
+PASS  (b) B_y inside [mT]: mine = -1256.64, PL = -1256.64
+      finite-length value at the centre -1255.63 mT (end correction 0.080 %)
+PASS  (b) choice A ('ok') is the correct one: PL marks ['ok']
+PASS  (c) classes ['para', 'ferro', 'para', 'dia', 'ferro'] == PL ['para', 'ferro', 'para', 'dia', 'ferro']
+PASS  (d) B2x [mT]: mine = -150, PL = -150
+PASS  (d) B2y [mT]: mine = 7, PL = 7
+PASS  (d) B2z [mT]: mine = 200, PL = 200
+PASS  (d) M2y [kA/m]: mine = 5.51472, PL = 5.51472
+      H2y = 55.70 A/m, H1y = 2785 A/m
+      angles from the normal: medium 1 35.5 deg, medium 2 88.4 deg
+PASS  (e) pool order on the page matches the rendered order
+PASS  (e) 'iron_nonlinear' is True
+PASS  (e) 'dia_attracted' is False
+PASS  (e) 'ampere_free' is True
+PASS  (e) 'divH' is False
+PASS  (e) 'divJM' is True
+PASS  (e) 'Bmu_minus_M' is False
+PASS  (e) 'remanence' is True
+PASS  (e) 'dia_opposes' is True
+PASS  (e) 'Bt_cont' is False
+PASS  (e) 'coercivity' is True
+PASS  (e) 'para_domains' is False
+PASS  (e) 'angle' is True
+PASS  (e) 'mu0chi' is False
+PASS  (e) 'Hdef' is True
+PASS  (e) 'remove_H' is False
+ALL PASS

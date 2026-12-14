@@ -1,0 +1,15 @@
+PASS (a) E_y at event 1 [V/m]: mine = -1.5, PrairieLearn = -1.5
+PASS (a) E_y at event 2 [V/m]: mine = -1, PrairieLearn = -1
+PASS (a) E_y at event 3 [V/m]: mine = 0, PrairieLearn = 0
+     t = 11 ns: corners at [-1.04, -0.44, 0.16, 0.96] m; z = -0.59 m -> E_y = -1.5 V/m
+     t = 9 ns: corners at [-0.68, -0.08, 0.52, 1.32] m; z = 0.92 m -> E_y = -1 V/m
+     t = 1 ns: corners at [0.76, 1.36, 1.96, 2.76] m; z = 0.36 m -> E_y = 0 V/m
+PASS (b) only the expression with argument ['z + 0.18\\,(t - 3)'] reproduces the moving pulse, and it is the marked choice
+PASS (c) eps_r: mine = 2.77399, PrairieLearn = 2.77399
+PASS (d) |H| at event 1 [mA/m]: mine = 6.63146, PrairieLearn = 6.63146
+     eta = 226.19 ohm (eta0/sqrt(eps_r) = 226.19)
+PASS (d) H direction = [-1. -0. -0.] = -x
+PASS (d) E x H along the travel (-z)
+PASS (d) the marked direction choice is -x-hat
+PASS (e) the only correct choice is 'No: a conductor would attenuate and distort the pulse'
+ALL PASS

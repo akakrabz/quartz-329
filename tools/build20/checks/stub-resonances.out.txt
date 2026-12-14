@@ -1,0 +1,37 @@
+PASS statement parameters (False, 50, '20', '2', '125', 25, 1, 'both ends left open')
+PASS own route lam mine 160  PL 160
+PASS own route bl mine 45  PL 45
+PASS own route X mine -50  PL -50
+PASS own route elem mine 25.4648  PL 25.4648
+PASS own route fopen mine 500  PL 500
+PASS own route fshort mine 250  PL 250
+PASS own route I1 mine 17.8885  PL 17.8885
+PASS own route Imax mine 40  PL 40
+PASS own route r1 mine 500  PL 500
+PASS own route r2 mine 1000  PL 1000
+PASS page value lam = 160 PL 160 (rtol 0.01, atol 0.01)
+PASS page value bl = 45 PL 45 (rtol 0.005, atol 0.2)
+PASS page value X = -50 PL -50 (rtol 0.02, atol 0.25)
+PASS page value elem = 25.46 PL 25.4648 (rtol 0.02, atol 0.001)
+PASS page value fopen = 500 PL 500 (rtol 0.01, atol 0.01)
+PASS page value fshort = 250 PL 250 (rtol 0.01, atol 0.01)
+PASS page value I1 = 17.89 PL 17.8885 (rtol 0.02, atol 0.01)
+PASS page value Imax = 40.0 PL 40 (rtol 0.01, atol 0.01)
+PASS page value r1 = 500 PL 500 (rtol 0.01, atol 0.01)
+PASS page value r2 = 1000 PL 1000 (rtol 0.01, atol 0.01)
+PASS walkthrough f0 = v/4l MHz = 250 computed 250
+PASS walkthrough omega 1e8 = 7.854 computed 7.85398
+PASS walkthrough |R + jX| = 55.9 computed 55.9017
+PASS walkthrough beta 1/m = 3.927 computed 3.92699
+PASS (c) choice ind PL false, recomputed false
+PASS (c) choice cap PL true, recomputed true
+PASS (c) choice short PL false, recomputed false
+PASS (c) choice open PL false, recomputed false
+PASS page says capacitor 
+PASS (f) 250 MHz PL false, recomputed false
+PASS (f) 500 MHz PL true, recomputed true
+PASS (f) 750 MHz PL false, recomputed false
+PASS (f) 1000 MHz PL true, recomputed true
+PASS (f) 1250 MHz PL false, recomputed false
+PASS (f) 1500 MHz PL true, recomputed true
+stub-resonances seed 3539: ALL PASS

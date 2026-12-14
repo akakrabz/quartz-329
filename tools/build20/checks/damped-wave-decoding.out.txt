@@ -1,0 +1,22 @@
+PASS statement E = -y 5 e^{-3x} cos(3e8 t - 4x - 60deg) V/m, mu = mu0, plane x = 0.1 m
+PASS (a) dir  mine = ['plus']   PL = ['plus']
+PASS (a) decay e^{-3x} decays toward +x
+PASS alpha    mine = 3 Np/m   PL = 3
+PASS beta     mine = 4 rad/m   PL = 4
+PASS lam      mine = 1.5708 m   PL = 1.5708
+PASS delta    mine = 0.333333 m   PL = 0.333333
+PASS eta_mag  mine = 75.3982 ohm   PL = 75.3982
+PASS tau_deg  mine = 36.8699 deg   PL = 36.8699
+PASS sigma    mine = 63.662 mS/m   PL = 63.662
+PASS epsr     mine = 7    PL = 7
+PASS g*eta gamma*eta = j w mu
+PASS (d) Hdir mine = ['ok']   PL = ['ok']
+PASS (d) -z u x (-y) = [ 0.  0. -1.]
+PASS Oamp     mine = 49.127 mA/m   PL = 49.127
+      H amplitude at x = 0: 66.3146 mA/m, phase -96.87 deg; e^(-0.3) = 0.7408; cos(tau) = 0.8000
+      eta = 60.319 + j45.239 ohm; w mu = 376.9911; gamma^2 = (-7+24j)
+      w eps = 0.01857 S/m; eps = 6.1894e-11 F/m; loss tangent = 3.4286
+PASS (f) a<b scan alpha < beta for loss tangents 1e-6 .. 1e6
+      e^(-alpha lam) = 0.8983 %; tau/omega = 2.1450 ns; vp = 7.5000e+07 vs 1/sqrt(mu eps) = 1.1339e+08; beta(2w) = 6.4641 vs 2 beta = 8.0000; |eta| = 75.398 vs sqrt(mu/eps) = 142.489
+PASS (f) pool mine = ['Sdir', 'loss_tan', 'mu_cancel', 'power', 'steady', 'vp_slower']   PL = ['Sdir', 'loss_tan', 'mu_cancel', 'power', 'steady', 'vp_slower']
+ALL PASS

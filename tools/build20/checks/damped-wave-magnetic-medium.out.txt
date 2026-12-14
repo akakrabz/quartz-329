@@ -1,0 +1,21 @@
+field: \mathbf{E} = 2\,e^{-0.2y}\cos\!\big(4\pi\times10^{6}\,t - 0.2\sqrt{3}\,y+120^\circ\big)\,\hat{x}   mu: \mu = 2\mu_0
+PASS  dir        mine = +y   PL = +y
+PASS  alpha      mine = 0.2   PL = 0.2
+PASS  beta       mine = 0.34641   PL = 0.34641
+PASS  lam        mine = 18.138   PL = 18.138
+PASS  vp         mine = 0.36276   PL = 0.36276
+PASS  delta      mine = 5   PL = 5
+PASS  eta_mag    mine = 78.9568   PL = 78.9568
+PASS  tau        mine = 30   PL = 30
+PASS  hdir       mine = -z   PL = -z
+PASS  H0         mine = 25.3303   PL = 25.3303
+PASS  phiH       mine = 90   PL = 90
+      H phasor component along z: -7.3064e-18-0.02533j A/m
+PASS  Sw         mine = 14.7046   PL = 14.7046
+      <S> at y = 0: 21.937 mW/m^2;  at y = 1: 14.705 mW/m^2
+PASS  tanl       mine = 1.73205   PL = 1.73205
+PASS  tanl2      mine = 0.00173205   PL = 0.00173205
+PASS  medium     mine = diel   PL = diel
+      sigma = 0.004387 S/m, eps_r = 22.8, omega mu = 31.583, |gamma| = 0.4, angle gamma = 60 deg, K = 1000, f = 2e+06 Hz
+      e^-0.4 = 0.67032
+ALL PASS

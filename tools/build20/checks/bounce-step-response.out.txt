@@ -1,0 +1,43 @@
+params: Vg = 16 V, Rg = 25.0, Z0 = 50, RL = None, eps_r = 1.0, l = 300.0 m, T = 1 us, z_p = 150.0 m at t = [1.0, 3.0, 6.0] us, z_q = 200.0 m at t = 4.0 us, (e) scenario = short
+PASS  T = l/v
+tau_g = 2/3, Gamma_g = -1/3, Gamma_L = 1, Gamma_L Gamma_g = -1/3
+  segment 1: forward  0-1 us, w = +10.6667 V, I = +213.33 mA
+  segment 2: backward 1-2 us, w = +10.6667 V, I = -213.33 mA
+  segment 3: forward  2-3 us, w = -3.5556 V, I = -71.11 mA
+  segment 4: backward 3-4 us, w = -3.5556 V, I = +71.11 mA
+  segment 5: forward  4-5 us, w = +1.1852 V, I = +23.70 mA
+  segment 6: backward 5-6 us, w = +1.1852 V, I = -23.70 mA
+  segment 7: forward  6-7 us, w = -0.3951 V, I = -7.90 mA
+PASS  (a) V+ [V]: mine = 10.6667, PrairieLearn = 10.6667
+PASS  (a) Gamma_L: mine = 1, PrairieLearn = 1
+PASS  (a) Gamma_g: mine = -0.333333, PrairieLearn = -0.333333
+PASS  (a) series coefficients agree with the simulation
+  V(150 m, 1 us): simulation 10.6667, series 10.6667, course _tlsim 10.6667
+PASS  (b) V(z_p, t1 = 1 us) [V]: mine = 10.6667, PrairieLearn = 10.6667
+PASS  (b) t1: series and _tlsim agree
+  V(150 m, 3 us): simulation 17.7778, series 17.7778, course _tlsim 17.7778
+PASS  (b) V(z_p, t2 = 3 us) [V]: mine = 17.7778, PrairieLearn = 17.7778
+PASS  (b) t2: series and _tlsim agree
+  V(150 m, 6 us): simulation 16.5926, series 16.5926, course _tlsim 16.5926
+PASS  (b) V(z_p, t3 = 6 us) [V]: mine = 16.5926, PrairieLearn = 16.5926
+PASS  (b) t3: series and _tlsim agree
+  I(200 m, 4 us): simulation 0 mA, series 0 mA
+PASS  (c) I(z_q, t_q) [mA]: mine = 0, PrairieLearn = 0
+PASS  (c) series agrees
+  t = 20 us: V = 15.9997 V, I = 0 mA; t = 200 us: V = 16, I = 0 mA
+PASS  (d) V(z, inf) [V]: mine = 16, PrairieLearn = 16
+PASS  (d) I(z, inf) [mA]: mine = 0, PrairieLearn = 0
+PASS  (d) lumped divider agrees
+  short: max|V(l)| = 0.00e+00; I(l) before/after T = 0/426.667 mA (arriving 213.333 mA); I(l, 400T) = 640 mA; Vg/Rg = 640 mA, Vg/(Rg+Z0) = 213.333 mA
+PASS  (e) 'sign' -> False
+PASS  (e) 'Vdouble' -> False
+PASS  (e) 'ok' -> True
+PASS  (e) 'noI' -> False
+PASS  (e) 'dc' -> False
+   shown (a)   No current flows at $z = \ell$, because there is no voltage across the short.
+   shown (b) * The voltage at $z = \ell$ is zero at every instant; at $t = T$ the current there jumps to twice the arriving wave's current, and as $t\to\infty$ the current approaches $V_g/R_g$.
+   shown (c)   The voltage at $z = \ell$ is zero at every instant and the current there doubles at $t = T$; as $t\to\infty$ the current approaches $V_g/(R_g+Z_0)$, since the line still presents $Z_0$.
+   shown (d)   The short reflects the arriving voltage with $\Gamma_L = +1$, so the echo has the same polarity as the arriving wave.
+   shown (e)   At $t = T$ the voltage at $z = \ell$ jumps to twice the arriving wave's voltage.
+
+ALL PASS

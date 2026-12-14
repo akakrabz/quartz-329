@@ -1,0 +1,12 @@
+variant: axis=y plane=zx L=0.25 m  omega=[ 0. 80.  0.]  B=[-0.   -0.15 -0.  ] T  R=5.0 ohm
+PASS (a) |emf| [mV] sum (v x B).dl pivot->tip: -375 mV   PL key: 375
+PASS (a) emf independent of angle six angles: [-375.0, -375.0, -375.0, -375.0, -375.0, -375.0]
+PASS (a) flux rule: B x swept area per second 375 mV
+PASS (b) higher-potential end = pivot V_tip - V_pivot = -375 mV; key ['pivot']
+PASS (c) I [mA] 75   PL key: 75
+PASS (c) P [mW] from braking torque torque = [ 0.         -0.00035156  0.        ] N m (along omega? -1), P = 28.125 mW, I^2 R = 28.125 mW   PL key: 28.125
+PASS (d) select-all verdicts PL: {'swept': True, 'more_R': False, 'angle': False, 'rod_dir': False, 'axial_only': True}
+PASS (d) in-plane field component adds nothing -375 vs -375 mV
+PASS (d) larger R needs less power P(2R) = 14.06 mW
+
+numbers for the page: w.B = -12 T/s, |torque| = 0.3516 mN m, tip speed = 20 m/s, P exact = 28.125 mW

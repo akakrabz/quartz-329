@@ -1,0 +1,55 @@
+params: V0 = 20 V, Rg = 60.0, line 1: Z1 = 60, l1 = 150 m, v1 = 150 m/us (T1 = 1.0 us); line 2: Z2 = 40.0, l2 = 450 m, v2 = 150 m/us (T2 = 3.0 us); RL = None; t_c = 8.0 us
+junction from circuit laws: G12 = -0.2, t12 = 0.8, G21 = 0.2, t21 = 1.2
+read off the simulation: V+ = 10 V; G12 = -0.2, t12 = 0.8; wave back from the load 8 V -> G21 = 0.2, t21 = 1.2
+PASS  (a) Gamma_12: mine = -0.2, PrairieLearn = -0.2
+PASS  (a) tau_12: mine = 0.8, PrairieLearn = 0.8
+PASS  (a) Gamma_21: mine = 0.2, PrairieLearn = 0.2
+PASS  (a) tau_21: mine = 1.2, PrairieLearn = 1.2
+PASS  (a) circuit-law coefficients agree with the simulation
+PASS  (b) transmitted [V]: mine = 8, PrairieLearn = 8
+PASS  (b) reflected [V]: mine = -2, PrairieLearn = -2
+  junction arrival at 1 us from line 1: 10 V -> step 8 V
+  junction arrival at 7 us from line 2: 8 V -> step 9.6 V
+  junction arrival at 13 us from line 2: 1.6 V -> step 1.92 V
+  junction arrival at 19 us from line 2: 0.32 V -> step 0.384 V
+(c) V(l1, 8 us): simulation 17.6 V, _tlsim 17.6 V, event list 17.6 V
+PASS  (c) V(l1, t_c) [V]: mine = 17.6, PrairieLearn = 17.6
+PASS  (c) _tlsim and event list agree
+(d) V_L after 400 us: 20 V; junction 20 V
+PASS  (d) V_L(inf) [V]: mine = 20, PrairieLearn = 20
+  (e) shunt 20 ohm: Gamma_12 = -0.636364
+PASS  (e) 'sh_diff' -> False
+  (e) shunt 120 ohm: Gamma_12 = -0.333333
+PASS  (e) 'sh_ok' -> False
+  (e) none -1 ohm: Gamma_12 = None
+PASS  (e) 'none' -> False
+  (e) shunt 60 ohm: Gamma_12 = -0.428571
+PASS  (e) 'sh_Z1' -> False
+  (e) series 20 ohm: Gamma_12 = 0.0
+PASS  (e) 'se_ok' -> True
+  (f) tau12 tau21 = 0.96; Z2 = 3 Z1: tau = 1.5, power in = 1; transmitted/incident current = 1.2; reflected/incident current = 0.2; G12 with line 2 twice as slow = -0.2; equal Z, different speed: no echo = True
+PASS  (f) pool 'equalZ' is True
+PASS  (f) pool 'inv' is True
+PASS  (f) pool 'back_tau12' is False
+PASS  (f) pool 'Itrans' is False
+PASS  (f) pool 'tautau' is False
+PASS  (f) pool 'gen_Z1' is True
+PASS  (f) pool 'speeds' is False
+PASS  (f) pool 'power' is True
+PASS  (f) pool 'dc_equal' is True
+PASS  (f) pool 'Irefl' is True
+PASS  (f) pool 'tau_gt1' is True
+PASS  (f) pool 'tau1pG' is True
+   shown (f)(a) TRUE  A voltage transmission coefficient greater than 1 at a junction does not violate energy conservation.
+   shown (f)(b) TRUE  For a wave arriving from line 1, the reflected current is $-\Gamma_{12}$ times the incident current.
+   shown (f)(c) TRUE  As $t\to\infty$ the junction voltage equals the load voltage.
+   shown (f)(d) TRUE  If $Z_1 = Z_2$ and there is no resistor at the junction, nothing reflects there, even if $v_1 \ne v_2$.
+   shown (f)(e) false A wave returning from the load is transmitted into line 1 with the coefficient $\tau_{12}$.
+PASS  (f) shown options: my verdicts agree
+   shown (e)(a)   a resistor of 120 Ω connected across the junction (between the two conductors)
+   shown (e)(b) * a resistor of 20 Ω inserted in series in the upper conductor at the junction
+   shown (e)(c)   none: no resistor at the junction can do it; only making $R_L = Z_2$ removes the echo toward the generator
+   shown (e)(d)   a resistor of 60 Ω connected across the junction (between the two conductors)
+   shown (e)(e)   a resistor of 20 Ω connected across the junction (between the two conductors)
+
+ALL PASS

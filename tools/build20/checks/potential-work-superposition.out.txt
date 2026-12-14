@@ -1,0 +1,35 @@
+PASS  statement matches server params
+PASS  (a) V_A [V] (Coulomb sum): mine = -941.419, PL = -941.392
+PASS  (a) V_B [V] (Coulomb sum): mine = -276.647, PL = -276.639
+PASS  (a) V_A [V] (line integral from far away): mine = -941.419, PL = -941.392
+PASS  (a) V_B [V] (line integral from far away): mine = -276.647, PL = -276.639
+PASS  (b) W_ext [uJ]: mine = -2.65909, PL = -2.65901
+PASS  (b) W_ext [uJ] from -q3 int E.dl on a bowed path: mine = -2.65909, PL = -2.65901
+      hand terms: tA1 = 292.47, tA2 = -1233.88, tB1 = 334.45, tB2 = -611.09 V
+      distances: rA1 = 9.2195 cm, rA2 = 5.0990 cm, rB1 = 8.0623 cm, rB2 = 10.2956 cm
+      hand V_A = -941.41, V_B = -276.64, V_B - V_A = 664.77 V, W = -2.659 uJ
+PASS  (a) page value V_A = -941.4 V: mine = -941.4, PL = -941.392
+PASS  (a) page value V_B = -276.6 V: mine = -276.6, PL = -276.639
+PASS  (b) page value W = -2.659 uJ: mine = -2.659, PL = -2.65901
+PASS  (a) hand-rounded V_A inside tolerance: mine = -941.41, PL = -941.392
+PASS  (a) hand-rounded V_B inside tolerance: mine = -276.64, PL = -276.639
+PASS  (b) hand-rounded W inside tolerance: mine = -2.65908, PL = -2.65901
+PASS  (c) PL's correct option is '$U$ decreases, and the electric field does positive work on $q_3$.'
+      (c) options in order: ['flipped', 'rest', 'path', 'same_sign', 'correct']
+PASS  (d) 'midpoint': E = 0 between equal charges
+PASS  (d) 'loop': circulation around a loop [V] (vs 0): mine = -3.33652e-07, PL = 0
+PASS  (d) 'electron' marked True; mine True
+PASS  (d) 'double' marked True; mine True
+PASS  (d) 'ev' marked False; mine False
+PASS  (d) 'midpoint' marked True; mine True
+PASS  (d) 'V0E0' marked False; mine False
+PASS  (d) 'loop' marked False; mine False
+PASS  (d) 'path' marked True; mine True
+PASS  (d) 'equip' marked True; mine True
+PASS  (d) 'AB' marked False; mine False
+PASS  (d) 'proton' marked False; mine False
+PASS  (d) 'fieldwork' marked False; mine False
+PASS  (d) 'perp' marked True; mine True
+PASS  (d) 'vector' marked False; mine False
+      (d) pool in order: ['electron', 'double', 'ev', 'midpoint', 'V0E0', 'loop', 'path', 'equip', 'AB', 'proton', 'fieldwork', 'perp', 'vector']
+FAILS: 0

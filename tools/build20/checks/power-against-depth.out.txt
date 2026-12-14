@@ -1,0 +1,16 @@
+medium: moist ground  field: \tilde{\mathbf{E}} = \hat{y}\,20\,e^{-0.05z}\,e^{-j0.05z}  d = 40.0  X dB = 30  change: the wave enters a different material whose conductivity is 4 times larger (same frequency)
+PASS  regime     mine = good   PL = good
+PASS  delta      mine = 20   PL = 20
+PASS  lam        mine = 125.664   PL = 125.664
+PASS  f          mine = 63.3257   PL = 63.3257
+PASS  eta_mag    mine = 7.07107   PL = 7.07107
+      angle eta = 45 deg; sigma/(omega eps) = 189.2
+      exact gamma with eps_r included: 0.04987 + j0.05013 (the question gives 0.05 + j0.05)
+PASS  S0         mine = 20   PL = 20
+PASS  Sd         mine = 0.366313   PL = 0.366313
+PASS  dBm        mine = 0.434294   PL = 0.434294
+PASS  zX         mine = 69.0776   PL = 69.0776
+PASS  Qd         mine = 19.6337   PL = 19.6337
+PASS  scaling    mine = 0.5   PL = 0.5
+      offered ratios: [2.0, 1.0, 0.25, 0.5]
+ALL PASS

@@ -1,0 +1,25 @@
+PASS  (a) v_p [1e8 m/s]: mine = 1.5, PL = 1.5
+PASS  (a) beta [rad/m]: mine = 2.0944, PL = 2.0944
+PASS  (a) lambda [m]: mine = 3, PL = 3
+PASS  (b) E_z [V/m]: mine = -39.9859, PL = -39.9859
+PASS  (b) H_x [A/m]: mine = 0.212132, PL = 0.212132
+PASS  (b) E has only z and H only x components
+PASS  (c) S_y [W/m^2]: mine = -8.4823, PL = -8.4823
+      delay = 32.50 ns, delayed current = 0.4243 A/m, eta = 188.50
+PASS  (d) S at mirror point along +y -> 'away' (letter A); PL marks ['away']
+PASS  (d) parity: Eeven (letter A); PL marks ['Eeven']
+PASS  (e) pool order on the page matches the rendered order
+PASS  (e) 'lambda_omega' is False
+PASS  (e) 'S_toward' is False
+PASS  (e) 'amp_full' is False
+PASS  (e) 'short_lambda' is True
+PASS  (e) 'delay' is False
+PASS  (e) 'E_cont' is True
+PASS  (e) 'H_jump' is True
+PASS  (e) 'S_double' is True
+PASS  (e) 'E_flips' is False
+PASS  (e) 'plus_arg' is False
+PASS  (e) 'H_indep' is True
+PASS  (e) 'E_opposes' is True
+PASS  (e) 'spread' is False
+ALL PASS

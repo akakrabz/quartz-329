@@ -1,0 +1,22 @@
+PASS (a) (-8 z + 2j x) e^{-j beta y}                    mine = re   PL = re
+PASS (a) -j(-8j x + 8 y) e^{+j beta z}                  mine = rc   PL = rc
+PASS (a) -5 sin(wt + beta y) z - 4 sin(wt + beta y) x   mine = lin   PL = lin
+PASS (a) -4 sin(wt - beta x) z - 3 cos(wt - beta x) y   mine = re   PL = re
+PASS (a) -2 cos(wt - beta y) x - 2 sin(wt - beta y) z   mine = lc   PL = lc
+PASS (b) wave travels toward -y, E0 = 2 V/m, vacuum
+PASS S_avg  mine = -10.6103 mW/m^2   PL = -10.6103
+PASS H_mag  mine = 5.30516 mA/m   PL = 5.30516
+PASS (b) |H| const |H| from 5.3052 to 5.3052 mA/m
+PASS (b) S(t) const S_y(t) from -10.6103 to -10.6103 mW/m^2
+PASS (b) MC   mine = ['const']   PL = ['const']
+      hand of the (b) wave: lc;  one component alone: 5.3052 mW/m^2
+PASS (c) data N = 3e11 m^-3, f = 7.5 MHz, L = 250 km
+PASS fp     mine = 4.91743 MHz   PL = 4.91743
+PASS vp8    mine = 3.9732 x1e8 m/s   PL = 3.9732
+PASS vg8    mine = 2.26518 x1e8 m/s   PL = 2.26518
+PASS delay  mine = 1.10367 ms   PL = 1.10367
+      wp = 3.0897e+07 rad/s; fp/f = 0.6557; sqrt(1 - fp^2/f^2) = 0.7551; vp vg / c^2 = 1.000000; crest time 0.6292 ms; vacuum 0.8333 ms
+PASS (c) MC   mine = ['vg']   PL = ['vg']
+      pool tests: turns per period = 1.000; S_circ/S_one = 2.000; viewer area = -1.000 (negative = clockwise)
+PASS (d) pool mine = ['H_same', 'clockwise', 'factor', 'lin_sum', 'rc_form', 'same_fn', 'twice']   PL = ['H_same', 'clockwise', 'factor', 'lin_sum', 'rc_form', 'same_fn', 'twice']
+ALL PASS

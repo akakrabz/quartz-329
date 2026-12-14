@@ -1,0 +1,15 @@
+     (1) H just above = [5. 4. 6.] A/m
+PASS (1) exactly one option equals H1 = 5x + 4y + 6z A/m, and it is the marked one
+     (2) sigma_A = 5.987e+07 S/m, sigma_B = 1.796e+08 S/m, ratio = 3
+PASS (2) marked option is the ratio 3
+     (3) eta = 188.37 ohm, v = 4.9966e+07 m/s
+PASS (3) exactly one option has eta = 188 ohm and v = 5.00e7 m/s, and it is the marked one
+     (4) D = D0(t\,z^{2}\,\hat{z}): div D time-independent? False
+     (4) D = D0(t\,x\,\hat{x} + t\,y\,\hat{y}): div D time-independent? False
+     (4) D = D0(3\,t\,x\,\hat{x}): div D time-independent? False
+     (4) D = D0(t^{2}\,z\,\hat{y} + y^{2}\,\hat{z}): div D time-independent? True
+PASS (4) exactly one D has a time-independent divergence, and it is the marked one
+PASS (5) exactly one option matches E = -grad Phi - dA/dt and B = curl A, and it is the marked one
+     (6) |dPsi/dt| = 6.2832 mV, I = 1.2566 mA
+PASS (6) exactly one option equals I = 1.26 mA, and it is the marked one
+ALL PASS

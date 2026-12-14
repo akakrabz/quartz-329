@@ -1,0 +1,16 @@
+check vector-potential-sheet, seed 3282
+PASS (a) div A = 0 at three points (largest 0.0e+00 T)
+PASS (a) divergence option: mine = ['$\\nabla\\cdot\\mathbf{A} = 0$ everywhere: this $\\mathbf{A}$ is in the Coulomb gauge.'], PrairieLearn = ['$\\nabla\\cdot\\mathbf{A} = 0$ everywhere: this $\\mathbf{A}$ is in the Coulomb gauge.']
+PASS (b) B_x(P1) [mT]: mine = -2.4, PrairieLearn = -2.4 (rtol 0.01, atol 0.0001)
+PASS (b) B_y(P1) [mT]: mine = 0, PrairieLearn = 0 (rtol 0.01, atol 0.0001)
+PASS (b) B_z(P1) [mT]: mine = 0, PrairieLearn = 0 (rtol 0.01, atol 0.0001)
+PASS (b) B_x(P2) [mT]: mine = 3.6, PrairieLearn = 3.6 (rtol 0.01, atol 0.0001)
+PASS (b) B_y(P2) [mT]: mine = 0, PrairieLearn = 0 (rtol 0.01, atol 0.0001)
+PASS (b) B_z(P2) [mT]: mine = 0, PrairieLearn = 0 (rtol 0.01, atol 0.0001)
+PASS (c) |J| at P1 [kA/m^2]: mine = 9.5493, PrairieLearn = 9.5493 (rtol 0.01, atol 1e-06)
+PASS (c) |J| at P2 [kA/m^2] (uniform): mine = 9.5493, PrairieLearn = 9.5493 (rtol 0.01, atol 1e-06)
+PASS (c) J has only a z-component (J1 = [0.0, 0.0, 9549.297] A/m^2)
+PASS (c) cross-check -lap(A_z)/mu0 [kA/m^2]: mine = 9.5493, J_z from curl H = 9.5493 (rtol 0.0001, atol 1e-06)
+PASS (d) direction of J: mine = ['$+\\hat{z}$: antiparallel to $\\mathbf{A}$'], PrairieLearn = ['$+\\hat{z}$: antiparallel to $\\mathbf{A}$']
+PASS (e) E_z(P1) [mV/m]: mine = -0.8, PrairieLearn = -0.8 (rtol 0.01, atol 1e-06)
+14 PASS, 0 FAIL

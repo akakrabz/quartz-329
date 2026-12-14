@@ -1,0 +1,12 @@
+seed 6667: plates at z=0 and z0=4 m, sheet 4 eps0 C/m^2 at d=1 m, eps_r1=2 below, eps_r2=4 above
+PASS E uniform in each region
+PASS V0 [V]: mine=1.2 PL=1.2
+PASS E1z [V/m]: mine=-1.2 PL=-1.2
+PASS E2z [V/m]: mine=0.4 PL=0.4
+PASS rho_s(0)/eps0: mine=-2.4 PL=-2.4
+PASS rho_s(z0)/eps0: mine=-1.6 PL=-1.6
+  D jump at the sheet: 4 (should be 4);  sum of plate charges -4 (should be -4)
+  shares: bottom eps_r1/d = 2, top eps_r2/(z0-d) = 1.3333; bottom fraction 0.6, top fraction 0.4
+PASS sum of plate charges /eps0 (= -rho_s): mine=-4 PL=-4
+PASS (d) MC: option marked correct is '-rho_s': $-\rho_s$, because the field vanishes in
+ALL PASS

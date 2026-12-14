@@ -1,0 +1,18 @@
+PASS statement air y > 0, E_i = 40 cos(wt + beta y) z, 500 MHz, D = 55 cm, 10 m^2, t = T/2
+PASS dE    mine = 30 cm   PL = 30
+PASS dH    mine = 15 cm   PL = 15
+      lambda = 60.0 cm; E amplitude at the null 4.62e-14; H amplitude at its null 6.42e-17; at the mirror E amp 0.00e+00, H amp 212.21 mA/m
+PASS Emax  mine = 40 V/m   PL = 40
+PASS Hmax  mine = 183.776 mA/m   PL = 183.776
+      beta D = 330.0 deg; |E| peaks at wt = 90 deg, |H| at wt = 0 deg
+PASS (c) Er = -Ei linear along z, inverted on the mirror
+PASS (c) MC mine = ['lin-inv']   PL = ['lin-inv']
+PASS Js    mine = 212.207 mA/m   PL = 212.207
+      at t = T/2: J_s direction [ 0.  0. -1.], H direction [1. 0. 0.]
+PASS (d) MC mine = ['J']   PL = ['J']
+PASS P     mine = 14.1471 nPa   PL = 14.1471
+PASS F     mine = 141.471 nN   PL = 141.471
+PASS (e) 2S/c <S_i> = 2.1221 W/m^2, 2<S_i>/c = 14.1471 nPa
+      max |S_y| on grid = 4.2441 W/m^2; P(t) from 0.000 to 28.294 nPa; <w> range 1.4147e-08 .. 1.4166e-08 J/m^3; second E null at 60.00 cm
+PASS (f) pool mine = ['E0_Hmax', 'Enull_half', 'Etan0', 'absorber_half', 'avgS0', 'circ_flip', 'fixed_nodes', 'w0_Enode']   PL = ['E0_Hmax', 'Enull_half', 'Etan0', 'absorber_half', 'avgS0', 'circ_flip', 'fixed_nodes', 'w0_Enode']
+ALL PASS

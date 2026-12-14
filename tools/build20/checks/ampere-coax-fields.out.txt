@@ -1,0 +1,12 @@
+PASS  H1      mine = 397.887   PL = 397.887
+PASS  H2      mine = 397.887   PL = 397.887
+PASS  H3      mine = 111.906   PL = 111.906
+PASS  H4      mine = 1.41358e-14   PL = 0
+PASS  H4same  mine = 159.155   PL = 159.155
+PASS  Ienc3 (A) mine = 2.8125   PL = 2.812
+PASS  sense   mine = counterclockwise   PL = ['counterclockwise, closing on themselves around the inner conductor']
+INFO  trap: whole I inside the core at r1: 1591.55 A/m
+INFO  trap: linear shell fraction at r3: I_enc = 2.5 A, H = 99.4718 A/m
+INFO  example b=2a, c=3a, r=2.5a: I_enc/I = 0.55
+
+7 PASS, 0 FAIL

@@ -1,0 +1,35 @@
+# vswr-slotted-line, seed 3265
+PASS given: Z0 100, Vmax 12.0, Vmin 4.0, minima 0.6, 3.6 cm
+PASS lam    mine = 6  PL = 6  (rtol 0.01, atol 0.01) 
+PASS f      mine = 5  PL = 5  (rtol 0.01, atol 0.001) 
+PASS S      mine = 3  PL = 3  (rtol 0.01, atol 0.005) 
+PASS Gmag   mine = 0.5  PL = 0.5  (rtol 0.02, atol 0.004) 
+PASS Gang   mine = -108  PL = -108  (rtol 0, atol 2.5) (theta that puts the first |V| minimum at 0.6 cm)
+PASS RL     mine = 48.1072  PL = 48.1072  (rtol 0.03, atol 2) 
+PASS XL     mine = -61.0036  PL = -61.0036  (rtol 0.03, atol 2) 
+PASS kind   my choice = 'cap', PL marks ['cap'] 
+PASS dmax   mine = 2.1  PL = 2.1  (rtol 0.01, atol 0.02) (scan of |1 + Gamma(d)|)
+PASS refl   mine = 25  PL = 25  (rtol 0.02, atol 0.05) 
+PASS Vplus  mine = 8  PL = 8  (rtol 0.01, atol 0.002) 
+PASS the same |V+| reproduces V_min
+PASS P      mine = 240  PL = 240  (rtol 0.02, atol 0.01) (at the voltage maximum: |V|^2 / (2 Z0 S))
+PASS P      mine = 240  PL = 240  (rtol 0.02, atol 0.01) (at the load: |V_L|^2 Re(Y_L)/2)
+PASS facts [zmax] mine = False, PL = false
+PASS facts [zmin] mine = True, PL = true
+PASS facts [max_to_min] mine = False, PL = false
+PASS facts [power_const] mine = True, PL = true
+PASS facts [vswr_matched] mine = False, PL = false
+PASS facts [same_s_same_load] mine = False, PL = false
+PASS facts [imin] mine = True, PL = true
+PASS facts [short] mine = True, PL = true
+PASS facts [real_load] mine = True, PL = true
+PASS facts [vswr_open] mine = True, PL = true
+PASS facts [spacing_max] mine = True, PL = true
+PASS facts [gamma_const] mine = False, PL = false
+PASS page   z_L real: exact 0.481072, page shows 0.481 (within 0.0005)
+PASS page   z_L imag: exact -0.610036, page shows -0.61 (within 0.0005)
+PASS page   Gamma_L real: exact -0.154509, page shows -0.155 (within 0.0005)
+PASS page   Gamma_L imag: exact -0.475528, page shows -0.476 (within 0.0005)
+PASS solution figure: z_L is the checked value
+PASS figure solution: the page holds the figure this script builds
+# 33 PASS, 0 FAIL

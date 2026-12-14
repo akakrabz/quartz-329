@@ -1,0 +1,16 @@
+PASS statement region 1 y > 0 (eps_r 9), region 2 y < 0 (eps_r 6.25), E_i = 12 cos(wt + beta1 y) x V/m
+PASS Gam   mine = 0.0909091    PL = 0.0909091
+PASS tau   mine = 1.09091    PL = 1.09091
+PASS Er    mine = 1.09091 V/m   PL = 1.09091
+PASS Et    mine = 13.0909 V/m   PL = 13.0909
+PASS Hr    mine = -8.68118 mA/m   PL = -8.68118
+      eta1 = 125.664, eta2 = 150.796 ohm; H_i,z = 95.493, H_r,z = -8.681, H_t,z = 86.812 mA/m; H_i + H_r = 86.812
+PASS frac  mine = 99.1736 %   PL = 99.1736
+PASS St    mine = -568.223 mW/m^2   PL = -568.223
+PASS power |S_i| = 572.958 = |S_r| 4.735 + |S_t| 568.223 mW/m^2
+PASS (d) MC mine = ['same']   PL = ['same']
+PASS Js    mine = 190.986 mA/m   PL = 190.986
+PASS (e) MC mine = ['alongE']   PL = ['alongE']
+      Gamma reversed = -0.09091; transmitted fraction = 0.99174 vs tau^2 = 1.19008; Gamma(same speed) = -0.60
+PASS (f) pool mine = ['E_cont', 'H_cont', 'H_ratio', 'amp', 'match', 'swap', 'tau_gt1']   PL = ['E_cont', 'H_cont', 'H_ratio', 'amp', 'match', 'swap', 'tau_gt1']
+ALL PASS

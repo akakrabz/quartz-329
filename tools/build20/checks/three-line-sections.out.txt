@@ -1,0 +1,42 @@
+variant: V0 = 60 V, Rg = 75, Z = 150, 300, 150 ohm, T = 1, 2.5, 2 us, RL = 75 ohm
+PASS tg: mine 0.666667 vs PL 0.666667
+PASS V1: mine 40 vs PL 40
+PASS G12: mine 0.333333 vs PL 0.333333
+PASS t12: mine 1.33333 vs PL 1.33333
+PASS GI23: mine 0.333333 vs PL 0.333333
+PASS techo: mine 7 vs PL 7
+PASS echo: mine -11.8519 vs PL -11.8519
+PASS tload: mine 5.5 vs PL 5.5
+PASS Vload: mine 23.7037 vs PL 23.7037
+PASS Vgen: mine 8.88889 vs PL 8.88889
+PASS (f) current transmission 1 - Gamma12 = 0.666667 = tau12 Z1/Z2, and it is the option marked correct
+(f) options as rendered: [-0.3333, 0.6667, -1.3333, 1.3333]
+PASS simulated launch 40 V
+PASS simulated junction 1: reflected/incident 0.333333, transmitted/incident 1.33333
+PASS simulated current reflection at junction 2: 0.333333
+PASS simulated current transmission at junction 1
+backward waves reaching z = 0 (t, V): [(2.0, np.float64(13.3333)), (4.0, np.float64(-1.4815)), (6.0, np.float64(0.1646)), (7.0, np.float64(-11.8519)), (8.0, np.float64(-0.0183)), (9.0, np.float64(2.6337))]
+PASS simulated wave on section 1 arriving at z = 0 at t = 7.0: -11.8519 V
+PASS simulated first load voltage 23.7037 V at t = 5.5
+PASS simulated generator-end voltage at 2T1: 8.88889 V, nothing before
+PASS page value tg = 0.6666666666666666 within tolerance of PL 0.666667
+PASS page value V1 = 40 within tolerance of PL 40
+PASS page value G12 = 0.3333333333333333 within tolerance of PL 0.333333
+PASS page value t12 = 1.3333333333333333 within tolerance of PL 1.33333
+PASS page value GI23 = 0.3333333333333333 within tolerance of PL 0.333333
+PASS page value techo = 7 within tolerance of PL 7
+PASS page value echo = -11.85 within tolerance of PL -11.8519
+PASS page value tload = 5.5 within tolerance of PL 5.5
+PASS page value Vload = 23.7 within tolerance of PL 23.7037
+PASS page value Vgen = 8.889 within tolerance of PL 8.88889
+PASS page value tau12 V1+ = 53.33 (exact 53.3333)
+PASS page value Gamma23 tau12 V1+ = -17.78 (exact -17.7778)
+PASS page value tau23 tau12 V1+ = 35.56 (exact 35.5556)
+PASS page value Gamma12 V1+ = 13.33 (exact 13.3333)
+PASS page value Gamma_g = -0.333333 (exact -0.333333)
+PASS page value Gamma_L = -0.333333 (exact -0.333333)
+PASS page value tau21 = 0.666667 (exact 0.666667)
+PASS page value tau23 = 0.666667 (exact 0.666667)
+PASS page value Gamma23 = -0.333333 (exact -0.333333)
+PASS page values: load echo back at 11 us, re-reflected -4.444 V, section-1 echoes at 2, 4, 6 us
+ALL PASS

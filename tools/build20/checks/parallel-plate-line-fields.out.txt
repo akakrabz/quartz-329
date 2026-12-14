@@ -1,0 +1,24 @@
+variant: W = 0.05 m, d = 0.001 m, eps_r = 16, travel -z, 1.0 A along +z in the top plate, E0 = 60\pi V/m
+PASS Z0: sqrt(L/C) = 1.88496 ohm vs PL 1.88496
+PASS v: 1/sqrt(LC) = 0.75e8, c/sqrt(eps_r) = 0.75e8 vs PL 0.75e8
+PASS plate currents +1 A (top), -1 A (bottom)
+PASS Hy = -20 A/m vs PL -20
+PASS Ex = 1884.96 V/m vs PL 1884.96
+PASS V = -1.88496 V vs PL -1.88496
+PASS rho_s(top) = -266.667 nC/m^2 vs PL -266.667
+PASS V/I = -1.88496 ohm = -Z0
+PASS (c) the option marked correct is -Z0
+(c) options as rendered: ["It depends on which plate's current was specified.", '$+Z_0$', '$-Z_0$', '$+\\eta$, the intrinsic impedance of the filling']
+PASS |V| = 0.188496 V vs PL 0.188496
+PASS <P> = 0.00942478 W = |V|^2/2Z0 = 0.00942478 vs PL 0.00942478
+PASS page value Z0 = 1.885 within tolerance of PL 1.88496
+PASS page value v = 0.75 within tolerance of PL 0.75
+PASS page value Hy = -20 within tolerance of PL -20
+PASS page value Ex = 1885 within tolerance of PL 1884.96
+PASS page value V = -1.885 within tolerance of PL -1.88496
+PASS page value rho = -266.7 within tolerance of PL -266.667
+PASS page value V0 = 0.1885 within tolerance of PL 0.188496
+PASS page value P = 0.009425 within tolerance of PL 0.00942478
+PASS page values: eta = 94.25, L = 25.13 nH/m, C = 7.074 nF/m, <S> = 188.5 W/m^2, p = VI = -1.885 W
+PASS page values: Wd = 5e-5 m^2, J_s = 20 A/m, eta = 30 pi
+ALL PASS

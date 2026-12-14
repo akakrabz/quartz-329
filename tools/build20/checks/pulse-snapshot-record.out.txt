@@ -1,0 +1,43 @@
+params: Rg = 150.0, Z0 = 75, v = 200 m/us, l = 1200 m, RL = 225.0; triangle 12 V peaking at 0.25 us, width 1 us; t0 = 9.0, (z1, t1) = (1150.0, 6.5), zp = 600.0
+T = 6.0 us, tau_g = 1/3, Gamma_g = 1/3, Gamma_L = 1/2; launched peak 4 V, echo peak 2 V, re-launched peak 0.6667 V
+PASS  T = l/v
+(b),(d) at z1 = 1150.0 m, t1 = 6.5 us: simulation V = 3.33333 V, I = -8.88889 mA; closed form V = 3.33333, I = -8.88889 mA; forward copy 1.333 V, echo 2 V
+PASS  (b) V(z1, t1) [V]: mine = 3.33333, PrairieLearn = 3.33333
+PASS  (d) I(z1, t1) [mA]: mine = -8.88889, PrairieLearn = -8.88889
+PASS  (b),(d) closed form agrees with the simulation
+(c) record at z_p = 600.0 m: echo window max 2 V at t = 9.25 us (closed form 2T - z_p/v + t_peak = 9.25)
+PASS  (c) t of the echo peak at z_p [us]: mine = 9.25, PrairieLearn = 9.25
+(a) snapshot at t0 = 9.0 us: nonzero on 600 < z < 800 m, peak 2 V at z = 650 m (a single pulse: True)
+PASS  (a) option 'slip' (peak 2.0 V at 450.0 m, 400.0-600.0 m) -> False
+PASS  (a) option 'mirror' (peak 2.0 V at 750.0 m, 600.0-800.0 m) -> False
+PASS  (a) option 'ok' (peak 2.0 V at 650.0 m, 600.0-800.0 m) -> True
+PASS  (a) option 'pol' (peak -2.0 V at 650.0 m, 600.0-800.0 m) -> False
+PASS  (a) option 'ampL' (peak 6.0 V at 650.0 m, 600.0-800.0 m) -> False
+(e) echo record at z_p: rise 0.25 us, fall 0.75 us; forward snapshot at 3 us peaks 550 m on 400-600 m; lengths incident 200 m, echo 200 m; V/I in the overlap = -375 ohm; max |V| at 2T + w + 0.5 us = 0.6667 V; echo/incident peak ratio 0.5 (x1 source) vs 0.5 (x2 source); echo peak reaches 300 m at 10.75 us vs 600 m at 9.25 us
+PASS  (e) pool 'echoI' is True
+PASS  (e) pool 'absorbed' is False
+PASS  (e) pool 'load_ohm' is True
+PASS  (e) pool 'probe_rev' is False
+PASS  (e) pool 'overlapZ0' is False
+PASS  (e) pool 'probe_order' is True
+PASS  (e) pool 'snap_echo' is False
+PASS  (e) pool 'shrink' is False
+PASS  (e) pool 'length' is True
+PASS  (e) pool 'closer' is True
+PASS  (e) pool 'echoI_same' is False
+PASS  (e) pool 'amp_GL' is False
+PASS  (e) pool 'snap_fwd' is True
+PASS  (e) pool 'matched_load' is True
+   shown (e)(a) TRUE  A probe closer to the generator receives the echo later.
+   shown (e)(b) TRUE  A probe at a fixed $z$ records the echo with the same time order as $f_i(t)$: the part the source sent first passes first.
+   shown (e)(c) false A probe at a fixed $z$ records the echo time-reversed compared with $f_i(t)$: the part the source sent last passes first.
+   shown (e)(d) false On a snapshot $V(z,t_0)$, the echo travelling toward the generator lies reversed compared with $f_i(t)$: the part sent first is farthest from the generator.
+   shown (e)(e) TRUE  With a matched load ($R_L = Z_0$) there would be no echo at all, whatever the shape of the pulse.
+PASS  (e) shown options: my verdicts agree
+   shown (a)(a)   a single triangular pulse with its peak $V = -2\ \mathrm{V}$ at $z = 650\ \mathrm{m}$, nonzero only for $600\ \mathrm{m} \lt z \lt 800\ \mathrm{m}$
+   shown (a)(b)   a single triangular pulse with its peak $V = 2\ \mathrm{V}$ at $z = 450\ \mathrm{m}$, nonzero only for $400\ \mathrm{m} \lt z \lt 600\ \mathrm{m}$
+   shown (a)(c)   a single triangular pulse with its peak $V = 2\ \mathrm{V}$ at $z = 750\ \mathrm{m}$, nonzero only for $600\ \mathrm{m} \lt z \lt 800\ \mathrm{m}$
+   shown (a)(d) * a single triangular pulse with its peak $V = 2\ \mathrm{V}$ at $z = 650\ \mathrm{m}$, nonzero only for $600\ \mathrm{m} \lt z \lt 800\ \mathrm{m}$
+   shown (a)(e)   a single triangular pulse with its peak $V = 6\ \mathrm{V}$ at $z = 650\ \mathrm{m}$, nonzero only for $600\ \mathrm{m} \lt z \lt 800\ \mathrm{m}$
+
+ALL PASS

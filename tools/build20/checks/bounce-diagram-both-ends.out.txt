@@ -1,0 +1,52 @@
+variant: V0 = 180 V, Rg = 200, Z0 = 100, RL = 20 ohm, l = 100 m, T = 0.5 us
+PASS tg: mine 0.333333 vs PL 0.333333
+PASS GL: mine -0.666667 vs PL -0.666667
+PASS Gg: mine 0.333333 vs PL 0.333333
+PASS V1m: mine -40 vs PL -40
+PASS V2p: mine -13.3333 vs PL -13.3333
+PASS I1p: mine 600 vs PL 600
+PASS I1m: mine 400 vs PL 400
+PASS Vs1: mine 60 vs PL 60
+PASS Vs2: mine 6.66667 vs PL 6.66667
+PASS VL1: mine 20 vs PL 20
+PASS VL2: mine 15.5556 vs PL 15.5556
+PASS Vinf: mine 16.3636 vs PL 16.3636
+PASS Iinf: mine 818.182 vs PL 818.182
+PASS simulated waves V1+ 60, V1- -40, V2+ -13.3333
+PASS simulated wave currents at the midpoint
+PASS simulated source-end levels
+PASS simulated load-end levels
+PASS simulated late-time V and I
+PASS plot B: matches simulation = False, marked false
+PASS plot C: matches simulation = False, marked false
+PASS plot D: matches simulation = False, marked false
+PASS plot A: matches simulation = True, marked true
+plot order as rendered: ['B', 'C', 'D', 'A']
+PASS page value tg = 0.3333333333333333 within tolerance of PL 0.333333
+PASS page value GL = -0.6666666666666666 within tolerance of PL -0.666667
+PASS page value Gg = 0.3333333333333333 within tolerance of PL 0.333333
+PASS page value V1m = -40 within tolerance of PL -40
+PASS page value V2p = -13.33 within tolerance of PL -13.3333
+PASS page value I1p = 600 within tolerance of PL 600
+PASS page value I1m = 400 within tolerance of PL 400
+PASS page value Vs1 = 60 within tolerance of PL 60
+PASS page value Vs2 = 6.667 within tolerance of PL 6.66667
+PASS page value VL1 = 20 within tolerance of PL 20
+PASS page value VL2 = 15.56 within tolerance of PL 15.5556
+PASS page value Vinf = 16.36 within tolerance of PL 16.3636
+PASS page value Iinf = 818.2 within tolerance of PL 818.182
+PASS page value V1+ = 60 (exact 60)
+PASS page value V2- = 8.889 (exact 8.88889)
+PASS page value V3+ = 2.963 (exact 2.96296)
+PASS page value I2+ (mA) = -133.3 (exact -133.333)
+PASS page value I2- (mA) = -88.89 (exact -88.8889)
+PASS page value I3+ (mA) = 29.63 (exact 29.6296)
+PASS page value V(0) on (4T,6T) = 18.52 (exact 18.5185)
+PASS page value V(l) on (5T,7T) = 16.54 (exact 16.5432)
+PASS page value wrong-sign plot level 1 = 100 (exact 100)
+PASS page value wrong-sign plot level 2 = 122.2 (exact 122.222)
+PASS page value I at load on (T,3T) (A) = 1 (exact 1)
+PASS page value R_L check (ohm) = 20 (exact 20)
+PASS page value Gamma_L Gamma_g = -0.2222222222222222 (exact -0.222222)
+PASS page value T (us) = 0.5 (exact 0.5)
+ALL PASS

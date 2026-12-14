@@ -1,0 +1,13 @@
+PASS  H     mine = 500   PL = 500
+PASS  Psi   mine = 0.197392   PL = 0.197392
+PASS  Lind  mine = 39.4784   PL = 39.4784
+PASS  W     mine = 4.9348   PL = 4.9348
+PASS  tau   mine = 19.7392   PL = 19.7392
+PASS  L from 2W/I^2 = 39.4784 uH equals N Psi/I = 39.4784 uH
+INFO  B = 0.628319 mT, A = 0.000314159 m^2, w = 0.15708 J/m^3, volume = 3.14159e-05 m^3
+INFO  finite coil (a/l = 0.1): on-axis B at centre = 0.9806 of mu0 n I, at an end = 0.4975
+INFO  n = 1000 /m; flux linkage N*Psi = 1.97392e-05 Wb
+INFO  traps: H = N I = 50 A/m; l in cm: 5 A/m; L = Psi/I = 0.3948 uH; diameter for radius: L = 9.87 uH; a in mm: factor 1e+06
+INFO  worst draw a/l = 0.2: centre field factor 0.928
+
+6 PASS, 0 FAIL

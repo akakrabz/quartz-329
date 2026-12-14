@@ -1,0 +1,27 @@
+PASS  (a) direction from the peak's motion (v = -0.2000 m/ns): minus; PL marks ['minus']
+PASS  (a) choice D on the page is 'minus'
+PASS  (b) v [1e8 m/s]: mine = 2, PL = 2
+PASS  (b) eps_r: mine = 2.247, PL = 2.24689
+PASS  (c) |H| at the peak [mA/m] (numerical Faraday): mine = 7.95756, PL = 7.95775
+PASS  (c) |H| = E0/eta [mA/m]: mine = 7.95775, PL = 7.95775
+PASS  (c) H_x at the peak has sign +1 -> +x ('ok'); PL marks ['ok']; page letter D
+      eta = 251.33 ohm
+PASS  (d) peak plane at t = 15 ns [m]: mine = -4, PL = -4
+PASS  (e) pool order on the page matches the rendered order
+PASS  (e) 'amp_speed' is False
+PASS  (e) 'order' is False
+PASS  (e) 'slowness' is False
+PASS  (e) 'longitudinal' is False
+PASS  (e) 'eta_up' is False
+PASS  (e) 'shape' is True
+PASS  (e) 'eta0' is False
+PASS  (e) 'standing_ratio' is False
+PASS  (e) 'superpose' is True
+PASS  (e) 'decay' is False
+PASS  (e) 'B_over_E' is True
+PASS  (e) 'perp' is True
+PASS  (e) 'quadrature' is False
+PASS  (e) 'same_kind' is True
+PASS  (e) 'ratio' is True
+PASS  (e) 'vacuum_H' is True
+ALL PASS

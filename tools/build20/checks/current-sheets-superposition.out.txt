@@ -1,0 +1,13 @@
+PASS  Hleft  mine = -5.99999   PL = -6
+PASS  Hmid   mine = -2   PL = -2
+PASS  Hright mine = 6   PL = 6
+PASS  fx     mine = -20.1062   PL = -20.1062
+PASS  H_x = 0 in every region (max |H_x| = 0.00e+00)
+PASS  dir1   mine = $+\hat{y}$   PL = $+\hat{y}$
+INFO  sheet 1 alone: -2 / +2 A/m; sheet 2 alone: -4 / +4 A/m
+INFO  jumps: at sheet 1 4 A/m, at sheet 2 8 A/m
+INFO  trap: force with the left-side total H_y = -2 A/m: f_x = +20.11 uN/m^2
+INFO  trap: force with the right-side total H_y = +6 A/m: f_x = -60.32 uN/m^2
+INFO  f_x in N/m^2 = -2.0106e-05
+
+6 PASS, 0 FAIL

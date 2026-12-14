@@ -1,0 +1,8 @@
+seed 412: geometry=coax, eps_r=6, sigma=1e-08 S/m, Q0=2 nC, t=7970.0 us
+  a=0.5 mm, b=2.0 mm, length=0.5 m, ln(b/a)=1.38629
+  V0 = Q0/C = 16.61 V;  t/tau = 1.5003;  eps/sigma = 5312.4 us
+PASS C: mine=120.389 PL=120.391
+PASS G: mine=22.6618 PL=22.6618
+PASS tau: mine=5312.4 PL=5312.51
+PASS Qt: mine=0.44614 PL=0.446157
+PASS I0: mine=0.376478 PL=0.37647

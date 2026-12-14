@@ -1,0 +1,15 @@
+params: +2Q at z=+h, -1Q at z=-h, n = -1 z-hat
+numerical contributions (units of Q): above +1.000000, below +0.500000, total +1.500000
+PASS  numerical total +1.500000 Q is a half-integer multiple of Q (3/2)
+PASS  the choice marked correct is 3/2 Q
+PASS  exactly one choice is marked correct, and the five values are distinct
+   choice $Q$                  =     1 Q  slip: closed-surface answer: the enclosed charge
+PASS  distractor 1 is explained by a known slip
+   choice $-\dfrac{3Q}{2}$     =  -3/2 Q  slip: the normal reversed
+PASS  distractor -3/2 is explained by a known slip
+   choice $\dfrac{3Q}{2}$      =   3/2 Q  CORRECT
+   choice $-\dfrac{Q}{2}$      =  -1/2 Q  slip: both charges as +q/2, then the sign flipped
+PASS  distractor -1/2 is explained by a known slip
+   choice $\dfrac{Q}{2}$       =   1/2 Q  slip: both charges counted as +q/2 (sign from the charge alone)
+PASS  distractor 1/2 is explained by a known slip
+0 failures

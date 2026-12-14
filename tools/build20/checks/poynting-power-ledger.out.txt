@@ -1,0 +1,27 @@
+PASS  (b) |S| at rho = a- [kW/m^2]: mine = 0.3279, PL = 0.3279
+PASS  (b) P_side [W] (numerical surface sum): mine = 6.18077, PL = 6.18077
+PASS  (b) P_side vs I^2 R [W]: mine = 6.18077, PL = 6.18077
+      E = 0.2060 V/m, H = 1591.5 A/m, R = 0.02747 ohm
+PASS  (c) S at P along [-0.  1.  0.] -> 'in' (+y, letter A); PL marks ['in']
+      H at P along [-1. -0. -0.]
+PASS  (d) <S_y> [W/m^2] (numerical E from Ampere-Maxwell, eps0 exact): mine = 1.08423, PL = 1.08573
+PASS  (d) <S_y> = eta H0^2/2 with eta0 = 120 pi [W/m^2]: mine = 1.08573, PL = 1.08573
+PASS  (d) <P> through the window [mW]: mine = 5.42116, PL = 5.42867
+      E amplitude 18.071 V/m, peak S 2.169 W/m^2
+      inflow across a/3 = 0.111111 of I^2 R; page shows 1/9; k_in = 3
+PASS  (a) pool order on the page matches the rendered order
+PASS  (a) 'inner' is True
+PASS  (a) 'source' is True
+PASS  (a) 'S_alongE' is False
+PASS  (a) 'S_over_w' is False
+PASS  (a) 'standing' is True
+PASS  (a) 'instant' is True
+PASS  (a) 'S_reverses' is False
+PASS  (a) 'magnetic_work' is False
+PASS  (a) 'dwdt_zero' is False
+PASS  (a) 'lti' is True
+PASS  (a) 'closed_avg' is True
+PASS  (a) 'units' is True
+PASS  (a) 'ends' is False
+PASS  (a) 'div_out' is True
+ALL PASS

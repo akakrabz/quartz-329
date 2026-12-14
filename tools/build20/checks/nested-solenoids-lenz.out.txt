@@ -1,0 +1,9 @@
+check nested-solenoids-lenz, seed 3403
+PASS (a) H_x in the core with I2 = 1 A [kA/m]: mine = 2.4, PrairieLearn = 2.4 (rtol 0.01, atol 1e-06)
+PASS (b) I2 that cancels the core field [A]: mine = -1, PrairieLearn = -1 (rtol 0.01, atol 1e-06)
+PASS (c) H_x between the windings with that I2 [kA/m]: mine = 1.2, PrairieLearn = 1.2 (rtol 0.01, atol 1e-06)
+PASS (c) H = 0 outside both windings
+PASS (d) induced current in the shorted inner coil: mine = ["It circulates opposite to $I_1$, so inside the inner coil its own field opposes the outer coil's field."], PrairieLearn = ["It circulates opposite to $I_1$, so inside the inner coil its own field opposes the outer coil's field."]
+PASS (e) emf around the loop, in I1's sense [uV]: mine = 46.967, PrairieLearn = 46.967 (rtol 0.02, atol 1e-06)
+     parts of the flux rate: outer coil -41.6374 uWb/s, inner coil -5.3296 uWb/s
+6 PASS, 0 FAIL

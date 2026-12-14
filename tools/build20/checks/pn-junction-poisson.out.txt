@@ -1,0 +1,27 @@
+seed 9371: Na=3e+16 cm^-3, Nd=1e+16 cm^-3, p side x>0, given Wp = 89.5 nm
+  sigma per side = e Na Wp = 0.00043014 C/m^2;  Wp = 89.5 nm, Wn = 268.5 nm, total 358 nm
+  rho_p = -4806 C/m^3, rho_n = 1602 C/m^3
+PASS W_other [nm]: mine=268.5 PL=268.5
+PASS E_x returns to zero at the far edge: E(end)=-7.62e-06
+PASS Emax [MV/m]: mine=4.15223 PL=4.15223
+PASS Vbi [V] (numerical): mine=0.743249 PL=0.743249
+PASS Vbi [V] (two parabolas): mine=0.743249 PL=0.743249
+  Vbi = 0.743249 V; p-layer share e Na Wp^2/2eps = 0.18581 V, n-layer share e Nd Wn^2/2eps = 0.55744 V
+PASS (b) where |E| peaks: mine=junction PL=['junction']
+PASS (d) direction of E: mine=plus PL=['plus']
+PASS (e) Ejump: mine=False PL=false
+PASS (e) Econt: mine=True PL=true
+PASS (e) Vequal: mine=False PL=false
+PASS (e) mono: mine=True PL=true
+PASS (e) parab: mine=True PL=true
+PASS (e) concave_n: mine=True PL=true
+PASS (e) concave_p: mine=False PL=false
+PASS (e) area: mine=True PL=true
+PASS (e) nwider: mine=True PL=true
+PASS (e) neutralE: mine=True PL=true
+PASS (e) poisson: mine=True PL=true
+PASS (e) linear: mine=False PL=false
+PASS (e) heavier: mine=False PL=false
+PASS (e) lighter: mine=True PL=true
+pool order as generated: ['Ejump', 'Econt', 'Vequal', 'mono', 'parab', 'concave_n', 'concave_p', 'area', 'nwider', 'neutralE', 'poisson', 'linear', 'heavier', 'lighter']
+ALL PASS

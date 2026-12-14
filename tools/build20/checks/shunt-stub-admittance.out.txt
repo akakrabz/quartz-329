@@ -1,0 +1,27 @@
+# shunt-stub-admittance, seed 8561
+PASS given: Z0 50, ZL (40-100j), l1 0.15, l2 0.1, short False
+PASS g1     mine = 2.2505  PL = 2.2505  (rtol 0.03, atol 0.02) 
+PASS b1     mine = 3.1307  PL = 3.1307  (rtol 0.03, atol 0.02) 
+PASS the stub has no conductance
+PASS bs     mine = 0.726543  PL = 0.726543  (rtol 0.02, atol 0.01) 
+PASS kind   my choice = 'cap', PL marks ['cap'] 
+PASS gt     mine = 2.2505  PL = 2.2505  (rtol 0.03, atol 0.02) 
+PASS bt     mine = 3.85724  PL = 3.85724  (rtol 0.03, atol 0.02) 
+PASS Rin    mine = 5.64231  PL = 5.64231  (rtol 0.03, atol 1) 
+PASS Xin    mine = -9.67063  PL = -9.67063  (rtol 0.03, atol 1) 
+PASS ls     mine = 0.299207  PL = 0.299207  (rtol 0.02, atol 0.005) (scan + bisection)
+PASS with l2 = 0.29921 lambda the input admittance is real: 45.0101-0.0000j mS
+PASS R2     mine = 22.2173  PL = 22.2173  (rtol 0.03, atol 1) 
+PASS page   |Gamma_L|: exact 0.747001, page shows 0.747 (within 0.0005)
+PASS page   angle Gamma_L: exact -47.6978, page shows -47.7 (within 0.05)
+PASS page   angle Gamma_in,1: exact -155.698, page shows -155.7 (within 0.05)
+PASS page   z_in,1 real: exact 0.151385, page shows 0.151 (within 0.0005)
+PASS page   z_in,1 imag: exact -0.210594, page shows -0.211 (within 0.0005)
+PASS page   z_in real: exact 0.112846, page shows 0.113 (within 0.0005)
+PASS page   z_in imag: exact -0.193413, page shows -0.193 (within 0.0005)
+PASS page   beta l for (e), deg: exact 107.714, page shows 107.7 (within 0.05)
+PASS page   WTG of z_L: exact 0.316247, page shows 0.316 (within 0.0005)
+PASS solution figure: y_1 and z_in are the checked values
+PASS figure question: the page holds the figure this script builds
+PASS figure solution: the page holds the figure this script builds
+# 25 PASS, 0 FAIL

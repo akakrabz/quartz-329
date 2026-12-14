@@ -1,0 +1,22 @@
+PASS  (a) 'coax_out' -> zero (key zero)
+PASS  (a) 'line' -> inv1 (key inv1)
+PASS  (a) 'sheet' -> const (key const)
+PASS  (a) 'coax_mid' -> inv1 (key inv1)
+PASS  (a) 'ball_out' -> inv2 (key inv2)
+PASS  (b) the option marked correct is the ring (the only distribution without the symmetry)
+PASS  (b) the other three listed distributions are symmetric ones
+params: a = 4 cm, b = 9 cm, Qb = 3 nC, Qs = 12 nC, r = 1.6, 7, 11 cm
+   Q_enc(1.6 cm) = 0.192 nC
+PASS  (c) E_r(r1) [kV/m]: mine = 6.74081, PrairieLearn = 6.74081
+   Q_enc(7 cm) = 3 nC
+PASS  (c) E_r(r2) [kV/m]: mine = 5.5027, PrairieLearn = 5.5027
+   Q_enc(11 cm) = 15 nC
+PASS  (c) E_r(r3) [kV/m]: mine = 11.1418, PrairieLearn = 11.1418
+just inside b: 3.3288 kV/m, just outside b: 16.6440 kV/m, jump +13.3152 kV/m
+at r1: E_r = 6.7408 kV/m vs point-charge value 105.3251 kV/m (ratio 0.0640)
+PASS  (d) 'louder' is True
+PASS  (d) 'point_r1' is False
+PASS  (d) 'qs_r3' is True
+PASS  (d) 'flip' is False
+PASS  (d) 'cont_b' is False
+0 failures

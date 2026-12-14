@@ -1,0 +1,22 @@
+PASS  (a) option list on the page matches PL's fixed order p1..p8
+PASS  (a) field 1: numerical match ['g'], page g, PL p7
+PASS  (a) field 2: numerical match ['e'], page e, PL p5
+PASS  (a) field 3: numerical match ['f'], page f, PL p6
+PASS  (a) field 4: numerical match ['h'], page h, PL p8
+PASS  (a) field 5: numerical match ['c'], page c, PL p3
+PASS  (a) slips: field-1 '+j' -> b, field-1 'phase dropped' -> d, field-3 'phase unflipped' -> a
+PASS  (b) beta = 3.0000 pi rad/m matches the given 3 pi
+PASS  (b) Re H0y [mA/m]: mine = 0, PL = 0
+PASS  (b) Im H0y [mA/m]: mine = 19.8944, PL = 19.8944
+PASS  (b) Re H0z [mA/m]: mine = -23.8732, PL = -23.8732
+PASS  (b) Im H0z [mA/m]: mine = 0, PL = 0
+PASS  (b) <S_x> [mW/m^2]: mine = 121.356, PL = 121.356
+PASS  (b) <S> has no y or z part
+PASS  (c) crest direction [-0.47058  0.88236] == page (-8 x + 15 z)/17 (letter A); PL marks ['ok']
+PASS  (c) lambda [m]: mine = 0.235294, PL = 0.235294
+PASS  (c) f [GHz]: mine = 1.275, PL = 1.275
+PASS  (d) beta [rad/m]: mine = 0.163242, PL = 0.163242
+PASS  (d) v_p [1e8 m/s]: mine = 3.4641, PL = 3.4641
+PASS  (d) second wave: beta^2 = -0.005685 < 0 -> 'none' (letter C); PL marks ['none']
+      group velocity c*sqrt(1-fp^2/f^2) = 2.5981 x1e8 m/s
+ALL PASS

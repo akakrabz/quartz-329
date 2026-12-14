@@ -1,0 +1,23 @@
+(a) pool of eight media (PrairieLearn shows five of them):
+PASS   seawater         f =        60 Hz sigma/(w eps) = 1.48e+07 -> good   PL = good   (with eps0 alone: 1.2e+09)
+PASS   Bakelite         f =     2e+06 Hz sigma/(w eps) = 1.83e-06 -> imperfect   PL = imperfect   (with eps0 alone: 8.99e-06)
+PASS   seawater         f =     5e+08 Hz sigma/(w eps) = 1.78 -> neither   PL = neither   (with eps0 alone: 144)
+PASS   Bakelite         f =   2.5e+05 Hz sigma/(w eps) = 1.47e-05 -> imperfect   PL = imperfect   (with eps0 alone: 7.19e-05)
+PASS   mica             f =     1e+06 Hz sigma/(w eps) = 3e-08 -> imperfect   PL = imperfect   (with eps0 alone: 1.8e-07)
+PASS   dry earth        f =     5e+06 Hz sigma/(w eps) = 0.00719 -> imperfect   PL = imperfect   (with eps0 alone: 0.036)
+PASS   moist loam soil  f =     5e+07 Hz sigma/(w eps) = 0.36 -> neither   PL = neither   (with eps0 alone: 3.6)
+PASS   copper           f =     1e+05 Hz sigma/(w eps) = 1.04e+13 -> good   PL = good   (with eps0 alone: 1.04e+13)
+PASS statement seawater sigma = 4 S/m, eps_r = 81, f = 15 kHz, l = 10 m
+PASS lt     mine = 59178.6    PL = 59178.6   (rtol 0.01)
+PASS delta  mine = 2.05468 m   PL = 2.05468   (rtol 0.01)
+PASS eta    mine = 172.072 mOhm   PL = 172.072   (rtol 0.01)
+      exact: alpha = 0.486689, beta = 0.486698 (1/delta = 0.486693); |eta| = 172.0721 mOhm, angle = 44.9995 deg; Re eta = 121.6734 mOhm; w = 9.4248e+04; w eps = 6.7592e-05; pi f mu sigma = 0.2369
+PASS dB     mine = 42.2737 dB   PL = 42.2737   (rtol 0.01)
+PASS pct    mine = 0.00592427 %   PL = 0.00592427   (rtol 0.074)
+      l/delta = 4.8669; dB/m = 4.2274; field ratio e^(-l/delta) = 0.00770
+PASS (d) lag angle(eta) = 45.000 deg, T/8 = 8.333 us
+PASS (d) MC   mine = ['ok']   PL = ['ok']
+      lambda = 12.9098 m (2 pi delta = 12.9099); e^(-alpha lambda) = 0.1867 %; lossless lambda = 2.221 km; v_p = w delta = 1.9365e+05 m/s
+PASS (e) text the 12.9 m, e^{-2 pi} option
+PASS (e) MC   mine = ['ok']   PL = ['ok']
+ALL PASS
