@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, transmission-lines]
 aliases: ["line-parameters-waves"]
 ---
 
-This is the PrairieLearn question `transmission-lines/line-parameters-waves`, the Lecture 27 question of **Practice 7 · Concept checks L20–30**. It draws on [[4-transmission-lines/27-guided-tem-waves-on-transmission-lines|Lecture 27]]: the line parameters from the geometrical factor, the d'Alembert waves $V = f(t\mp z/v)$ with $I = \pm V/Z_0$, and the power $p = VI$. This page solves one variant (seed 2856). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and sometimes a different case: a parallel-plate line instead of a coax, a pulse written in $z\mp vt$ instead of $t\mp z/v$, a pulse travelling toward $+z$, a negative amplitude, a different change to the line in (e), and a different six statements in (b).
+This is the PrairieLearn question `transmission-lines/line-parameters-waves`, the Lecture 27 question of **Practice 7 · Concept checks, Lectures 20–30**. It draws on [[4-transmission-lines/27-guided-tem-waves-on-transmission-lines|Lecture 27]]: the line parameters from the geometrical factor, the d'Alembert waves $V = f(t\mp z/v)$ with $I = \pm V/Z_0$, and the power $p = VI$. This page solves one variant (seed 2856). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and sometimes a different case: a parallel-plate line instead of a coax, a pulse written in $z\mp vt$ instead of $t\mp z/v$, a pulse travelling toward $+z$, a negative amplitude, a different change to the line in (e), and a different six statements in (b).
 
 ## The variant (seed 2856)
 
@@ -215,5 +215,5 @@ Why the other options fail:
 - [[concepts/characteristic-impedance|Characteristic impedance]] · [[concepts/telegraphers-equations|Telegrapher's equations]]
 - [[practice/27-transmission-line-basics|Practice — Lecture 27]], especially [[practice/27-transmission-line-basics#279-a-pulse-on-a-coax|27.9 A pulse on a coax]]
 - Worked problems: [[problems/coax-inductance-and-the-lc-product|Coax inductance and the LC product]] · [[problems/a-backward-pulse-on-a-parallel-plate-line|A backward pulse on a parallel-plate line]]
-- [[0-toolkit/09-midterm-3-summary#7-transmission-lines-lecture-27|Midterm 3 summary §7: transmission lines]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#7-transmission-lines-lecture-27|Lectures 21–30 summary §7: transmission lines]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

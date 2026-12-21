@@ -7,8 +7,6 @@ lecture: 32
 
 *Practice for [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]] · concepts: [[concepts/stub-input-impedance]] · [[concepts/line-resonances]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
 The page runs on three rules, with $d$ measured from the load ($d = \ell$ is the input) and $\beta\ell = 2\pi\ell/\lambda$:
@@ -222,6 +220,6 @@ The slides write the open stub as an admittance, $Y_{in} = jY_0\tan\beta\ell$; t
 > **Answer.** (a) 250 MHz; 125 MHz. (b) 50.9 pF. (c) 0 and 0. (d) 0.533. (e) Zeros of a sum of reactances move when a term is added; its poles do not.
 
 ### Sources for this page
-Kudeki notes, Lecture 32: $Z(\ell) = jZ_0\tan\beta\ell$ and its remarks (32.1–32.4), Example 1 (32.5, with the stub in parallel), Examples 2–3 (32.8). Past exams, re-parameterized: SP17 Exam 3 #6 and SP18 Exam 3 #4(a) (32.7). The rest is original. Every number is checked by `practice/checks/L32.py` and re-solved independently in `practice/review/R32.py` (time-domain simulation of the line and a lumped-ladder model of the stub).
+Kudeki notes, Lecture 32: $Z(\ell) = jZ_0\tan\beta\ell$ and its remarks (32.1–32.4), Example 1 (32.5, with the stub in parallel), Examples 2–3 (32.8). Past exams, re-parameterized: SP17 Exam 3 #6 and SP18 Exam 3 #4(a) (32.7). The rest is original. Every number is checked by script and re-solved independently (time-domain simulation of the line and a lumped-ladder model of the stub).
 
 *Previous: [[practice/31-resonances-of-line-segments|Lecture 31 practice]] · next: [[practice/33-half-and-quarter-wave-transformers|Lecture 33 practice]] · [[practice/index|all practice]]*

@@ -4,29 +4,29 @@ description: "The four Summer-session third hour exams (and the 2019 conflict pa
 tags: [exam-3, past-exam]
 ---
 
-*[[exams/index|Exams]] · part of the [[exams/midterm-3|Midterm 3 review]] · Summer-session papers by Prof. Kudeki: July 28, 2017 · July 25, 2018 · July 24, 2019 (open book; a conflict version is in the same file) · Summer 2020 (no cover page) · 3 problems each · calculators allowed · **no transmission lines** · files: `Exams/e3/329sum17he3sol.pdf` … `329sum20he3sol.pdf` (solutions written on the papers)*
+*[[exams/index|Exams]] · part of the [[exams/exam-3|Exam 3 review]] · Summer-session papers by Prof. Kudeki: July 28, 2017 · July 25, 2018 · July 24, 2019 (open book; a conflict version is in the same file) · Summer 2020 (no cover page) · 3 problems each · calculators allowed · **no transmission lines** · files: `Exams/e3/329sum17he3sol.pdf` … `329sum20he3sol.pdf` (solutions written on the papers)*
 
 > [!recipe] How to use this page
-> These papers are not models of a Spring or Fall Exam 3: they allowed calculators, stop at Lecture 25 with no transmission lines, and about a third of each is current-sheet radiation from Lecture 19, which was in Midterm 2's scope in Fall 2026. They are good **untimed drill** for three types that every Exam 3 has: circular-wave phasors, lossy-media classification, and working back from a transmitted wave. The current-sheet problems belong with the [[exams/midterm-2|Midterm 2]] material and are worth one pass here. Work a problem, check it against the PDF, and use the method here for what you missed. This page does not repeat the keys.
+> These papers are not models of a Spring or Fall Exam 3: they allowed calculators, stop at Lecture 25 with no transmission lines, and about a third of each is current-sheet radiation from Lecture 19, which is in Exam 2's scope. They are good **untimed drill** for three types that every Exam 3 has: circular-wave phasors, lossy-media classification, and working back from a transmitted wave. The current-sheet problems belong with the [[exams/exam-2|Exam 2]] material and are worth one pass here. Work a problem, check it against the PDF, and use the method here for what you missed. This page does not repeat the keys.
 
-| paper | # | what it is | lectures | in FA26 Midterm 3's scope? ([[exams/midterm-3#scope-by-lecture\|scope]]) | twin |
+| paper | # | what it is | lectures | in Exam 3's scope? ([[exams/exam-3#scope-by-lecture\|scope]]) | twin |
 |---|---|---|---|---|---|
-| 2017 | 1 | switched-on sine sheet: $\mathbf{E}$, $\mathbf{H}$, $T$, $\lambda$, a record, a snapshot | 18, 19 | background (Midterm 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
+| 2017 | 1 | switched-on sine sheet: $\mathbf{E}$, $\mathbf{H}$, $T$, $\lambda$, a record, a snapshot | 18, 19 | background (Exam 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
 | 2017 | 2a | phasor of a left-circular wave toward $-\hat x$; $\langle\mathbf{S}\rangle$ | 21, 24 | yes | [[practice/24-group-velocity-and-polarization#249-building-a-right-circular-wave\|24.9]] |
 | 2017 | 2b | a medium from $f$, $\lambda$ and $\delta$: regime, $v$, $\epsilon_r$, $\lvert\eta\rvert$, $\sigma$ | 23 | yes | [[practice/23-imperfect-dielectrics-and-good-conductors#236-wavelength-and-depth-measured-underground\|23.6]] |
 | 2017 | 3 | dielectric into vacuum, transmitted wave given: $\eta$, $\beta$, $\Gamma$, incident and reflected waves, $\langle\mathbf{S}_t\rangle$ | 25 | yes | [[practice/25-reflection-and-transmission#259-out-of-the-glass\|25.9]] |
-| 2018 | 1a | $\mu$ of a rod from a change in an RL time constant | 15, 17 | background (Midterm 2 material) | [[practice/17-magnetization-and-maxwell-in-matter#172-four-rods-in-a-solenoid\|17.2]] |
+| 2018 | 1a | $\mu$ of a rod from a change in an RL time constant | 15, 17 | background (Exam 2 material) | [[practice/17-magnetization-and-maxwell-in-matter#172-four-rods-in-a-solenoid\|17.2]] |
 | 2018 | 1b | decode a damped $\mathbf{H}$: $\omega$, $\alpha$, $\beta$, $\gamma$, $\eta$, $\epsilon$, both phasors | 21, 22 | yes | [[practice/22-damped-waves-in-conducting-media#229-decoding-a-wave-toward-minus-y\|22.9]], [[practice/22-damped-waves-in-conducting-media#2210-two-components-in-a-magnetic-medium\|22.10]] |
-| 2018 | 2 | switched-on sine sheet | 18, 19 | background (Midterm 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
+| 2018 | 2 | switched-on sine sheet | 18, 19 | background (Exam 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
 | 2018 | 3a | phasor of a right-circular wave toward $+\hat y$; $\langle\mathbf{S}\rangle$ | 21, 24 | yes | [[practice/24-group-velocity-and-polarization#249-building-a-right-circular-wave\|24.9]] |
 | 2018 | 3b | seawater at 1 kHz: regime, $\delta$, $\lambda$, $v_p$, power 10 m in | 23 | yes | [[practice/23-imperfect-dielectrics-and-good-conductors#239-down-into-a-deep-lake\|23.9]] |
 | 2019 | 1a | a circular wave given in time: both phasors, direction, power of one component and of the whole, handedness | 21, 24 | yes | [[practice/20-poynting-theorem-and-power#206-split-then-add\|20.6]], [[practice/24-group-velocity-and-polarization#245-the-forgotten-travel-direction\|24.5]] |
-| 2019 | 1b | $\mathbf{J}\cdot\mathbf{E}$ at a point: peak, average, meaning | 20 | background (Midterm 2 material) | [[practice/20-poynting-theorem-and-power#202-joule-heating-at-a-point\|20.2]] |
-| 2019 | 2 | switched-on cosine sheet | 18, 19 | background (Midterm 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
+| 2019 | 1b | $\mathbf{J}\cdot\mathbf{E}$ at a point: peak, average, meaning | 20 | background (Exam 2 material) | [[practice/20-poynting-theorem-and-power#202-joule-heating-at-a-point\|20.2]] |
+| 2019 | 2 | switched-on cosine sheet | 18, 19 | background (Exam 2 material) | [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
 | 2019 | 3a | a circular wave from two snapshots in time: $T$, $\lambda$, $\beta$, handedness, phasor | 21, 24 | yes | [[practice/21-phasors-and-monochromatic-waves#219-a-phasor-from-two-snapshots\|21.9]], [[practice/24-group-velocity-and-polarization#246-from-two-snapshots-to-a-phasor\|24.6]] |
 | 2019 | 3b | seawater at 1 kHz again | 23 | yes | [[practice/23-imperfect-dielectrics-and-good-conductors#239-down-into-a-deep-lake\|23.9]] |
-| 2020 | 1 | partner fields: $\mathbf{E}$ from a two-component $\mathbf{H}$, $\mathbf{B}$ from $\mathbf{E}$, a medium read off a pair of fields | 18 | background (Midterm 2 material) | [[homework/hw8-waves-in-free-space#1-reading-a-medium-off-a-pair-of-fields\|HW8 companion §1]] |
-| 2020 | 2 | switched-on sine sheet with its energy budget | 19, 20 | background (Midterm 2 material) | [[practice/20-poynting-theorem-and-power#2010-a-sheet-in-a-magnetic-medium\|20.10]], [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
+| 2020 | 1 | partner fields: $\mathbf{E}$ from a two-component $\mathbf{H}$, $\mathbf{B}$ from $\mathbf{E}$, a medium read off a pair of fields | 18 | background (Exam 2 material) | [[homework/hw8-waves-in-free-space#1-reading-a-medium-off-a-pair-of-fields\|HW8 companion §1]] |
+| 2020 | 2 | switched-on sine sheet with its energy budget | 19, 20 | background (Exam 2 material) | [[practice/20-poynting-theorem-and-power#2010-a-sheet-in-a-magnetic-medium\|20.10]], [[#4-a-worked-twin-a-switched-on-sheet-in-a-dielectric\|§4]] |
 | 2020 | 3 | dry earth: two "possible or not possible" statements, then $\lambda$ and $\delta$ at 100 Hz | 22, 23 | yes | [[practice/22-damped-waves-in-conducting-media#224-possible-or-not-possible\|22.4]], [[practice/23-imperfect-dielectrics-and-good-conductors#2311-dry-earth-from-elf-to-vhf\|23.11]] |
 
 The 2019 conflict paper has the same five types with other axes; its #3b is the imperfect-dielectric side of seawater (10 GHz), where the task is the inequality $\omega$ must satisfy.
@@ -52,7 +52,7 @@ The 2019 conflict paper has the same five types with other axes; its #3b is the 
 
 **Asked in** 2017 #2b, 2018 #3b, 2019 #3b (and the conflict paper), 2020 #3.
 
-**Method.** [[concepts/loss-tangent|Loss tangent]] · [[concepts/skin-depth|Skin depth]] · [[0-toolkit/09-midterm-3-summary#4-the-two-regimes-and-skin-depth-lecture-23|the regime table]]
+**Method.** [[concepts/loss-tangent|Loss tangent]] · [[concepts/skin-depth|Skin depth]] · [[0-toolkit/09-lectures-21-30-summary#4-the-two-regimes-and-skin-depth-lecture-23|the regime table]]
 1. **Classify.** If the medium is given, compute $\sigma/\omega\epsilon = 18\times10^9\sigma/(f\epsilon_r)$. If $\lambda$ and $\delta$ are given instead, compare them: a good conductor has $\lambda = 2\pi\delta$ exactly; $\delta\gg\lambda$ means an imperfect dielectric.
 2. **Imperfect dielectric:** $v = f\lambda$, $\epsilon_r = (c/v)^2$, $\lvert\eta\rvert = \eta_0/\sqrt{\epsilon_r}$, and $\sigma$ from $\alpha = 1/\delta = \tfrac12\sigma\eta$.
 3. **Good conductor:** $\delta = 1/\sqrt{\pi f\mu\sigma}$, $\lambda = 2\pi\delta$, $v_p = f\lambda = \omega\delta$. For seawater at 1 kHz the square root is exact without a calculator: $\pi f\mu_0\sigma = 16\pi^2\times10^{-4}$.
@@ -77,7 +77,7 @@ The 2019 conflict paper has the same five types with other axes; its #3b is the 
 
 ## 4. A worked twin: a switched-on sheet in a dielectric
 
-**Asked in** 2017 #1, 2018 #2, 2019 #2, 2020 #2: a sheet $\mathbf{J}_s = u(t)\sin(2\pi ft)$ (or cosine) switched on at $t = 0$ in free space; the fields on one or both sides, $T$, $\lambda$, a record at one place, a snapshot at one time; in 2020 also the power. This is Lecture 19, Midterm 2 material ([[0-toolkit/05-midterm-2-summary#8-plane-waves-and-current-sheets-lectures-1819|Midterm 2 summary §8]]): background for an Exam 3 rather than one of its own problem types. It is worth one pass, because sheets reappear inside polarization problems (HW10 #4) and because records and snapshots of a switched-on sine return on transmission lines ([[practice/29-bounce-diagram-examples#293-a-switched-on-sine|29.3]], [[practice/29-bounce-diagram-examples#299-one-sine-cycle-on-a-mismatched-line|29.9]]).
+**Asked in** 2017 #1, 2018 #2, 2019 #2, 2020 #2: a sheet $\mathbf{J}_s = u(t)\sin(2\pi ft)$ (or cosine) switched on at $t = 0$ in free space; the fields on one or both sides, $T$, $\lambda$, a record at one place, a snapshot at one time; in 2020 also the power. This is Lecture 19, Exam 2 material ([[0-toolkit/05-lectures-11-20-summary#8-plane-waves-and-current-sheets-lectures-1819|Lectures 11–20 summary §8]]): background for an Exam 3 rather than one of its own problem types. It is worth one pass, because sheets reappear inside polarization problems (HW10 #4) and because records and snapshots of a switched-on sine return on transmission lines ([[practice/29-bounce-diagram-examples#293-a-switched-on-sine|29.3]], [[practice/29-bounce-diagram-examples#299-one-sine-cycle-on-a-mismatched-line|29.9]]).
 
 ### Twin: a switched-on sheet in a dielectric
 
@@ -134,4 +134,4 @@ The 2019 conflict paper has the same five types with other axes; its #3b is the 
 
 ### Sources for this page
 
-The four solution scans, with their computed parts re-solved in `tools/build14/checks/exam3_keys.py`; every re-solved value agrees with the keys. The 2019 conflict paper was read for its problem types and not re-solved. The twin's numbers are computed in `tools/build14/checks/twins.py` and re-derived (Maxwell's equations by finite differences, the jump condition at the sheet, the power balance) in `review_twins.py`, where it is labelled T6. Methods are the site's own.
+The four solution scans, with their computed parts re-solved by script; every re-solved value agrees with the keys. The 2019 conflict paper was read for its problem types and not re-solved. The twin's numbers are computed by script and re-derived (Maxwell's equations by finite differences, the jump condition at the sheet, the power balance) in `review_twins.py`, where it is labelled T6. Methods are the site's own.

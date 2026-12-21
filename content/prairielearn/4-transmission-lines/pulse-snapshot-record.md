@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, transmission-lines, bounce-diagrams]
 aliases: ["pulse-snapshot-record"]
 ---
 
-This is the PrairieLearn question `transmission-lines/pulse-snapshot-record`, the Lecture 29 question of **Practice 7 · Concept checks L20–30**. It draws on [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]] for the coefficients and on [[4-transmission-lines/29-bounce-diagram-examples|Lecture 29]] for the two cuts of a bounce diagram: a snapshot along the line (horizontal cut) and a record at one point (vertical cut). This page solves one variant (seed 5939). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and sometimes a different case: a rectangular pulse, a triangle peaking late, an open or shorted load, a matched or ideal source, and a snapshot taken later, when the generator has re-launched part of the echo.
+This is the PrairieLearn question `transmission-lines/pulse-snapshot-record`, the Lecture 29 question of **Practice 7 · Concept checks, Lectures 20–30**. It draws on [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]] for the coefficients and on [[4-transmission-lines/29-bounce-diagram-examples|Lecture 29]] for the two cuts of a bounce diagram: a snapshot along the line (horizontal cut) and a record at one point (vertical cut). This page solves one variant (seed 5939). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and sometimes a different case: a rectangular pulse, a triangle peaking late, an open or shorted load, a matched or ideal source, and a snapshot taken later, when the generator has re-launched part of the echo.
 
 ## The variant (seed 5939)
 
@@ -195,5 +195,5 @@ In the overlap $V/I = 3.333/(-0.008889) = -375\ \Omega$: neither $+Z_0$ nor $-Z_
 - [[concepts/bounce-diagram|Bounce diagram]] · [[concepts/superposition|Superposition]]
 - [[practice/29-bounce-diagram-examples|Practice — Lecture 29]], especially [[practice/29-bounce-diagram-examples#291-which-way-round|29.1 Which way round]] and [[practice/29-bounce-diagram-examples#294-the-echos-current|29.4 The echo's current]]; [[practice/28-bounce-diagrams#2810-a-pulse-into-a-resistive-load|28.10 A pulse into a resistive load]]
 - Worked problem: [[problems/a-ramp-pulse-meets-its-echo|A ramp pulse meets its echo]]
-- [[0-toolkit/09-midterm-3-summary#8-bounce-diagrams-lectures-2830|Midterm 3 summary §8: bounce diagrams]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#8-bounce-diagrams-lectures-2830|Lectures 21–30 summary §8: bounce diagrams]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

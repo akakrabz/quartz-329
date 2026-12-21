@@ -8,8 +8,6 @@ aliases: ["VSWR", "Lect36 VSWR", "Standing wave parameters", "Smith chart and VS
 
 *Lecture 36 · slides "Lectures 36 — VSWR" (`Lect36-VSWR.pdf`, 14 slides; annotated copy in the course folder since Dec 2, ink on slides 2–3, 5–12) · prev: [[4-transmission-lines/35-smith-chart-examples|Lecture 35]] · next: [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Lecture 37]] · topic page: [[concepts/vswr|VSWR]] · practice: [[practice/36-vswr|8 problems]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 > [!abstract] In one breath
 > When the load is not matched, the voltage on the line is the forward wave times $1+\Gamma(d)$. As $d$ grows, $\Gamma(d)$ turns on its circle and the length of $1+\Gamma(d)$ swings between $1+\lvert\Gamma\rvert$ (where $\Gamma(d)$ is real and positive) and $1-\lvert\Gamma\rvert$ (real and negative), half a turn, or $\lambda/4$, apart. The current swings the other way. The ratio of the two voltage extremes is the voltage standing wave ratio, $\text{VSWR} = (1+\lvert\Gamma\rvert)/(1-\lvert\Gamma\rvert)$: 1 on a matched line, $\infty$ when everything is reflected. At a voltage maximum the line impedance is real and equal to $Z_0\cdot\text{VSWR}$, so on the Smith chart the VSWR is read where the $\lvert\Gamma\rvert$ circle crosses the right half of the real axis.
 
@@ -144,7 +142,7 @@ The VSWR and $\Gamma_L$ agree with the ink. The imaginary part of $z_{in}$ is $-
 Concept pages: [[concepts/vswr]] · [[concepts/smith-chart]] · [[concepts/line-impedance-and-reflection-coefficient]] · for the plane-wave version (a wave hitting an interface), [[concepts/standing-waves]].
 
 > [!exam] On exams
-> In Fall 2026 this lecture came after Midterm 3, so it is material for the final exam (the student's note: "6 of 9 final exam questions will be smith chart related"). VSWR questions come in two directions: from a load to VSWR, $d_{\max}$, $d_{\min}$ (this deck's example), and from a measured VSWR and $d_{\min}$ back to the load (the notes' examples, below).
+> Final-exam material, and a large part of it. VSWR questions come in two directions: from a load to VSWR, $d_{\max}$, $d_{\min}$ (this deck's example), and from a measured VSWR and $d_{\min}$ back to the load (the notes' examples, below).
 
 ## 9. Recipe and traps (this site's)
 
@@ -194,4 +192,4 @@ The notes close by pointing to the course's Smith-chart tool, which prints the V
 > [[practice/36-vswr|8 practice problems]] — 4 easy, 2 medium, 2 hard — each with a folded hint and a worked solution. Start with [[practice/36-vswr#361-five-loads-five-vswrs|36.1 Five loads, five VSWRs]]; the [[practice/index|practice hub]] has the whole bank by difficulty and by topic.
 
 ### Sources for this page
-Slides "Lectures 36 — VSWR" (Shao, after Goddard and Cunningham; animations by Fallahpour; `Lect36-VSWR.pdf`, 14 slides; annotated copy with ink on slides 2–3 and 5–12): §§1–8 follow the deck slide by slide; slide 12 is the hand-worked chart of the example. The current extremes of slide 3's second question and the formula checks of the example are this site's. Kudeki notes, Lecture 36 ("Smith Chart and VSWR", 8 pages), for the closing section. Every number is recomputed in `tools/build17/checks/slides35_37.py`. Figures: `tools/figs_l35_37.py`.
+Slides "Lectures 36 — VSWR" (Shao, after Goddard and Cunningham; animations by Fallahpour; `Lect36-VSWR.pdf`, 14 slides; annotated copy with ink on slides 2–3 and 5–12): §§1–8 follow the deck slide by slide; slide 12 is the hand-worked chart of the example. The current extremes of slide 3's second question and the formula checks of the example are this site's. Kudeki notes, Lecture 36 ("Smith Chart and VSWR", 8 pages), for the closing section. Every number is recomputed by script.

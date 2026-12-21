@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, waves, poynting]
 aliases: ["poynting-power-ledger"]
 ---
 
-This page works through the PrairieLearn question `waves/poynting-power-ledger`, which is the Lecture 20 question of **Practice 7 · Concept checks L20–30**. The guide's table assigns this one question to Midterm 2. It draws on [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves|Lecture 20]]: the three terms of the theorem (§3–4), the wire heated through its surface (§5) and time averages (§7). The plane-wave relations are from [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves|Lecture 18]]. It solves one variant (seed 4289). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers. The wire's metal, size, current and orientation change, the wave may be given through $\mathbf{E}$ or $\mathbf{H}$, and the window may be tilted. PrairieLearn shows six statements in (a), drawn from a pool of fourteen.
+This page works through the PrairieLearn question `waves/poynting-power-ledger`, which is the Lecture 20 question of **Practice 7 · Concept checks, Lectures 20–30**. The guide's table assigns this one question to Exam 2. It draws on [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves|Lecture 20]]: the three terms of the theorem (§3–4), the wire heated through its surface (§5) and time averages (§7). The plane-wave relations are from [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves|Lecture 18]]. It solves one variant (seed 4289). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers. The wire's metal, size, current and orientation change, the wave may be given through $\mathbf{E}$ or $\mathbf{H}$, and the window may be tilted. PrairieLearn shows six statements in (a), drawn from a pool of fourteen.
 
 ## The variant (seed 4289)
 
@@ -188,5 +188,5 @@ $$
 - [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves#3-reading-the-three-terms|Lecture 20 §3: reading the three terms]] · [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves#4-the-integral-form-a-ledger-for-any-volume|§4: the integral form]] · [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves#5-joule-heating-at-work-a-wire-is-heated-through-its-surface|§5: a wire heated through its surface]] · [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves#7-time-averages|§7: time averages]]
 - [[concepts/poynting-theorem|Poynting's theorem]] · [[concepts/poynting-vector|Poynting vector]] · [[concepts/time-average-power|Time averages and average power]] · [[concepts/intrinsic-impedance|Intrinsic impedance]]
 - [[practice/20-poynting-theorem-and-power|Practice: Poynting's theorem and power]]
-- [[0-toolkit/05-midterm-2-summary#9-energy-and-power-poyntings-theorem-lecture-20|Midterm 2 summary §9]] · [[exams/midterm-2|Midterm 2]]
+- [[0-toolkit/05-lectures-11-20-summary#9-energy-and-power-poyntings-theorem-lecture-20|Lectures 11–20 summary §9]] · [[exams/exam-2|Exam 2]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

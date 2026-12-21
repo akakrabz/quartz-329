@@ -5,7 +5,7 @@ tags: [toolkit, exam-1]
 aliases: ["errata", "known errors in the slides", "errors in the exam key"]
 ---
 
-Course materials are written fast and by hand, and every set has a few slips. This page lists the ones found while digesting the sources for Lectures 1–37 (the Lecture 20–29 slides were added in build 13; the Lecture 30–32 decks and the annotated Lecture 27 and 29 decks in build 14; the annotated Lecture 31–34 decks in build 15; the annotated Lecture 35–37 decks and the notes for Lectures 36–37 in build 17), so that you (a) do not copy them onto your notecard and (b) recognize them for what they are when a formula on a slide looks wrong. Only substantive items are listed — things that would change an answer or a sign — not spelling. Each entry gives the source, what it says, and what it should say.
+Course materials are written fast and by hand, and every set has a few slips. This page lists the ones found while digesting the sources for Lectures 1–37, so that you (a) do not copy them into your own notes and (b) recognize them for what they are when a formula on a slide looks wrong. Only substantive items are listed — things that would change an answer or a sign — not spelling. Each entry gives the source, what it says, and what it should say.
 
 > [!tip] How to read this page
 > "Slide" means the annotated lecture decks (Shao, after Goddard and Cunningham); "notes" means Prof. Kudeki's lecture notes; "key" means the FA26 Exam 1 solutions (and, in their own section, two past Exam 3 keys); "HW sol." means the FA26 homework solution sets. Nothing here is a criticism of the materials — most of these are momentary hand slips that the authors corrected verbally or on the next line. They are listed because they are copied verbatim into notecards every semester.
@@ -180,7 +180,7 @@ None of these changes a boxed answer; all of them are exactly the slips graders 
 
 ## Past Exam 3 solution keys
 
-Found while re-solving the Exam 3 papers for the [[exams/midterm-3|Midterm 3 review]] (`tools/build14/checks/exam3_keys.py`). Every other value that was re-solved, in the four Spring and Fall keys and the four Summer keys, agrees.
+Found while re-solving the Exam 3 papers for the [[exams/exam-3|Exam 3 review]]. Every other value that was re-solved, in the four Spring and Fall keys and the four Summer keys, agrees.
 
 | paper, part | as written | should be |
 |---|---|---|

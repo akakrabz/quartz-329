@@ -45,9 +45,9 @@ aliases: ["impedance matching", "quarter-wave matching", "QWT matching", "matchi
 > - $d_q$ may be lengthened by any multiple of $\lambda/2$; the section's length may not.
 
 > [!exam] On exams
-> After Midterm 3 in Fall 2026: final-exam material. A matching design from $Z_L$ (VSWR, $d_{\max}$ or $d_{\min}$, $Z_q$) is a natural Smith-chart question; the power fractions $\lvert\Gamma_L\rvert^2$ and $1-\lvert\Gamma_L\rvert^2$ often come with it.
+> Final-exam material. A matching design from $Z_L$ (VSWR, $d_{\max}$ or $d_{\min}$, $Z_q$) is a natural Smith-chart question; the power fractions $\lvert\Gamma_L\rvert^2$ and $1-\lvert\Gamma_L\rvert^2$ often come with it.
 
-**Where it appears.** [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Lecture 37]] (the power balance, the matching steps, the two-choice design, the optics analogy, the three-segment chart; the notes' examples in its closing section). Single-stub matching, the other method of the course, follows in Lecture 38 (not on the site yet).
+**Where it appears.** [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Lecture 37]] (the power balance, the matching steps, the two-choice design, the optics analogy, the three-segment chart; the notes' examples in its closing section). Single-stub matching, the other method of the course, follows in Lecture 38 (not covered on this site).
 
 **Practice.** [[practice/topics#power-on-lines-and-impedance-matching|Power on lines and impedance matching]] (9 problems) — for example [[practice/37-quarter-wave-matching#371-from-vswr-to-power|37.1 From VSWR to power]] (easy), [[practice/37-quarter-wave-matching#375-both-choices-for-a-capacitive-load|37.5 Both choices for a capacitive load]] (medium), [[practice/37-quarter-wave-matching#377-away-from-the-design-frequency|37.7 Away from the design frequency]] (hard).
 

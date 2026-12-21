@@ -177,5 +177,5 @@ The other options: "falls only by a factor $e$" confuses $\lambda$ with $\delta 
 - [[concepts/loss-tangent|Loss tangent]] · [[concepts/skin-depth|Skin depth]] · [[concepts/intrinsic-impedance|Intrinsic impedance]]
 - Worked problem: [[problems/a-radio-wave-into-moist-ground|A radio wave into moist ground]]
 - Practice: [[practice/23-imperfect-dielectrics-and-good-conductors#231-six-media-at-one-frequency|23.1 Six media at one frequency]], [[practice/23-imperfect-dielectrics-and-good-conductors#235-power-against-depth-in-seawater|23.5 Power against depth in seawater]], [[practice/23-imperfect-dielectrics-and-good-conductors#2310-calling-a-submarine|23.10 Calling a submarine]]
-- [[0-toolkit/09-midterm-3-summary#4-the-two-regimes-and-skin-depth-lecture-23|Midterm 3 summary §4 The two regimes and skin depth]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#4-the-two-regimes-and-skin-depth-lecture-23|Lectures 21–30 summary §4 The two regimes and skin depth]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

@@ -1,10 +1,10 @@
 ---
 title: "HW8 — waves in free space: methods, parallel examples, infographics"
-description: "FA26 Homework 8 (Lectures 20–22): the method for each of problems 1–4 with a fully worked parallel example on different numbers, and the two AI-generated infographics for problem 5 with the prompts that produced them. Final answers to the graded problems are withheld until the deadline."
+description: "FA26 Homework 8 (Lectures 20–22): the method for each of problems 1–4 with a fully worked parallel example on different numbers, and the two AI-generated infographics for problem 5 with the prompts that produced them. The graded problems' own answers are not given."
 tags: [homework, waves]
 ---
 
-*Companion to FA26 HW8 (reading: Kudeki Lectures 20–22). Problems 1–4 are graded, so this page gives the **method** and a **parallel example with different numbers**, not the answers; they will be added after the deadline. Problem 5 asks for AI-generated infographics: both are below, with the prompts used. Pages to have open: [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves|Lecture 18]] · [[3-maxwell-and-waves/19-dalembert-solutions-and-radiation-from-current-sheets|Lecture 19]] · [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves|Lecture 20]] · [[3-maxwell-and-waves/21-monochromatic-waves-and-phasor-notation|Lecture 21]].*
+*Companion to FA26 HW8 (reading: Kudeki Lectures 20–22). Problems 1–4 were graded, so this page gives the **method** and a **parallel example with different numbers**, not the answers. Problem 5 asks for AI-generated infographics: both are below, with the prompts used. Pages to have open: [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves|Lecture 18]] · [[3-maxwell-and-waves/19-dalembert-solutions-and-radiation-from-current-sheets|Lecture 19]] · [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves|Lecture 20]] · [[3-maxwell-and-waves/21-monochromatic-waves-and-phasor-notation|Lecture 21]].*
 
 ## 1. Reading a medium off a pair of fields
 

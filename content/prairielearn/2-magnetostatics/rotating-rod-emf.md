@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, magnetostatics, faraday]
 aliases: ["rotating-rod-emf"]
 ---
 
-This is the PrairieLearn question `magnetostatics/rotating-rod-emf`. It is the Lecture 14 item of **Practice 5 · Concept checks L12–19**. It draws on motional emf from [[2-magnetostatics/14-faradays-law-and-induced-emf#4-motional-emf-the-sliding-bar|Lecture 14 §4]] and the emf and Lenz's rule of [[2-magnetostatics/14-faradays-law-and-induced-emf#2-moving-loops-the-emf-and-lenz|§2]], with the magnetic force of [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#1-the-observation-and-the-definition-of-b|Lecture 12 §1]]. This page solves one variant, seed 4811. The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers, a different rotation axis ($x$, $y$ or $z$), and either sense of rotation and either sign of $\mathbf{B}$, which decides whether the tip or the pivot is the positive end.
+This is the PrairieLearn question `magnetostatics/rotating-rod-emf`. It is the Lecture 14 item of **Practice 4 · Concept checks, Lectures 12–19**. It draws on motional emf from [[2-magnetostatics/14-faradays-law-and-induced-emf#4-motional-emf-the-sliding-bar|Lecture 14 §4]] and the emf and Lenz's rule of [[2-magnetostatics/14-faradays-law-and-induced-emf#2-moving-loops-the-emf-and-lenz|§2]], with the magnetic force of [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#1-the-observation-and-the-definition-of-b|Lecture 12 §1]]. This page solves one variant, seed 4811. The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers, a different rotation axis ($x$, $y$ or $z$), and either sense of rotation and either sign of $\mathbf{B}$, which decides whether the tip or the pivot is the positive end.
 
 ## The variant (seed 4811)
 
@@ -173,5 +173,5 @@ All of it ends up as heat in $R$. Energy is conserved: mechanical power in, elec
 - [[2-magnetostatics/14-faradays-law-and-induced-emf#4-motional-emf-the-sliding-bar|Lecture 14 §4, motional emf]] · [[2-magnetostatics/14-faradays-law-and-induced-emf#2-moving-loops-the-emf-and-lenz|§2, the emf and Lenz]]
 - [[concepts/motional-emf|Motional emf and the voltmeter paradox]] · [[concepts/electromotive-force|Electromotive force]] · [[concepts/faradays-law|Faraday's law]] · [[concepts/lorentz-force|Lorentz force]]
 - Practice: [[practice/14-faradays-law-and-induced-emf#146-rotating-rod-on-a-circular-rail|14.6 Rotating rod on a circular rail]] · [[practice/14-faradays-law-and-induced-emf#145-a-sliding-bar-find-the-error|14.5 A sliding bar, find the error]] · [[practice/14-faradays-law-and-induced-emf#1411-magnetic-braking|14.11 Magnetic braking]]
-- [[0-toolkit/05-midterm-2-summary#4-faradays-law-and-emf-lecture-14|Midterm 2 summary §4]] · [[exams/midterm-2|Midterm 2]]
+- [[0-toolkit/05-lectures-11-20-summary#4-faradays-law-and-emf-lecture-14|Lectures 11–20 summary §4]] · [[exams/exam-2|Exam 2]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

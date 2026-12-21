@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, magnetostatics, amperes-law]
 aliases: ["ampere-symmetry-toroid"]
 ---
 
-This is the PrairieLearn question `magnetostatics/ampere-symmetry-toroid`. It is the Lecture 13 item of **Practice 5 · Concept checks L12–19**. It draws on Ampère's law from [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#4-ampères-law-the-circulation-of-b|Lecture 12 §4]], the symmetric set pieces and the vector potential of [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential|Lecture 13]], and the toroid on [[concepts/solenoids-and-toroids|Solenoids and toroids]]. This page solves one variant, seed 1808. The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers, a different winding sense (which flips the signs in (b)), a different location for the point in (c) (in the central hole, beyond the outer wall, or above the core), a different wire direction in (d), and different statements in (a) and (e).
+This is the PrairieLearn question `magnetostatics/ampere-symmetry-toroid`. It is the Lecture 13 item of **Practice 4 · Concept checks, Lectures 12–19**. It draws on Ampère's law from [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#4-ampères-law-the-circulation-of-b|Lecture 12 §4]], the symmetric set pieces and the vector potential of [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential|Lecture 13]], and the toroid on [[concepts/solenoids-and-toroids|Solenoids and toroids]]. This page solves one variant, seed 1808. The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers, a different winding sense (which flips the signs in (b)), a different location for the point in (c) (in the central hole, beyond the outer wall, or above the core), a different wire direction in (d), and different statements in (a) and (e).
 
 ## The variant (seed 1808)
 
@@ -185,5 +185,5 @@ Read the integral. Each current element $I\,d\mathbf{l}'$ adds $\mu_0I\,d\mathbf
 - [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential#3-the-solenoid|Lecture 13 §3, the solenoid]] and [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential#5-the-vector-potential|§5, the vector potential]]
 - [[concepts/solenoids-and-toroids|Solenoids and toroids]] · [[concepts/amperes-law|Ampère's law]] · [[concepts/vector-potential|Vector potential]] · [[concepts/current-sheets-and-slabs|Current sheets and slabs]]
 - Practice: [[practice/13-current-sheets-solenoids-and-vector-potential#134-toroid-with-rectangular-cross-section|13.4 Toroid with rectangular cross-section]] · [[practice/15-inductance-and-magnetic-energy#159-toroid-with-a-two-layer-core|15.9 Toroid with a two-layer core]]
-- [[0-toolkit/05-midterm-2-summary#3-magnetostatics-lectures-1213|Midterm 2 summary §3]] · [[exams/midterm-2|Midterm 2]]
+- [[0-toolkit/05-lectures-11-20-summary#3-magnetostatics-lectures-1213|Lectures 11–20 summary §3]] · [[exams/exam-2|Exam 2]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, magnetostatics, current-sheets]
 aliases: ["current-sheets-superposition"]
 ---
 
-This is the PrairieLearn question `magnetostatics/current-sheets-superposition`. It is the second question of **Practice 3 · Magnetostatics** (zone "Ampère's law"). It draws on [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential#1-the-current-sheet|Lecture 13 §1]] (the field of a current sheet) and [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#1-the-observation-and-the-definition-of-b|Lecture 12 §1]] (the force $d\mathbf{F} = I\,d\mathbf{l}\times\mathbf{B}$, and parallel currents attract). This page solves one variant (seed 7423). The variants on [pl.vops.ch](https://pl.vops.ch) have other sheet currents, and either sheet can carry current along $-\hat z$. That flips the signs, and with opposite signs the sheets repel instead of attract.
+This is the PrairieLearn question `magnetostatics/current-sheets-superposition`. It is the second question of **Practice 5 · Magnetostatics — Ampère, Faraday and inductance (Lectures 12–15)** (zone "Ampère's law"). It draws on [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential#1-the-current-sheet|Lecture 13 §1]] (the field of a current sheet) and [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#1-the-observation-and-the-definition-of-b|Lecture 12 §1]] (the force $d\mathbf{F} = I\,d\mathbf{l}\times\mathbf{B}$, and parallel currents attract). This page solves one variant (seed 7423). The variants on [pl.vops.ch](https://pl.vops.ch) have other sheet currents, and either sheet can carry current along $-\hat z$. That flips the signs, and with opposite signs the sheets repel instead of attract.
 
 ## The variant (seed 7423)
 
@@ -173,6 +173,6 @@ Signed values carry the cases:
 - [[concepts/current-sheets-and-slabs|Current sheets and slabs]] · [[concepts/superposition|Superposition]] · [[concepts/lorentz-force|Lorentz force]] · [[concepts/boundary-conditions|Boundary conditions]]
 - [[practice/13-current-sheets-solenoids-and-vector-potential#131-one-current-sheet-two-points|Practice 13.1: one current sheet, two points]], [[practice/13-current-sheets-solenoids-and-vector-potential#138-three-sheets-in-three-directions|13.8: three sheets in three directions]]
 - [[problems/current-slab-and-sheet-by-amperes-law|Worked problem: a current slab and a current sheet, by Ampère's law]]
-- [[0-toolkit/05-midterm-2-summary#3-magnetostatics-lectures-1213|Midterm 2 summary §3: magnetostatics]] and [[0-toolkit/05-midterm-2-summary#11-the-traps-that-cost-the-most-points|§11: the traps]]
-- [[exams/midterm-2#problem-types-and-traps|Midterm 2: problem types and traps]]
+- [[0-toolkit/05-lectures-11-20-summary#3-magnetostatics-lectures-1213|Lectures 11–20 summary §3: magnetostatics]] and [[0-toolkit/05-lectures-11-20-summary#11-the-traps-that-cost-the-most-points|§11: the traps]]
+- [[exams/exam-2#problem-types-and-traps|Exam 2: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

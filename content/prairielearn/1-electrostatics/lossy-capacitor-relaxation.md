@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, exam-1]
 aliases: ["lossy-capacitor-relaxation"]
 ---
 
-This is the PrairieLearn question `electrostatics/lossy-capacitor-relaxation`. It appears in **Practice 2 · Dielectrics and lossy capacitors**. It uses the coax capacitance and the leaky capacitor ([[1-electrostatics/10-capacitance-and-conductance#3-the-coaxial-cable|Lecture 10 §3]] and [[1-electrostatics/10-capacitance-and-conductance#6-conductance-the-leaky-capacitor|§6]]) and the relaxation time $\epsilon/\sigma$ ([[1-electrostatics/08-conductors-dielectrics-and-polarization#2-conductors-in-electrostatics|Lecture 8 §2]]). This page solves one variant, seed 412, where the structure is a **coaxial cable**. The variants on [pl.vops.ch](https://pl.vops.ch) change the numbers and draw the geometry from three: parallel plates, a coax, or two concentric spheres. Only part (a) and the number in (b) depend on which one you get.
+This is the PrairieLearn question `electrostatics/lossy-capacitor-relaxation`. It appears in **Practice 3 · Dielectrics and lossy capacitors (Lectures 8–10)**. It uses the coax capacitance and the leaky capacitor ([[1-electrostatics/10-capacitance-and-conductance#3-the-coaxial-cable|Lecture 10 §3]] and [[1-electrostatics/10-capacitance-and-conductance#6-conductance-the-leaky-capacitor|§6]]) and the relaxation time $\epsilon/\sigma$ ([[1-electrostatics/08-conductors-dielectrics-and-polarization#2-conductors-in-electrostatics|Lecture 8 §2]]). This page solves one variant, seed 412, where the structure is a **coaxial cable**. The variants on [pl.vops.ch](https://pl.vops.ch) change the numbers and draw the geometry from three: parallel plates, a coax, or two concentric spheres. Only part (a) and the number in (b) depend on which one you get.
 
 ## The variant (seed 412)
 
@@ -127,5 +127,5 @@ In every case $\epsilon_r \in \{2, 2.2, 3, 4, 5, 6\}$, $\sigma \in \{1, 2, 5\}\t
 - [[concepts/conductance|Conductance and the leaky capacitor]], [[concepts/capacitance|Capacitance]]
 - [[practice/10-capacitance-and-conductance#103-leakage-of-a-long-cable|Practice 10.3: leakage of a long cable]], [[practice/10-capacitance-and-conductance#105-which-capacitor-leaks-first|10.5: which capacitor leaks first]], [[practice/10-capacitance-and-conductance#109-leaky-spheres-one-lossy-half|10.9: leaky spheres, one lossy half]]
 - [[practice/08-conductors-dielectrics-and-polarization#82-four-relaxation-times|Practice 8.2: four relaxation times]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]] (type 5, which ends with $C$ or $G$)
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]] (type 5, which ends with $C$ or $G$)
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

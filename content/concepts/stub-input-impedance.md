@@ -44,7 +44,7 @@ The pattern repeats every $\lambda/2$.
 > - A stub at parallel resonance draws no current but carries a large one inside.
 
 > [!exam] On exams
-> After Midterm 3 in Fall 2026: final-exam material. On past Exam 3 papers: a stub in series with a resistor and a source, the resistor current zero: $Z(\ell) = \infty$; find $\ell$ in wavelengths, or every possible $\lambda$ (SP17 Exam 3 #6, SP18 Exam 3 #4a). $Z_{\text{in}}$ at twice or half a resonance frequency (SP18 #1(ix), (x)). Worked twins: [[exams/e3-steady-state-lines#s1-an-open-stub-that-blocks-the-source|S1]], [[exams/e3-steady-state-lines#s4-an-open-stub-at-four-frequencies|S4]].
+> Final-exam material. On past Exam 3 papers: a stub in series with a resistor and a source, the resistor current zero: $Z(\ell) = \infty$; find $\ell$ in wavelengths, or every possible $\lambda$ (SP17 Exam 3 #6, SP18 Exam 3 #4a). $Z_{\text{in}}$ at twice or half a resonance frequency (SP18 #1(ix), (x)). Worked twins: [[exams/e3-steady-state-lines#s1-an-open-stub-that-blocks-the-source|S1]], [[exams/e3-steady-state-lines#s4-an-open-stub-at-four-frequencies|S4]].
 
 **Where it appears.** [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#2-standing-waves-on-a-short-circuited-line-slides-46|Lecture 31]] (the standing waves, $Z(d)$ and $Y(d)$); [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]] (input impedance and admittance, the reactance curve, the stub on the Smith chart, four examples); [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] and [[4-transmission-lines/34-line-termination|Lecture 34]] generalize to any load.
 

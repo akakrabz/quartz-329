@@ -13,8 +13,8 @@ Understanding a lecture and being able to *do* its problems are different skills
 > 4. Move on to **medium** (one modelling decision), then **hard** (exam length, several parts).
 > 5. A day later, redo every problem you got wrong, without looking.
 
-> [!tip] If you are behind
-> Go lecture by lecture: read the lecture's *key* and *recipe* boxes, then do its easy problems and one medium — about forty minutes per lecture. Leave the hard problems for a second pass before an exam, starting with the ones [[practice/index#modelled-on-past-exams|modelled on past exams]]. For Midterm 2 (Lectures 11–20) and Midterm 3 (Lectures 21–30), the practice lists of the two summaries ([[0-toolkit/05-midterm-2-summary#14-the-practice-list|Midterm 2]], [[0-toolkit/09-midterm-3-summary#14-the-practice-list|Midterm 3]]) pick two to five problems per lecture; keep the equation summary open while you do the easy problems, then close it for the mediums. For randomized versions with instant grading, and two timed practice exams, see the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]] ([pl.vops.ch](https://pl.vops.ch)). Each exam's review is under [[exams/index|Exams]].
+> [!tip] A lecture at a time
+> Go lecture by lecture: read the lecture's *key* and *recipe* boxes, then do its easy problems and one medium — about forty minutes per lecture. Leave the hard problems for a second pass before an exam, starting with the ones [[practice/index#modelled-on-past-exams|modelled on past exams]]. For Lectures 11–20 and Lectures 21–30, the practice lists of the two summaries ([[0-toolkit/05-lectures-11-20-summary#13-the-practice-list|Lectures 11–20]], [[0-toolkit/09-lectures-21-30-summary#13-the-practice-list|Lectures 21–30]]) pick two to five problems per lecture; keep the equation summary open while you do the easy problems, then close it for the mediums. For randomized versions with instant grading, and three timed practice exams, see the [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]] ([pl.vops.ch](https://pl.vops.ch)). Each exam's review is under [[exams/index|Exams]].
 
 ## The tag system
 
@@ -73,11 +73,11 @@ Browse: [[practice/easy|all 172 easy]] · [[practice/medium|all 100 medium]] · 
 | 37 | [[4-transmission-lines/37-average-power-and-quarter-wave-matching\|Average power and quarter-wave matching]] | [[practice/37-quarter-wave-matching\|8 problems]] | [[practice/easy#lecture-37--average-power-and-quarter-wave-matching\|4]] | [[practice/medium#lecture-37--average-power-and-quarter-wave-matching\|2]] | [[practice/hard#lecture-37--average-power-and-quarter-wave-matching\|2]] |
 | | **total** | **400** | **172** | **100** | **128** |
 
-Exam 1 covered Lectures 1–10. Lecture 1 has no practice page: its content (fields defined by force, the Maxwell roadmap) is exercised from Lecture 2 on.
+Lecture 1 has no practice page: its content (fields defined by force, the Maxwell roadmap) is exercised from Lecture 2 on.
 
 ## Modelled on past exams
 
-These follow a past ECE 329 exam problem (Spring 2018 midterms, Summer 2017–2020 hour exams, Fall 2026 Exam 1) with new numbers and at least one changed detail, so the official keys do not apply — work them as exam practice. The full source note is on each problem's last line.
+These follow a past ECE 329 exam problem (Spring 2018 hour exams, Summer 2017–2020 hour exams, Fall 2026 Exam 1) with new numbers and at least one changed detail, so the official keys do not apply — work them as exam practice. The full source note is on each problem's last line.
 
 | problem | level | modelled on |
 |---|---|---|

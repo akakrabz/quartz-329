@@ -35,7 +35,7 @@ aliases: ["quarter-wave transformer", "half-wave transformer", "current forcing"
 > - Keep the $-j$: it is a quarter period of delay.
 
 > [!exam] On exams
-> After Midterm 3 in Fall 2026: final-exam material. On past Exam 3 papers: SP18 Exam 3 #4(b): a resistive load behind a quarter-wave line, in series with a resistor and a source: $Z_{\text{in}}$, then $\tilde V_{\text{in}}$ by a divider. Worked twin: [[exams/e3-steady-state-lines#s2-a-quarter-wave-section-between-source-and-load|S2]].
+> Final-exam material. On past Exam 3 papers: SP18 Exam 3 #4(b): a resistive load behind a quarter-wave line, in series with a resistor and a source: $Z_{\text{in}}$, then $\tilde V_{\text{in}}$ by a divider. Worked twin: [[exams/e3-steady-state-lines#s2-a-quarter-wave-section-between-source-and-load|S2]].
 
 **Where it appears.** [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] (the two proofs, the two challenge questions, three examples; the notes' examples in its closing section). The general length is [[4-transmission-lines/34-line-termination|Lecture 34]]. As a matching section: [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Lecture 37]].
 

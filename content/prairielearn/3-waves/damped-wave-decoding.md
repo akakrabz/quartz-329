@@ -229,5 +229,5 @@ Numbers used: $\tau = 36.87^\circ$, $\sigma/\omega\epsilon = 3.43$, $\lambda = 1
 - [[concepts/propagation-constant|Propagation constant]] · [[concepts/intrinsic-impedance|Intrinsic impedance]] · [[concepts/skin-depth|Skin depth]] · [[concepts/loss-tangent|Loss tangent]] · [[concepts/phasors|Phasors]]
 - Worked problem: [[problems/decoding-a-damped-wave|Decoding a damped wave]] (H given, magnetic medium, travel toward $-x$)
 - Practice: [[practice/22-damped-waves-in-conducting-media#223-reading-a-damped-wave|22.3 Reading a damped wave]], [[practice/22-damped-waves-in-conducting-media#229-decoding-a-wave-toward-minus-y|22.9 Decoding a wave toward minus y]]
-- [[0-toolkit/09-midterm-3-summary#3-damped-waves-γ-and-η-lecture-22|Midterm 3 summary §3 Damped waves]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#3-damped-waves-γ-and-η-lecture-22|Lectures 21–30 summary §3 Damped waves]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, magnetostatics, faraday]
 aliases: ["faraday-loop-emf"]
 ---
 
-This is the PrairieLearn question `magnetostatics/faraday-loop-emf`, the question in the zone "Faraday's law" of **Practice 3 · Magnetostatics**. It draws on Lecture 14: [[2-magnetostatics/14-faradays-law-and-induced-emf#1-the-law-and-the-flux-it-is-about|§1]] (the law, and how $C$ fixes $d\mathbf{S}$), [[2-magnetostatics/14-faradays-law-and-induced-emf#2-moving-loops-the-emf-and-lenz|§2]] (emf, $I = \mathcal{E}/R$ and Lenz) and [[2-magnetostatics/14-faradays-law-and-induced-emf#3-transformer-emf-three-examples-from-the-lecture|§3]] (transformer emf). This page solves one variant (seed 3524). The variants on [pl.vops.ch](https://pl.vops.ch) have different coil sizes, turns, resistance and field. The case also changes: the field either grows ($dB_z/dt > 0$, as here, so the current is clockwise) or shrinks ($dB_z/dt < 0$, so it is counterclockwise). The multiple-choice options appear in a different order in each variant.
+This is the PrairieLearn question `magnetostatics/faraday-loop-emf`, the question in the zone "Faraday's law" of **Practice 5 · Magnetostatics — Ampère, Faraday and inductance (Lectures 12–15)**. It draws on Lecture 14: [[2-magnetostatics/14-faradays-law-and-induced-emf#1-the-law-and-the-flux-it-is-about|§1]] (the law, and how $C$ fixes $d\mathbf{S}$), [[2-magnetostatics/14-faradays-law-and-induced-emf#2-moving-loops-the-emf-and-lenz|§2]] (emf, $I = \mathcal{E}/R$ and Lenz) and [[2-magnetostatics/14-faradays-law-and-induced-emf#3-transformer-emf-three-examples-from-the-lecture|§3]] (transformer emf). This page solves one variant (seed 3524). The variants on [pl.vops.ch](https://pl.vops.ch) have different coil sizes, turns, resistance and field. The case also changes: the field either grows ($dB_z/dt > 0$, as here, so the current is clockwise) or shrinks ($dB_z/dt < 0$, so it is counterclockwise). The multiple-choice options appear in a different order in each variant.
 
 ## The variant (seed 3524)
 
@@ -138,6 +138,6 @@ The cases:
 - [[2-magnetostatics/14-faradays-law-and-induced-emf#1-the-law-and-the-flux-it-is-about|Lecture 14 §1: the law and the flux]], [[2-magnetostatics/14-faradays-law-and-induced-emf#2-moving-loops-the-emf-and-lenz|§2: emf and Lenz]], [[2-magnetostatics/14-faradays-law-and-induced-emf#3-transformer-emf-three-examples-from-the-lecture|§3: transformer emf examples]]
 - [[concepts/faradays-law|Faraday's law]] · [[concepts/magnetic-flux|Magnetic flux]] · [[concepts/electromotive-force|Electromotive force]]
 - [[practice/14-faradays-law-and-induced-emf#142-current-from-a-ramping-field|Practice 14.2: current from a ramping field]], [[practice/14-faradays-law-and-induced-emf#144-lenzs-rule-true-or-false|14.4: Lenz's rule, true or false]]
-- [[0-toolkit/05-midterm-2-summary#4-faradays-law-and-emf-lecture-14|Midterm 2 summary §4: Faraday's law and emf]] and [[0-toolkit/05-midterm-2-summary#11-the-traps-that-cost-the-most-points|§11: the traps]]
-- [[exams/midterm-2#problem-types-and-traps|Midterm 2: problem types and traps]]
+- [[0-toolkit/05-lectures-11-20-summary#4-faradays-law-and-emf-lecture-14|Lectures 11–20 summary §4: Faraday's law and emf]] and [[0-toolkit/05-lectures-11-20-summary#11-the-traps-that-cost-the-most-points|§11: the traps]]
+- [[exams/exam-2#problem-types-and-traps|Exam 2: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

@@ -5,10 +5,10 @@ tags: [final-exam, past-exam]
 aliases: ["Summer 2020 final", "S20 FE"]
 ---
 
-*[[exams/index|Exams]] · part of the [[exams/final|Final exam]] entry · Summer 2020 final (Kudeki) · five problems of 25 points · the scan has no cover page, so no date and no rules are recorded, and whether these five problems are the whole paper is not known · file: `Exams/329sum20FEsol.pdf` (solutions written on the exam)*
+*[[exams/index|Exams]] · part of the [[exams/final|Final exam]] entry · Summer 2020 final (Kudeki) · five problems of 25 points · the scan has no cover page · file: `Exams/329sum20FEsol.pdf` (solutions written on the exam)*
 
 > [!recipe] How to use this page
-> This paper is practice for the **three** questions of the Fall 2026 final that the student's note calls "exam 1, exam 2, exam 3 problems" ([[exams/final#what-is-known|What is known]]). It has **no** Smith-chart, VSWR or matching problem, so it says nothing about the other six; for those use the [[exams/final-practice|practice final]]. A Summer-session paper is also no guide to the Fall paper's length or format. Work it timed and closed-book, grade it against the solution PDF, then use the **Method** and the **twins** below for whatever you missed. This page does not repeat the key.
+> This paper is practice for the final's questions on Exam 1, 2 and 3 material ([[exams/final#what-it-covered|What it covered]]). It has **no** Smith-chart, VSWR or matching problem; for those use the [[exams/final-practice|practice final]]. A Summer-session paper is also no guide to the Fall paper's length or format. Work it timed and closed-book, grade it against the solution PDF, then use the **Method** and the **twins** below for whatever you missed. This page does not repeat the key.
 
 | # | pts | what it is | lectures | block of the final | twins |
 |---|---|---|---|---|---|

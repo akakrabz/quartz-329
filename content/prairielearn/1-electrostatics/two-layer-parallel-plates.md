@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, capacitance]
 aliases: ["two-layer-parallel-plates"]
 ---
 
-This is the PrairieLearn question `electrostatics/two-layer-parallel-plates`, in **Practice 2 · Dielectrics and lossy capacitors** (zone "Layered dielectrics between plates"). It draws on [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3]] (normal $\mathbf{D}$ across an interface, $\rho_s = \hat n\cdot\mathbf{D}$ at a conductor), [[1-electrostatics/09-static-fields-in-dielectric-media#3-laplaces-equation-layer-by-layer|Lecture 9 §3]] (two layers between plates, HW4 #1 and #3) and [[1-electrostatics/10-capacitance-and-conductance#4-layered-dielectrics-series-and-parallel|Lecture 10 §4]] (layers in series). This page solves one variant, seed 3019. The variants on [pl.vops.ch](https://pl.vops.ch) have different permittivities, slab thicknesses and measured field; the field always points down and the method never changes.
+This is the PrairieLearn question `electrostatics/two-layer-parallel-plates`, in **Practice 3 · Dielectrics and lossy capacitors (Lectures 8–10)** (zone "Layered dielectrics between plates"). It draws on [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3]] (normal $\mathbf{D}$ across an interface, $\rho_s = \hat n\cdot\mathbf{D}$ at a conductor), [[1-electrostatics/09-static-fields-in-dielectric-media#3-laplaces-equation-layer-by-layer|Lecture 9 §3]] (two layers between plates, HW4 #1 and #3) and [[1-electrostatics/10-capacitance-and-conductance#4-layered-dielectrics-series-and-parallel|Lecture 10 §4]] (layers in series). This page solves one variant, seed 3019. The variants on [pl.vops.ch](https://pl.vops.ch) have different permittivities, slab thicknesses and measured field; the field always points down and the method never changes.
 
 ## The variant (seed 3019)
 
@@ -148,5 +148,5 @@ $$
 - [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3: the boundary conditions]]
 - [[concepts/static-fields-in-dielectrics|Static fields in dielectrics]] (example: two layers between charged plates) · [[concepts/capacitance|Capacitance]] · [[concepts/boundary-conditions|Boundary conditions]]
 - [[practice/10-capacitance-and-conductance#106-two-layers-between-charged-plates|10.6 Two layers between charged plates]] · [[practice/09-static-fields-in-dielectric-media#91-three-layers-between-charged-plates|9.1 Three layers between charged plates]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]] (type 5, layered conductors and dielectrics)
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]] (type 5, layered conductors and dielectrics)
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

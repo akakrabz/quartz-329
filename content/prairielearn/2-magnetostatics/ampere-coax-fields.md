@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, magnetostatics, amperes-law]
 aliases: ["ampere-coax-fields"]
 ---
 
-This is the PrairieLearn question `magnetostatics/ampere-coax-fields`. It is the first question of **Practice 3 · Magnetostatics** (zone "Ampère's law"). It draws on [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#4-ampères-law-the-circulation-of-b|Lecture 12 §4]] (Ampère's law) and [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#6-ampère-at-work-the-coaxial-cable|Lecture 12 §6]] (the coax), and it is the magnetic twin of the Gauss's-law cylinders of [[1-electrostatics/03-gauss-law-at-work|Lecture 3]]. This page solves one variant (seed 9308). The variants on [pl.vops.ch](https://pl.vops.ch) have different radii and currents. The case never changes: the return current is always opposite in parts (a)–(d), and part (e) always asks for the same-direction case.
+This is the PrairieLearn question `magnetostatics/ampere-coax-fields`. It is the first question of **Practice 5 · Magnetostatics — Ampère, Faraday and inductance (Lectures 12–15)** (zone "Ampère's law"). It draws on [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#4-ampères-law-the-circulation-of-b|Lecture 12 §4]] (Ampère's law) and [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#6-ampère-at-work-the-coaxial-cable|Lecture 12 §6]] (the coax), and it is the magnetic twin of the Gauss's-law cylinders of [[1-electrostatics/03-gauss-law-at-work|Lecture 3]]. This page solves one variant (seed 9308). The variants on [pl.vops.ch](https://pl.vops.ch) have different radii and currents. The case never changes: the return current is always opposite in parts (a)–(d), and part (e) always asks for the same-direction case.
 
 ## The variant (seed 9308)
 
@@ -173,6 +173,6 @@ In (c) the midpoint of the shell is not the midpoint of its area, so the enclose
 - [[concepts/current-distributions|Current distributions: J, J_s, I]]
 - [[1-electrostatics/03-gauss-law-at-work|Lecture 3]]: the same counting with charge and $\mathbf{D}$
 - [[practice/12-magnetic-force-biot-savart-and-ampere#1211-a-coax-with-unequal-currents|Practice 12.11: a coax with unequal currents]]
-- [[0-toolkit/05-midterm-2-summary#3-magnetostatics-lectures-1213|Midterm 2 summary §3: magnetostatics]] and [[0-toolkit/05-midterm-2-summary#11-the-traps-that-cost-the-most-points|§11: the traps]]
-- [[exams/midterm-2#problem-types-and-traps|Midterm 2: problem types and traps]]
+- [[0-toolkit/05-lectures-11-20-summary#3-magnetostatics-lectures-1213|Lectures 11–20 summary §3: magnetostatics]] and [[0-toolkit/05-lectures-11-20-summary#11-the-traps-that-cost-the-most-points|§11: the traps]]
+- [[exams/exam-2#problem-types-and-traps|Exam 2: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

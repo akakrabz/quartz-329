@@ -7,8 +7,6 @@ lecture: 37
 
 *Practice for [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Lecture 37]] · concepts: [[concepts/impedance-matching]] · [[concepts/quarter-wave-transformer]] · [[concepts/vswr]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
 The page runs on three results:
@@ -196,6 +194,6 @@ The page runs on three results:
 > **Answer.** (a) 0.15 W; (b) 0.25 W; (c) segment 3: $\lvert V^+\rvert = 6.45$ V, largest 10.54 V (at the section), smallest 8.66 V (at the load); section: 10.54 V and 5.00 V.
 
 ### Sources for this page
-Problems written for this site on the pattern of the Lecture 37 deck (`Lect37-QuarterWave_Matching.pdf`) and the course notes for Lecture 37. Author's checks: `tools/practice/checks/L37.py`; independent re-solution: `tools/practice/review/R37.py`.
+Problems written for this site on the pattern of the Lecture 37 deck (`Lect37-QuarterWave_Matching.pdf`) and the course notes for Lecture 37. Every number was checked by its author's script and re-solved independently.
 
 *Previous: [[practice/36-vswr|Lecture 36 practice]] · [[practice/index|all practice]]*

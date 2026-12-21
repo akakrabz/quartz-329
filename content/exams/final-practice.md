@@ -1,14 +1,14 @@
 ---
-title: "Practice final — six Smith-chart problems and three from the midterms"
-description: "A practice final for ECE 329 built to the split in the student's note: six problems on complex impedance and the Smith chart (load to input, input to load, a load from a VSWR measurement, quarter-wave matching of a complex load, a line and a stub in parallel, a driven line and its power) and one problem each from the Exam 1, Exam 2 and Exam 3 material (a charged ball in a dielectric shell, two voltmeters around a changing flux, two lines in cascade). Folded solutions, every number checked twice."
+title: "Practice final — six Smith-chart problems and three on earlier material"
+description: "A practice final for ECE 329 in the usual split: six problems on complex impedance and the Smith chart (load to input, input to load, a load from a VSWR measurement, quarter-wave matching of a complex load, a line and a stub in parallel, a driven line and its power) and one problem each from the Exam 1, Exam 2 and Exam 3 material (a charged ball in a dielectric shell, two voltmeters around a changing flux, two lines in cascade). Folded solutions, every number checked twice."
 tags: [final-exam, practice, transmission-lines]
 aliases: ["Practice final", "Final practice exam"]
 ---
 
-*[[exams/index|Exams]] · part of the [[exams/final|Final exam]] entry · written for this site, not a past paper · equation summary: [[0-toolkit/10-final-summary|Lectures 31–37 on one page]]*
+*[[exams/index|Exams]] · part of the [[exams/final|Final exam]] entry · written for this site, not a past paper · equation summary: [[0-toolkit/10-lectures-31-37-summary|Lectures 31–37 on one page]]*
 
 > [!recipe] How to use this page
-> The real final has nine questions, six of them "smith chart related (Complex impedence)" and three "exam 1, exam 2, exam 3 problems", by the student's own note ([[exams/final#what-is-known|What is known]]). This practice follows that split. Its length and rules are not known, so set your own timer: about 20 minutes a problem is a fair pace. Work on paper with a printed Smith chart, closed book, then open the solutions. The chart answers are given to three decimals, from the formulas; a chart reading within about 0.02 is right.
+> Nine problems in the split of the final ([[exams/final#what-it-covered|What it covered]]): six on the Smith chart and complex impedance, then one each from the Exam 1, Exam 2 and Exam 3 material. Set your own timer: about 20 minutes a problem is a fair pace. Work on paper with a printed Smith chart, closed book, then open the solutions. The chart answers are given to three decimals, from the formulas; a chart reading within about 0.02 is right.
 
 Constants where needed: $\epsilon_0 = 10^{-9}/36\pi$ F/m, $\mu_0 = 4\pi\times10^{-7}$ H/m. All lines are lossless. $d$ is measured from the load toward the generator.
 
@@ -20,7 +20,7 @@ Constants where needed: $\epsilon_0 = 10^{-9}/36\pi$ F/m, $\mu_0 = 4\pi\times10^
 | 4 | quarter-wave matching of a complex load, both choices | 37 | [[practice/37-quarter-wave-matching#375-both-choices-for-a-capacitive-load\|37.5]] |
 | 5 | a loaded line and a shorted stub in parallel | 32, 35 | [[practice/35-smith-chart-examples#357-a-stub-across-the-line\|35.7]], [[practice/32-stubs-and-input-impedance\|set 32]] |
 | 6 | a driven line: input voltage, current and power | 35, 37 | [[practice/35-smith-chart-examples#356-a-driven-line-and-its-power\|35.6]], [[practice/37-quarter-wave-matching#374-one-watt-forward\|37.4]] |
-| 7 | Exam 1: a charged ball inside a dielectric shell and a conducting shell | 3, 8, 9 | [[practice/09-static-fields-in-dielectric-media\|set 9]], [[exams/midterm-1#problem-types-and-traps\|Midterm 1 types]] |
+| 7 | Exam 1: a charged ball inside a dielectric shell and a conducting shell | 3, 8, 9 | [[practice/09-static-fields-in-dielectric-media\|set 9]], [[exams/exam-1#problem-types-and-traps\|Exam 1 types]] |
 | 8 | Exam 2: two voltmeters around a changing flux | 14 | [[practice/14-faradays-law-and-induced-emf#1410-voltmeters-around-a-ramping-solenoid\|14.10]], [[problems/sliding-bar-and-the-voltmeter-readings\|worked problem]] |
 | 9 | Exam 3: two lines in cascade, a step and its steady state | 28–30 | [[practice/30-multi-line-circuits\|set 30]], [[practice/28-bounce-diagrams#2811-impulse-response-at-a-third-point\|28.11]] |
 
@@ -260,8 +260,8 @@ Constants where needed: $\epsilon_0 = 10^{-9}/36\pi$ F/m, $\mu_0 = 4\pi\times10^
 
 ## Related
 
-[[exams/final|Final exam entry]] · [[0-toolkit/10-final-summary|Lectures 31–37 on one page]] · [[exams/fe-sum20|Summer 2020 final, guide]] · [[exams/e3-steady-state-lines|Lines in sinusoidal steady state]] · [[concepts/smith-chart|Smith chart]] · [[concepts/vswr|VSWR]] · [[concepts/impedance-matching|Impedance matching]]
+[[exams/final|Final exam entry]] · [[0-toolkit/10-lectures-31-37-summary|Lectures 31–37 on one page]] · [[exams/fe-sum20|Summer 2020 final, guide]] · [[exams/e3-steady-state-lines|Lines in sinusoidal steady state]] · [[concepts/smith-chart|Smith chart]] · [[concepts/vswr|VSWR]] · [[concepts/impedance-matching|Impedance matching]]
 
 ### Sources for this page
 
-Problems written for this site in the style of the past papers in the course folder; none is a past exam problem. The 6-and-3 split follows the student's note `examreview.txt`. Every number is computed in `tools/build18/checks/practice_final.py` (117 checks) and re-derived by a second route in `review_practice_final.py` (42 checks: line matrices and the tangent formula instead of rotating Γ, scans of the standing wave, numeric charge and flux integrals, and a finite-difference time-domain solution of the two-line cascade). Figures: `tools/figs_final.py`.
+Problems written for this site in the style of the past papers in the course folder; none is a past exam problem. Every number was computed by script (117 checks) and re-derived by a second route (42 checks: line matrices and the tangent formula instead of rotating Γ, scans of the standing wave, numeric charge and flux integrals, and a finite-difference time-domain solution of the two-line cascade).

@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, exam-1]
 aliases: ["coulomb-null-point"]
 ---
 
-This is the PrairieLearn question `electrostatics/coulomb-null-point`, in **Practice 4 · Concept checks, Lectures 1–11** (its Lecture 2 slot). It uses Coulomb's law and superposition from [[1-electrostatics/02-coulombs-law-superposition-and-gauss#2-coulombs-law|Lecture 2 §2]] and [[1-electrostatics/02-coulombs-law-superposition-and-gauss#3-superposition|§3]]. This page solves one variant (seed 623). The variants on [pl.vops.ch](https://pl.vops.ch) have other charges, spacings and probe points, and in about half of them the charges have **opposite signs**: then the null point is not between the charges but outside, beyond the smaller one (see [How the variants differ](#how-the-variants-differ)).
+This is the PrairieLearn question `electrostatics/coulomb-null-point`, in **Practice 1 · Concept checks, Lectures 1–11** (its Lecture 2 slot). It uses Coulomb's law and superposition from [[1-electrostatics/02-coulombs-law-superposition-and-gauss#2-coulombs-law|Lecture 2 §2]] and [[1-electrostatics/02-coulombs-law-superposition-and-gauss#3-superposition|§3]]. This page solves one variant (seed 623). The variants on [pl.vops.ch](https://pl.vops.ch) have other charges, spacings and probe points, and in about half of them the charges have **opposite signs**: then the null point is not between the charges but outside, beyond the smaller one (see [How the variants differ](#how-the-variants-differ)).
 
 ## The variant (seed 623)
 
@@ -194,5 +194,5 @@ Coulomb's law is linear in the charges. Multiplying both by $-3$ multiplies $\ma
 - [[1-electrostatics/02-coulombs-law-superposition-and-gauss#2-coulombs-law|Lecture 2 §2 Coulomb's law]] · [[1-electrostatics/02-coulombs-law-superposition-and-gauss#3-superposition|Lecture 2 §3 Superposition]] · [[1-electrostatics/02-coulombs-law-superposition-and-gauss#6-summary|Lecture 2 §6 Summary]]
 - [[concepts/coulombs-law|Coulomb's law]] · [[concepts/superposition|Superposition]] · [[concepts/electric-field|Electric field E]] (field lines)
 - Practice: [[practice/02-coulombs-law-superposition-and-gauss#22-where-the-field-vanishes|2.2 Where the field vanishes]], [[practice/02-coulombs-law-superposition-and-gauss#212-two-charges-one-given-field|2.12 Two charges, one given field]], and the list [[practice/topics#coulombs-law-and-point-charges|Coulomb's law and point charges]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types]] (type 3, point charges)
-- [[0-toolkit/06-prairielearn-guide#practice-4--concept-checks-lectures-111|PrairieLearn guide: Practice 4]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types]] (type 3, point charges)
+- [[0-toolkit/06-prairielearn-guide#practice-1--concept-checks-lectures-111|PrairieLearn guide: Practice 1]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

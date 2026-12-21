@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, conductors]
 aliases: ["conductor-shell-relaxation"]
 ---
 
-This is the PrairieLearn question `electrostatics/conductor-shell-relaxation`, the Lecture 8 zone of **Practice 4 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/08-conductors-dielectrics-and-polarization#2-conductors-in-electrostatics|Lecture 8 §2]] (conductors in equilibrium and charge relaxation), [[1-electrostatics/03-gauss-law-at-work|Lecture 3]] (Gauss's law with spherical symmetry) and [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3]] (the field just outside a conductor). This page solves one variant, seed 5606. The variants on [pl.vops.ch](https://pl.vops.ch) have different radii and charges (the shell may be neutral, and the field outside may point in or out, or vanish), a different material and fraction in (d), and a different time unit.
+This is the PrairieLearn question `electrostatics/conductor-shell-relaxation`, the Lecture 8 zone of **Practice 1 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/08-conductors-dielectrics-and-polarization#2-conductors-in-electrostatics|Lecture 8 §2]] (conductors in equilibrium and charge relaxation), [[1-electrostatics/03-gauss-law-at-work|Lecture 3]] (Gauss's law with spherical symmetry) and [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3]] (the field just outside a conductor). This page solves one variant, seed 5606. The variants on [pl.vops.ch](https://pl.vops.ch) have different radii and charges (the shell may be neutral, and the field outside may point in or out, or vanish), a different material and fraction in (d), and a different time unit.
 
 ## The variant (seed 5606)
 
@@ -200,5 +200,5 @@ The method is the same in every case: Gauss inside the metal, conservation, Gaus
 - [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3: the boundary conditions]]
 - [[concepts/conductors|Conductors in electrostatics]] · [[concepts/gauss-law|Gauss's law]] · [[concepts/continuity-equation|Continuity equation]]
 - [[practice/08-conductors-dielectrics-and-polarization|Practice set 8]], especially [[practice/08-conductors-dielectrics-and-polarization#89-charge-in-a-conducting-shells-cavity|8.9 Charge in a conducting shell's cavity]] and [[practice/08-conductors-dielectrics-and-polarization#82-four-relaxation-times|8.2 Four relaxation times]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

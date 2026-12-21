@@ -5,10 +5,10 @@ tags: [waves]
 ---
 
 > [!tip] Exam review for this unit
-> Lectures 16–20 were in Midterm 2's scope: the [[exams/midterm-2|Midterm 2 review]] and the [[0-toolkit/05-midterm-2-summary|Midterm 2 summary]]. Lectures 21–26 were in Midterm 3's (November 16): the [[0-toolkit/09-midterm-3-summary|Midterm 3 equation summary]] has Lectures 21–30 on one page, with the traps, the index-card short list, what Homeworks 8–11 drilled and a review sequence, and the [[exams/midterm-3|Midterm 3 review]] has the past papers, problem by problem, with worked twins. All the exam entries are under [[exams/index|Exams]].
+> Lectures 16–20 are Exam 2 material: the [[exams/exam-2|Exam 2 review]] and the [[0-toolkit/05-lectures-11-20-summary|Lectures 11–20 summary]]. Lectures 21–26 are Exam 3 material: the [[0-toolkit/09-lectures-21-30-summary|Lectures 21–30 equation summary]] has Lectures 21–30 on one page, with the traps, a short list and what Homeworks 8–11 drilled, and the [[exams/exam-3|Exam 3 review]] has the past papers, problem by problem, with worked twins. All the exam entries are under [[exams/index|Exams]].
 
 > [!note] Lectures 20–26: course notes first, slides added
-> They were written from the course notes (Kudeki) before the slides were available; build 13 added the slides (Shao, decks "Lecture 20" to "Lectures 25–26", with the in-class ink): their examples, challenge questions and exam emphasis sit on the topic pages as **Slides, Lecture …** callouts. All numbers checked numerically.
+> They were written from the course notes (Kudeki) first; the slides (Shao, decks "Lecture 20" to "Lectures 25–26", with the in-class ink) were added afterwards: their examples, challenge questions and exam emphasis sit on the topic pages as **Slides, Lecture …** callouts. All numbers checked numerically.
 
 Time variation couples $\mathbf{E}$ and $\mathbf{B}$, and the coupled equations support waves travelling at $c$. Lecture 16 finishes the equations: charge conservation forces a second term into Ampère's law, and with it the four Maxwell equations and the four boundary conditions are complete for time-varying fields. Lecture 17 carries them into magnetic matter — the magnetic twin of what Lectures 8–9 did for dielectrics — and Lecture 18 finds that, with no sources at all, the two curl equations sustain each other as a wave. The rest of the unit studies what those equations predict — waves, their energy (Poynting), their description by phasors, what lossy and conducting media do to them, and what happens at an interface.
 

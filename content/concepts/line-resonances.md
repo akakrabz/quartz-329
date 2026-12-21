@@ -35,7 +35,7 @@ aliases: ["line resonances", "resonant modes of a line", "standing-wave modes"]
 > - A voltage null is a current maximum. The line there looks like a short circuit, not like nothing.
 
 > [!exam] On exams
-> After Midterm 3 in Fall 2026: final-exam material. On past Exam 3 papers: two steady-state measurements, one per end ($\tilde V = 0$ or $\tilde I = 0$): name the ends, list the lowest resonances, pick the shapes of $\lvert\tilde V\rvert$ and $\lvert\tilde I\rvert$ (SP19 Exam 3 #5, FA23 Exam 3 #7). Worked twin: [[exams/e3-steady-state-lines#s3-resonances-from-two-measurements|S3]].
+> Final-exam material. On past Exam 3 papers: two steady-state measurements, one per end ($\tilde V = 0$ or $\tilde I = 0$): name the ends, list the lowest resonances, pick the shapes of $\lvert\tilde V\rvert$ and $\lvert\tilde I\rvert$ (SP19 Exam 3 #5, FA23 Exam 3 #7). Worked twin: [[exams/e3-steady-state-lines#s3-resonances-from-two-measurements|S3]].
 
 **Where it appears.** [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#5-the-three-resonance-conditions-slides-11-13-14|Lecture 31]] (the three resonance conditions and the slide-12 example; the time-domain derivation and the notes' 600 m example in its closing section); [[4-transmission-lines/32-input-impedance-and-microwave-resonators#7-parallel-and-series-resonances-four-simple-cases-slides-1516|Lecture 32]], where the same frequencies are the stub's series and parallel resonances.
 

@@ -7,8 +7,6 @@ lecture: 36
 
 *Practice for [[4-transmission-lines/36-standing-waves-and-vswr|Lecture 36]] · concepts: [[concepts/vswr]] · [[concepts/smith-chart]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
 The page runs on four facts (load at $d = 0$, $\Gamma_L = \lvert\Gamma\rvert e^{j\theta}$ with $0\le\theta\lt2\pi$):
@@ -205,6 +203,6 @@ The page runs on four facts (load at $d = 0$, $\Gamma_L = \lvert\Gamma\rvert e^{
 > **Answer.** (a) $116.6+j51.4\ \Omega$; (b) 0.48 W; (c) $-18$ V; (d) $V^+ = 9\angle{-18^\circ}$ V, $V^- = 3\angle18^\circ$ V; (e) $11.41-j1.85$ V, $0.0761-j0.0494$ A.
 
 ### Sources for this page
-Problems written for this site on the pattern of the Lecture 36 deck (`Lect36-VSWR.pdf`) and the course notes' Examples 1–4 for Lecture 36. Author's checks: `tools/practice/checks/L36.py`; independent re-solution: `tools/practice/review/R36.py`.
+Problems written for this site on the pattern of the Lecture 36 deck (`Lect36-VSWR.pdf`) and the course notes' Examples 1–4 for Lecture 36. Every number was checked by its author's script and re-solved independently.
 
 *Previous: [[practice/35-smith-chart-examples|Lecture 35 practice]] · next: [[practice/37-quarter-wave-matching|Lecture 37 practice]] · [[practice/index|all practice]]*

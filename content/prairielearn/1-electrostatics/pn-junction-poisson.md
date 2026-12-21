@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, poisson]
 aliases: ["pn-junction-poisson"]
 ---
 
-This is the PrairieLearn question `electrostatics/pn-junction-poisson`, the Lecture 7 zone of **Practice 4 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/07-poisson-and-laplace#3-poissons-equation-where-there-is-charge|Lecture 7 §3]] (Poisson's equation through the junction), [[1-electrostatics/03-gauss-law-at-work#4-superposition-of-the-building-blocks|Lecture 3 §4]] (the field of the two charge layers) and [[1-electrostatics/06-circulation-and-boundary-conditions|Lecture 6]] (why $E_x$ is continuous at $x = 0$). This page solves one variant, seed 9371. The variants on [pl.vops.ch](https://pl.vops.ch) have different dopings, put the p side on the left or the right, and give either $W_p$ or $W_n$; the direction answer in (d) and one statement in (e) change with them.
+This is the PrairieLearn question `electrostatics/pn-junction-poisson`, the Lecture 7 zone of **Practice 1 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/07-poisson-and-laplace#3-poissons-equation-where-there-is-charge|Lecture 7 §3]] (Poisson's equation through the junction), [[1-electrostatics/03-gauss-law-at-work#4-superposition-of-the-building-blocks|Lecture 3 §4]] (the field of the two charge layers) and [[1-electrostatics/06-circulation-and-boundary-conditions|Lecture 6]] (why $E_x$ is continuous at $x = 0$). This page solves one variant, seed 9371. The variants on [pl.vops.ch](https://pl.vops.ch) have different dopings, put the p side on the left or the right, and give either $W_p$ or $W_n$; the direction answer in (d) and one statement in (e) change with them.
 
 ## The variant (seed 9371)
 
@@ -201,5 +201,5 @@ The method never changes: neutrality, one integration for $E$, a second for $V$.
 - [[concepts/pn-junction|The pn junction]] · [[concepts/poissons-equation|Poisson's and Laplace's equations]] · [[concepts/boundary-conditions|Boundary conditions]]
 - [[practice/07-poisson-and-laplace|Practice set 7: Poisson and Laplace]], especially [[practice/07-poisson-and-laplace#79-junction-with-an-intrinsic-layer|7.9 Junction with an intrinsic layer]]
 - [[practice/10-capacitance-and-conductance#108-diode-junction-capacitance|10.8 Diode junction capacitance]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

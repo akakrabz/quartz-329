@@ -7,8 +7,6 @@ lecture: 34
 
 *Practice for [[4-transmission-lines/34-line-termination|Lecture 34]] · concepts: [[concepts/line-impedance-and-reflection-coefficient]] · [[concepts/smith-chart]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
 The page runs on three formulas (load at $d = 0$, $d$ measured toward the generator):
@@ -285,6 +283,6 @@ A calculator helps with the polar forms; the numbers are chosen so that most con
 > **Answer.** (a) $50-j150\ \Omega$, $0.832\angle{-33.7^\circ}$; $50\ \Omega$, $0$; $50+j150\ \Omega$, $0.832\angle33.7^\circ$. (b) $9/13 = 69\,\%$, $0$, $69\,\%$. (c) $\Gamma = 0.832\angle{-56.3^\circ}$, $z = 0.4-j1.8$, $Z = 20-j90\ \Omega$, $y = 0.118+j0.529$. (d) 0.393 m. (e) $d = 0.0468\lambda = 0.147$ m, $Z = 545\ \Omega$.
 
 ### Sources for this page
-Slides, Lecture 34 (`Lect34-Line termination.pdf`): the definitions of $\Gamma_L$, $\Gamma(d)$, $Z(d)$, $z$ and $y$ and the conversions (all problems), the divider that gives $V^+$ on slide 3 (34.7), the series RLC example of slide 7 with new values (34.8), the five steps of slide 10 (34.5, 34.6); the rotation directions as on the Lecture 31 summary slide. Past exams, re-parameterized: SP18 Exam 3 #1(vi) (34.2), the only item on this lecture in the papers on hand; no past paper in the course folder has a Smith-chart question, so no hard problem here is modelled on one. The rest is original. Every number is checked by `practice/checks/L34.py` and re-solved independently in `practice/review/R34.py` (lumped-ladder lines with $\Gamma$ taken from the total $V$ and $I$, the time-domain line simulator for the resistive cases, and a 2×2 boundary-condition solve for the driven line).
+Slides, Lecture 34 (`Lect34-Line termination.pdf`): the definitions of $\Gamma_L$, $\Gamma(d)$, $Z(d)$, $z$ and $y$ and the conversions (all problems), the divider that gives $V^+$ on slide 3 (34.7), the series RLC example of slide 7 with new values (34.8), the five steps of slide 10 (34.5, 34.6); the rotation directions as on the Lecture 31 summary slide. Past exams, re-parameterized: SP18 Exam 3 #1(vi) (34.2), the only item on this lecture in the papers on hand; no past paper in the course folder has a Smith-chart question, so no hard problem here is modelled on one. The rest is original. Every number is checked by script and re-solved independently (lumped-ladder lines with $\Gamma$ taken from the total $V$ and $I$, the time-domain line simulator for the resistive cases, and a 2×2 boundary-condition solve for the driven line).
 
 *Previous: [[practice/33-half-and-quarter-wave-transformers|Lecture 33 practice]] · next: [[practice/35-smith-chart-examples|Lecture 35 practice]] · [[practice/index|all practice]]*

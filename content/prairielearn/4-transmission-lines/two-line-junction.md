@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, transmission-lines, bounce-diagrams]
 aliases: ["two-line-junction"]
 ---
 
-This is the PrairieLearn question `transmission-lines/two-line-junction`, the Lecture 30 question of **Practice 7 · Concept checks L20–30**. It draws on [[4-transmission-lines/30-multi-line-circuits|Lecture 30]] (junction coefficients, bounce diagrams across two lines, resistors at a junction) and on [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]] for the generator, the load and the DC limit. This page solves one variant (seed 1485). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and sometimes a different case: a resistor across the junction, a resistive load instead of the open end, a mismatched source, line 2 with the higher impedance (then a shunt resistor matches the junction, not a series one), and different transit times.
+This is the PrairieLearn question `transmission-lines/two-line-junction`, the Lecture 30 question of **Practice 7 · Concept checks, Lectures 20–30**. It draws on [[4-transmission-lines/30-multi-line-circuits|Lecture 30]] (junction coefficients, bounce diagrams across two lines, resistors at a junction) and on [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]] for the generator, the load and the DC limit. This page solves one variant (seed 1485). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and sometimes a different case: a resistor across the junction, a resistive load instead of the open end, a mismatched source, line 2 with the higher impedance (then a shunt resistor matches the junction, not a series one), and different transit times.
 
 ## The variant (seed 1485)
 
@@ -210,5 +210,5 @@ Option by option:
 - [[concepts/bounce-diagram|Bounce diagram]] · [[concepts/reflection-and-transmission|Reflection and transmission]]
 - [[practice/30-multi-line-circuits|Practice — Lecture 30]], especially [[practice/30-multi-line-circuits#301-coefficients-both-ways|30.1 Coefficients both ways]], [[practice/30-multi-line-circuits#302-junction-facts|30.2 Junction facts]] and [[practice/30-multi-line-circuits#307-a-series-resistor-in-the-splice|30.7 A series resistor in the splice]]
 - Worked problem: [[problems/echoes-trapped-on-the-second-line|Echoes trapped on the second line]]
-- [[0-toolkit/09-midterm-3-summary#8-bounce-diagrams-lectures-2830|Midterm 3 summary §8: bounce diagrams]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#8-bounce-diagrams-lectures-2830|Lectures 21–30 summary §8: bounce diagrams]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

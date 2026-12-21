@@ -1,18 +1,21 @@
 ---
 title: "ECE 329 · Fields and Waves"
-description: "Teaching notes for ECE 329 (Fields and Waves I): 77 topic pages in 10 themes that carry the content, lecture pages that map onto them, worked exam-style problems, a bank of practice problems tagged easy, medium and hard, a review entry for each exam, and interactive demos."
+description: "Archived course-notes site for ECE 329 (Fields and Waves I), Fall 2026: topic pages that carry the content, lecture pages that map onto them, worked exam-style problems, a bank of practice problems tagged easy, medium and hard, exam review pages with guides to past papers, worked PrairieLearn variants, and interactive demos."
 ---
 
-Notes for **ECE 329 — Fields and Waves I** (University of Illinois), written to *teach* the material rather than to summarize it. The source material is the course itself — Prof. Kudeki's lecture notes, the lecture slides with their handwritten annotations, the homework and exams — digested and rewritten in one consistent notation, with the connections made explicit.
+> [!note] Archived
+> An archived course-notes site for **ECE 329 — Fields and Waves I** (University of Illinois, Fall 2026). It is no longer updated.
 
-> [!tip] How this site is organized — topics first, one graph
+Notes written to *teach* the material rather than to summarize it. The source material is the course itself — Prof. Kudeki's lecture notes, the lecture slides with their handwritten annotations, the homework and past exams — rewritten in one consistent notation, with the connections made explicit.
+
+> [!tip] How this site is organized
 > - **Topics** carry the content: one page per idea (Gauss's law, boundary conditions, skin depth, …) with the key equation, the derivation folded, the course's examples with their numbers, the traps, what exams do with it, and links to every lecture and practice problem that uses it. Grouped by theme below.
-> - **Lectures** (in course order) are maps: each keeps the lecture's section headings and says, section by section, what the lecture does and where the full treatment lives.
+> - **Lectures** (in course order) are maps: each keeps the lecture's section headings and says, section by section, what the lecture does and where the full treatment lives. Lectures 27–37 (transmission lines) are full lecture pages.
 > - **Problems** and **demos** are where the ideas get exercised — exam-style problems worked in full (with the numbers changed), and interactive pages you can drag things around in.
-> - **[[exams/index|Exams]]** has one entry per exam, all organised the same way (what it covered, its equation summary, its past papers, its problem types and traps, where to practise): [[exams/midterm-1|Midterm 1]] (Lectures 1–10), [[exams/midterm-2|Midterm 2]] (Lectures 11–20), [[exams/midterm-3|Midterm 3]] (Lectures 21–30, with a guide to each past Exam 3 paper) and the [[exams/final|final]]. Lectures 31–34 came after Midterm 3 and are final-exam material.
-> - **Practice** is where you do the exercising yourself: 376 problems for Lectures 2–34, tagged easy, medium or hard, each with a folded hint and a worked solution.
+> - **Practice** is where you do the exercising yourself: 400 problems for Lectures 2–37, tagged easy, medium or hard, each with a folded hint and a worked solution.
+> - **[[exams/index|Exams]]** has one review page per exam block — [[exams/exam-1|Exam 1]] (Lectures 1–10), [[exams/exam-2|Exam 2]] (Lectures 11–20), [[exams/exam-3|Exam 3]] (Lectures 21–30) and the [[exams/final|final]] — with equation summaries, guides to past papers, problem types and traps.
 >
-> Every page links to its neighbours; hover a link for a preview, and use the **graph view** at the top right of any page to see what connects to what. Fields and Waves is a web of ideas, not a list — the site is built the same way.
+> Hover a link for a preview, and use the **graph view** at the top right of any page to see what connects to what.
 
 ## Course map
 
@@ -40,26 +43,26 @@ The site is organized by **topic**. Each theme below groups the [[concepts/index
 
 **[[concepts/index#transmission-lines|Transmission lines]]** — [[concepts/telegraphers-equations|Telegrapher's equations]] · [[concepts/characteristic-impedance|Characteristic impedance]] · [[concepts/bounce-diagram|Bounce diagram]] · [[concepts/line-resonances|Line resonances]] · [[concepts/stub-input-impedance|Stub input impedance]] · [[concepts/quarter-wave-transformer|Quarter- and half-wave transformers]] · [[concepts/line-impedance-and-reflection-coefficient|Line impedance and Γ(d)]] · [[concepts/smith-chart|Smith chart]] · [[concepts/vswr|VSWR]] · [[concepts/impedance-matching|Power on a line and impedance matching]]
 
-### [[0-toolkit/index|Toolkit]] — the mathematics assumed
-[[0-toolkit/01-coordinates-and-differential-elements|Coordinates and differential elements]] · [[0-toolkit/02-vector-calculus-cheatsheet|Vector calculus cheat sheet]] · [[0-toolkit/03-units-and-constants|Units and constants]] · [[0-toolkit/04-errata-in-the-course-materials|Errata in the course materials]] · **[[0-toolkit/05-midterm-2-summary|Midterm 2 equation summary]]** · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide (pl.vops.ch)]] · **[[0-toolkit/07-wave-parameters-map|Wave parameters on one page]]** · **[[0-toolkit/08-waves-in-media-figures|Waves in media — figures]]** · **[[0-toolkit/09-midterm-3-summary|Midterm 3 equation summary]]**
+### [[0-toolkit/index|Toolkit]] — the mathematics assumed, and summaries
+[[0-toolkit/01-coordinates-and-differential-elements|Coordinates and differential elements]] · [[0-toolkit/02-vector-calculus-cheatsheet|Vector calculus cheat sheet]] · [[0-toolkit/03-units-and-constants|Units and constants]] · [[0-toolkit/04-errata-in-the-course-materials|Errata in the course materials]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide (pl.vops.ch)]] · **[[0-toolkit/07-wave-parameters-map|Wave parameters on one page]]** · **[[0-toolkit/08-waves-in-media-figures|Waves in media — figures]]** · equation summaries: **[[0-toolkit/05-lectures-11-20-summary|Lectures 11–20]]** · **[[0-toolkit/09-lectures-21-30-summary|Lectures 21–30]]** · **[[0-toolkit/10-lectures-31-37-summary|Lectures 31–37]]**
 
-### [[practice/index|Practice problems]] — Lectures 2–34
-Twelve problems per lecture (eight for Lectures 11 and 31–34), from two-minute checks to exam length, each with a folded hint and a worked solution: by difficulty — [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] — or [[practice/topics|by topic]] across lectures. Every lecture page links to its own set.
+### [[practice/index|Practice problems]] — Lectures 2–37
+400 problems, eight to twelve per lecture, from two-minute checks to exam length, each with a folded hint and a worked solution: by difficulty — [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] — or [[practice/topics|by topic]] across lectures. Every lecture page links to its own set.
 
-### [[exams/index|Exams]] — one entry per exam
-[[exams/midterm-1|Midterm 1 review]] (Lectures 1–10) · [[exams/midterm-2|Midterm 2 review]] (Lectures 11–20) · [[exams/midterm-3|Midterm 3 review]] (Lectures 21–30) · [[exams/final|Final exam]] (December 15, 8:00 AM, with a [[exams/final-practice|practice final]], a [[exams/fe-sum20|guide to the Summer 2020 final]] and [[0-toolkit/10-final-summary|Lectures 31–37 on one page]]). Each entry has what the exam covered, its equation summary, its past papers, its problem types and traps, and where to practise. Guides to the past Exam 3 papers: [[exams/e3-fa23|FA23]] · [[exams/e3-sp19|SP19]] · [[exams/e3-sp18|SP18]] · [[exams/e3-sp17|SP17]] and the [[exams/e3-summer-hour-exams|Summer 2017–2020 hour exams]]: what each problem asks, the method, the traps, and a worked twin with new numbers. Plus [[exams/e3-steady-state-lines|lines in sinusoidal steady state]], the Lecture 31–33 problem type on one page (those lectures came after Midterm 3).
+### [[exams/index|Exams]] — one review page per exam block
+[[exams/exam-1|Exam 1 review]] (Lectures 1–10) · [[exams/exam-2|Exam 2 review]] (Lectures 11–20) · [[exams/exam-3|Exam 3 review]] (Lectures 21–30) · [[exams/final|Final exam review]] (cumulative, weighted toward Lectures 31–37, with a [[exams/final-practice|practice final]] and a [[exams/fe-sum20|guide to the Summer 2020 final]]). Each has the exam's scope, its equation summary, its past papers, its problem types and traps, and where to practise. Guides to the past Exam 3 papers: [[exams/e3-fa23|FA23]] · [[exams/e3-sp19|SP19]] · [[exams/e3-sp18|SP18]] · [[exams/e3-sp17|SP17]] and the [[exams/e3-summer-hour-exams|Summer 2017–2020 hour exams]]: what each problem asks, the method, the traps, and a worked twin with new numbers. Plus [[exams/e3-steady-state-lines|lines in sinusoidal steady state]], the Lecture 31–33 problem type on one page.
 
 ### [[prairielearn/index|PrairieLearn worked variants]] — one per question
-One randomly generated variant of each of the 71 [[0-toolkit/06-prairielearn-guide|PrairieLearn]] questions, solved step by step, with the traps and what changes between variants: [[prairielearn/7-final/index|final review]] · [[prairielearn/6-midterm-3/index|Midterm 3 exam-style]] · [[prairielearn/5-midterm-2/index|Midterm 2 exam-style]] · [[prairielearn/1-electrostatics/index|electrostatics]] · [[prairielearn/2-magnetostatics/index|magnetostatics]] · [[prairielearn/3-waves/index|waves]] · [[prairielearn/4-transmission-lines/index|transmission lines]].
+One randomly generated variant of each of the 71 [[0-toolkit/06-prairielearn-guide|PrairieLearn]] questions, solved step by step, with the traps and what changes between variants: [[prairielearn/1-electrostatics/index|electrostatics]] · [[prairielearn/2-magnetostatics/index|magnetostatics]] · [[prairielearn/3-waves/index|waves]] · [[prairielearn/4-transmission-lines/index|transmission lines]] · exam-style problems for [[prairielearn/5-exam-style-lectures-11-20/index|Lectures 11–19]] · [[prairielearn/6-exam-style-lectures-21-30/index|Lectures 21–30]] · [[prairielearn/7-exam-style-lectures-31-37/index|Lectures 31–37]].
 
 ### Cross-cutting
 [[concepts/index|Topics]] · [[problems/index|Worked problems]] · [[practice/index|Practice problems]] · [[demos/index|Interactive demos]] · [[homework/index|Homework companions]] · [[2-magnetostatics/index#the-dictionary-electrostatics--magnetostatics|electrostatics ↔ magnetostatics dictionary]]
 
 ## By lecture
 
-Each lecture page keeps the lecture's section headings, says in a few lines what happens in each section and which example it uses, and points to the topic page that carries the full treatment. Lectures 27–34 (transmission lines) are still full lecture pages; 31–34 follow their slide decks slide by slide.
+Each lecture page keeps the lecture's section headings, says in a few lines what happens in each section and which example it uses, and points to the topic page that carries the full treatment. Lectures 27–37 (transmission lines) are full lecture pages; 31–37 follow their slide decks slide by slide.
 
-### [[1-electrostatics/index|Unit 1 · Electrostatics]] — Lectures 1–11 (Exam 1: L1–10)
+### [[1-electrostatics/index|Unit 1 · Electrostatics]] — Lectures 1–11
 1. [[1-electrostatics/01-fields-forces-and-the-maxwell-roadmap|Fields, forces, and the Maxwell roadmap]]
 2. [[1-electrostatics/02-coulombs-law-superposition-and-gauss|Coulomb's law, superposition, and the birth of Gauss's law]]
 3. [[1-electrostatics/03-gauss-law-at-work|Gauss's law at work: flux, symmetry, and charge densities]]
@@ -70,9 +73,9 @@ Each lecture page keeps the lecture's section headings, says in a few lines what
 8. [[1-electrostatics/08-conductors-dielectrics-and-polarization|Conductors, dielectrics, and polarization]]
 9. [[1-electrostatics/09-static-fields-in-dielectric-media|Static fields in dielectric media]]
 10. [[1-electrostatics/10-capacitance-and-conductance|Capacitance and conductance]]
-11. [[1-electrostatics/11-lorentz-drude-models-for-conductivity-and-susceptibility|Where σ and χe come from: the Lorentz–Drude models]] (not on Exam 1)
+11. [[1-electrostatics/11-lorentz-drude-models-for-conductivity-and-susceptibility|Where σ and χe come from: the Lorentz–Drude models]]
 
-### [[2-magnetostatics/index|Unit 2 · Magnetostatics and induction]] — Lectures 12–15 (Midterm 2)
+### [[2-magnetostatics/index|Unit 2 · Magnetostatics and induction]] — Lectures 12–15
 12. [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law|Magnetic force, Biot–Savart, and Ampère's law]]
 13. [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential|Current sheets, solenoids, and the vector potential]]
 14. [[2-magnetostatics/14-faradays-law-and-induced-emf|Faraday's law and induced emf]]
@@ -93,9 +96,8 @@ The unit page carries the **[[2-magnetostatics/index#the-dictionary-electrostati
 25. [[3-maxwell-and-waves/25-wave-reflection-and-transmission|Wave reflection and transmission]]
 26. [[3-maxwell-and-waves/26-standing-waves-and-radiation-pressure|Standing waves and radiation pressure]]
 
-Lectures 20–26 were written from the course notes; their slides were added afterwards (build 13).
 
-### [[4-transmission-lines/index|Unit 4 · Transmission lines]] — Lectures 27–38
+### [[4-transmission-lines/index|Unit 4 · Transmission lines]] — Lectures 27–37
 27. [[4-transmission-lines/27-guided-tem-waves-on-transmission-lines|Guided TEM waves on transmission lines]]
 28. [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Distributed circuits and bounce diagrams]]
 29. [[4-transmission-lines/29-bounce-diagram-examples|Bounce diagram examples]]
@@ -108,7 +110,7 @@ Lectures 20–26 were written from the course notes; their slides were added aft
 36. [[4-transmission-lines/36-standing-waves-and-vswr|Standing waves on a line and the VSWR]]
 37. [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Average power and quarter-wave matching]]
 
-Lectures 31–37 came after Midterm 3, which stopped at multi-line circuits (Lecture 30); they are final-exam material. Not on the site yet: single-stub matching (Lecture 38) and distribution networks.
+Not covered: single-stub matching (Lecture 38) and distribution networks.
 
 ## Conventions used throughout
 
@@ -123,7 +125,7 @@ Lectures 31–37 came after Midterm 3, which stopped at multi-line circuits (Lec
 | Gauss's law | $\oint_S\mathbf{D}\cdot d\mathbf{S} = Q_{\text{enc}}$ | $\nabla\cdot\mathbf{E} = \rho/\epsilon_0$ (same thing in vacuum) |
 | the constant | $\dfrac{1}{4\pi\epsilon_0}$, never "$k$" | $9\times10^9$ |
 
-This follows the Midterm 1 formula sheet (the exam papers themselves write $\lambda$ for line charge and overbar vectors). Units go in square brackets after every result.
+This follows the Exam 1 formula sheet (the exam papers themselves write $\lambda$ for line charge and overbar vectors). Units go in square brackets after every result.
 
 ## Callouts
 
@@ -139,7 +141,7 @@ The notes use a few recurring boxes, so you can skim for what you need:
 > A mistake that costs points, and how to avoid it. Several are taken from real exam keys.
 
 > [!exam] Exam
-> How the idea shows up on exams, with the FA26 Exam 1 mapping.
+> How the idea shows up on exams, with the past papers it appeared on.
 
 > [!intuition] Intuition
 > The picture or analogy behind the mathematics.
@@ -149,4 +151,4 @@ The notes use a few recurring boxes, so you can skim for what you need:
 
 The [[practice/index|practice pages]] add their own five: the problem statement sits in an **easy**, **medium** or **hard** box (the difficulty tag, followed by topic tags), and the **hint** and **solution** below it are folded until you click them.
 
-*Status: Lectures 1–34 are written (Toolkit, Units 1–3, Lectures 27–34 of Unit 4). Lectures 20–30 were written from the course notes, with the slide decks and their ink added in builds 13 and 14; Lectures 31–34 follow their slide decks slide by slide, with what only the course notes have in a closing section (build 15). Lectures 1–26 are maps onto the topic pages (77 in 10 themes), with 24 worked problems and 376 practice problems; the lectures after 34 are outlined. The exam material is collected under [[exams/index|Exams]], one entry per exam (build 16). Sources: E. Kudeki, ECE 329 Lecture Notes (2026); lecture slides (Shao, adapted from Goddard and Cunningham); FA26 homework and Exam 1; past Exam 3 papers (2017–2023); N. N. Rao, Fundamentals of Electromagnetics for Electrical and Computer Engineering.*
+*Sources: E. Kudeki, ECE 329 Lecture Notes (2026); lecture slides (Shao, adapted from Goddard and Cunningham); FA26 homework and Exam 1; past Exam 3 papers (2017–2023); N. N. Rao, Fundamentals of Electromagnetics for Electrical and Computer Engineering.*

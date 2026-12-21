@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, magnetostatics, biot-savart]
 aliases: ["biot-savart-arcs"]
 ---
 
-This is the PrairieLearn question `magnetostatics/biot-savart-arcs`. It is the Lecture 12 item of **Practice 5 · Concept checks L12–19**. It draws on the Biot–Savart law of [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#3-biotsavart-coulombs-law-for-current-elements|Lecture 12 §3]] and the topic page [[concepts/biot-savart-law|Biot–Savart law]]. This page solves one variant, seed 5146. The variants on [pl.vops.ch](https://pl.vops.ch) have a different current, angle and radius, the current may circulate clockwise instead, and the loop may be an **annular sector** (two arcs) instead of a sector, in which case O is outside the loop and the two arcs fight.
+This is the PrairieLearn question `magnetostatics/biot-savart-arcs`. It is the Lecture 12 item of **Practice 4 · Concept checks, Lectures 12–19**. It draws on the Biot–Savart law of [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#3-biotsavart-coulombs-law-for-current-elements|Lecture 12 §3]] and the topic page [[concepts/biot-savart-law|Biot–Savart law]]. This page solves one variant, seed 5146. The variants on [pl.vops.ch](https://pl.vops.ch) have a different current, angle and radius, the current may circulate clockwise instead, and the loop may be an **annular sector** (two arcs) instead of a sector, in which case O is outside the loop and the two arcs fight.
 
 ## The variant (seed 5146)
 
@@ -174,5 +174,5 @@ The verdicts for the whole pool:
 - [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#3-biotsavart-coulombs-law-for-current-elements|Lecture 12 §3, Biot–Savart]] · [[2-magnetostatics/12-magnetic-force-biot-savart-and-amperes-law#4-ampères-law-the-circulation-of-b|§4, Ampère's law]]
 - [[concepts/biot-savart-law|Biot–Savart law]] · [[concepts/magnetic-field|Magnetic field: B and H]] · [[concepts/superposition|Superposition]] · [[concepts/lorentz-force|Lorentz force]]
 - Practice: [[practice/12-magnetic-force-biot-savart-and-ampere#126-the-centre-of-a-square-loop|12.6 The centre of a square loop]] · [[practice/12-magnetic-force-biot-savart-and-ampere#128-a-hairpin-of-current|12.8 A hairpin of current]]
-- [[0-toolkit/05-midterm-2-summary#3-magnetostatics-lectures-1213|Midterm 2 summary §3]] · [[exams/midterm-2|Midterm 2]]
+- [[0-toolkit/05-lectures-11-20-summary#3-magnetostatics-lectures-1213|Lectures 11–20 summary §3]] · [[exams/exam-2|Exam 2]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

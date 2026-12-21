@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, dielectrics]
 aliases: ["sheet-between-grounded-plates"]
 ---
 
-This is the PrairieLearn question `electrostatics/sheet-between-grounded-plates`. It appears in **Practice 2 · Dielectrics and lossy capacitors** (zone "Layered dielectrics between plates") and in **Practice Exam 3 · Final practice exam**, where it is one of the five problems the Exam 1 zone can draw. It draws on [[1-electrostatics/07-poisson-and-laplace#2-solving-laplaces-equation-in-one-dimension|Lecture 7 §2]] (Laplace's equation in one dimension), [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3]] (the jump in normal $\mathbf{D}$ at a charged sheet) and [[1-electrostatics/09-static-fields-in-dielectric-media#3-laplaces-equation-layer-by-layer|Lecture 9 §3]] (layered dielectrics; HW4 #2 is this problem). This page solves one variant, seed 6667. The variants on [pl.vops.ch](https://pl.vops.ch) have different plate spacings, sheet positions, permittivities and sheet charges; a negative sheet charge flips every sign.
+This is the PrairieLearn question `electrostatics/sheet-between-grounded-plates`. It appears in **Practice 3 · Dielectrics and lossy capacitors (Lectures 8–10)** (zone "Layered dielectrics between plates") and in **Practice Exam 3 · Final practice exam**, where it is one of the five problems the "Lectures 1–10" zone can draw. It draws on [[1-electrostatics/07-poisson-and-laplace#2-solving-laplaces-equation-in-one-dimension|Lecture 7 §2]] (Laplace's equation in one dimension), [[1-electrostatics/06-circulation-and-boundary-conditions#3-the-boundary-conditions-from-the-integral-laws|Lecture 6 §3]] (the jump in normal $\mathbf{D}$ at a charged sheet) and [[1-electrostatics/09-static-fields-in-dielectric-media#3-laplaces-equation-layer-by-layer|Lecture 9 §3]] (layered dielectrics; HW4 #2 is this problem). This page solves one variant, seed 6667. The variants on [pl.vops.ch](https://pl.vops.ch) have different plate spacings, sheet positions, permittivities and sheet charges; a negative sheet charge flips every sign.
 
 ## The variant (seed 6667)
 
@@ -160,6 +160,6 @@ With a negative sheet charge $V_0 \lt 0$, both fields point toward the sheet, an
 - [[1-electrostatics/06-circulation-and-boundary-conditions#4-the-normal-vector-is-half-the-problem|Lecture 6 §4: the normal vector is half the problem]]
 - [[concepts/static-fields-in-dielectrics|Static fields in dielectrics]] (example: a charged sheet between grounded plates) · [[concepts/boundary-conditions|Boundary conditions]] · [[concepts/poissons-equation|Poisson's and Laplace's equations]]
 - [[practice/07-poisson-and-laplace#78-plates-and-a-charged-sheet|7.8 Plates and a charged sheet]] · [[practice/09-static-fields-in-dielectric-media#97-charged-sheet-on-a-dielectric-interface|9.7 Charged sheet on a dielectric interface]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]] (type 6, plates with a charged sheet between them)
-- [[exams/final|Final exam]] (Practice Exam 3 draws its Exam 1 problem from this pool)
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]] (type 6, plates with a charged sheet between them)
+- [[exams/final|Final exam]] (Practice Exam 3 draws its Lectures 1–10 problem from this pool)
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

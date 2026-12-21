@@ -208,5 +208,5 @@ The other options: $-\hat x$ is what $\hat n = -\hat y$ (into the conductor) wou
 - [[concepts/reflection-and-transmission|Reflection and transmission coefficients]] · [[concepts/boundary-conditions|Boundary conditions]] · [[concepts/intrinsic-impedance|Intrinsic impedance]] · [[concepts/time-average-power|Time averages and average power]]
 - Worked problem: [[problems/working-back-from-a-transmitted-wave|Working back from a transmitted wave]]
 - Practice: [[practice/25-reflection-and-transmission#251-four-interfaces|25.1 Four interfaces]], [[practice/25-reflection-and-transmission#252-signs-at-the-interface|25.2 Signs at the interface]], [[practice/25-reflection-and-transmission#254-an-amplifying-dielectric|25.4 An amplifying dielectric]], [[practice/25-reflection-and-transmission#257-a-plane-mirror-and-its-current|25.7 A plane mirror and its current]]
-- [[0-toolkit/09-midterm-3-summary#6-reflection-standing-waves-radiation-pressure-lectures-2526|Midterm 3 summary §6 Reflection, standing waves, radiation pressure]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#6-reflection-standing-waves-radiation-pressure-lectures-2526|Lectures 21–30 summary §6 Reflection, standing waves, radiation pressure]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

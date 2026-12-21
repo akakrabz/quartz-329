@@ -234,5 +234,5 @@ The totals found above, $\mathbf{E}\propto\sin\beta D\,\sin\omega t$ and $\mathb
 - [[concepts/standing-waves|Standing waves]] · [[concepts/radiation-pressure|Radiation pressure]] · [[concepts/reflection-and-transmission|Reflection and transmission coefficients]] · [[concepts/poynting-vector|Poynting vector]]
 - Worked problem: [[problems/a-circular-wave-meets-a-mirror|A circular wave meets a mirror]] (the circular case)
 - Practice: [[practice/26-standing-waves-and-radiation-pressure#261-nodes-in-front-of-a-mirror|26.1 Nodes in front of a mirror]], [[practice/26-standing-waves-and-radiation-pressure#262-standing-waves-true-or-false|26.2 Standing waves, true or false]], [[practice/26-standing-waves-and-radiation-pressure#264-a-laser-on-a-small-mirror|26.4 A laser on a small mirror]], [[practice/25-reflection-and-transmission#257-a-plane-mirror-and-its-current|25.7 A plane mirror and its current]]
-- [[0-toolkit/09-midterm-3-summary#6-reflection-standing-waves-radiation-pressure-lectures-2526|Midterm 3 summary §6 Reflection, standing waves, radiation pressure]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#6-reflection-standing-waves-radiation-pressure-lectures-2526|Lectures 21–30 summary §6 Reflection, standing waves, radiation pressure]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

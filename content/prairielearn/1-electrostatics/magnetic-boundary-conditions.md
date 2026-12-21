@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, boundary-conditions, magnetostatics]
 aliases: ["magnetic-boundary-conditions"]
 ---
 
-This is the PrairieLearn question `electrostatics/magnetic-boundary-conditions`, the Lecture 6 zone of **Practice 4 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/06-circulation-and-boundary-conditions|Lecture 6]] (the four boundary conditions and the $\hat n$ convention) and on [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential|Lecture 13]] for the field of a current sheet, which gives a second way to see part (a). This page solves one variant (seed 1928). The variants on [pl.vops.ch](https://pl.vops.ch) have other currents and fields; in (a) the known field is sometimes the one above the sheet and sometimes the one below, in (b) the plane is $x = 0$ or $y = 0$, and (c) shows a different five of its twelve statements.
+This is the PrairieLearn question `electrostatics/magnetic-boundary-conditions`, the Lecture 6 zone of **Practice 1 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/06-circulation-and-boundary-conditions|Lecture 6]] (the four boundary conditions and the $\hat n$ convention) and on [[2-magnetostatics/13-current-sheets-solenoids-and-the-vector-potential|Lecture 13]] for the field of a current sheet, which gives a second way to see part (a). This page solves one variant (seed 1928). The variants on [pl.vops.ch](https://pl.vops.ch) have other currents and fields; in (a) the known field is sometimes the one above the sheet and sometimes the one below, in (b) the plane is $x = 0$ or $y = 0$, and (c) shows a different five of its twelve statements.
 
 ## The variant (seed 1928)
 

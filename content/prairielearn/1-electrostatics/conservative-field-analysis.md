@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, potential]
 aliases: ["conservative-field-analysis"]
 ---
 
-This is the PrairieLearn question `electrostatics/conservative-field-analysis`, the "Problem 1 style" zone of **Practice 1 · Exam 1 practice**. It is also in the Exam 1 zones of **Practice 9 · Final review** and of **Practice Exam 3** (the final practice exam), where it is one of five questions the Exam 1 slot draws from. It draws on [[1-electrostatics/04-divergence-and-curl|Lecture 4]] (curl, $\nabla\cdot\mathbf{D} = \rho$) and [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential|Lecture 5]] (the potential and path independence); the site's long version of the same problem is [[problems/curl-potential-and-charge-from-a-field|Worked problem — Curl, potential, and charge from a given field]]. This page solves one variant (seed 1185). The variants on [pl.vops.ch](https://pl.vops.ch) have other coefficients and powers, and another end point $B$.
+This is the PrairieLearn question `electrostatics/conservative-field-analysis`, the "Curl, potential, charge density, line integral" zone of **Practice 2 · Electrostatics problems (Lectures 1–10)**. It is also in the "Lectures 1–10" zones of **Practice 9 · Final review** and of **Practice Exam 3 · Final practice exam**, where it is one of five questions the Lectures 1–10 slot draws from. It draws on [[1-electrostatics/04-divergence-and-curl|Lecture 4]] (curl, $\nabla\cdot\mathbf{D} = \rho$) and [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential|Lecture 5]] (the potential and path independence); the site's long version of the same problem is [[problems/curl-potential-and-charge-from-a-field|Worked problem — Curl, potential, and charge from a given field]]. This page solves one variant (seed 1185). The variants on [pl.vops.ch](https://pl.vops.ch) have other coefficients and powers, and another end point $B$.
 
 ## The variant (seed 1185)
 
@@ -142,5 +142,5 @@ Every variant's field is built as $\mathbf{E} = -\nabla V$ from $V = -E_0(\alpha
 - [[problems/curl-potential-and-charge-from-a-field|Worked problem — Curl, potential, and charge from a given field]]
 - [[concepts/curl|Curl]] · [[concepts/conservative-field|Conservative fields]] · [[concepts/electrostatic-potential|Electrostatic potential]] · [[concepts/divergence|Divergence]]
 - Practice: [[practice/05-electrostatic-potential#54-field-from-a-potential|5.4 Field from a potential]], [[practice/05-electrostatic-potential#56-two-fields-three-paths|5.6 Two fields, three paths]], [[practice/04-divergence-and-curl#42-curl-free-but-not-charge-free|4.2 Curl-free but not charge-free]], [[practice/04-divergence-and-curl#49-electrostatic-or-not|4.9 Electrostatic or not]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]] · [[exams/final#where-to-practise|Final exam: where to practise]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]] · [[exams/final#where-to-practise|Final exam: where to practise]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

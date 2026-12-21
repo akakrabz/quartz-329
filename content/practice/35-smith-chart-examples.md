@@ -7,8 +7,6 @@ lecture: 35
 
 *Practice for [[4-transmission-lines/35-smith-chart-examples|Lecture 35]] · concepts: [[concepts/smith-chart]] · [[concepts/line-impedance-and-reflection-coefficient]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first, on a printed chart if you have one. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically; chart readings should agree to about 0.02.
 
 The page runs on four moves (load at $d = 0$, $d$ toward the generator):
@@ -217,6 +215,6 @@ The page runs on four moves (load at $d = 0$, $d$ toward the generator):
 > **Answer.** (a) $Z_A = 25\ \Omega$, $Z_B = j75\ \Omega$; (b) $Z_J = 22.5+j7.5\ \Omega$; (c) $Z_{in} = 106.7+j25.2\ \Omega$; (d) $125.9+j23.1\ \Omega$, wrong because branch B was normalized by the wrong $Z_0$.
 
 ### Sources for this page
-Problems written for this site on the pattern of the four examples of the Lecture 35 deck (`Lect35-Smith Chart.pdf`); 35.8 follows the deck's ink note on lines of different $Z_0$. Author's checks: `tools/practice/checks/L35.py`; independent re-solution: `tools/practice/review/R35.py`.
+Problems written for this site on the pattern of the four examples of the Lecture 35 deck (`Lect35-Smith Chart.pdf`); 35.8 follows the deck's ink note on lines of different $Z_0$. Every number was checked by its author's script and re-solved independently.
 
 *Previous: [[practice/34-line-impedance-and-reflection-coefficient|Lecture 34 practice]] · next: [[practice/36-vswr|Lecture 36 practice]] · [[practice/index|all practice]]*

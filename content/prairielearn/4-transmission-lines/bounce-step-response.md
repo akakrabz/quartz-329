@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, transmission-lines, bounce-diagrams]
 aliases: ["bounce-step-response"]
 ---
 
-This is the PrairieLearn question `transmission-lines/bounce-step-response`, the Lecture 28 question of **Practice 7 · Concept checks L20–30**. It draws on [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]] (injection, $\Gamma_g$ and $\Gamma_L$, reading a bounce diagram, the DC limit) and the step example of [[4-transmission-lines/29-bounce-diagram-examples|Lecture 29]]. This page solves one variant (seed 5561). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and often a different case: a resistor, a short or a matched load instead of the open end; an ideal or matched source; a filled line; times in ns; the probe at one of the ends; and a different "what if" in (e).
+This is the PrairieLearn question `transmission-lines/bounce-step-response`, the Lecture 28 question of **Practice 7 · Concept checks, Lectures 20–30**. It draws on [[4-transmission-lines/28-distributed-circuits-and-bounce-diagrams|Lecture 28]] (injection, $\Gamma_g$ and $\Gamma_L$, reading a bounce diagram, the DC limit) and the step example of [[4-transmission-lines/29-bounce-diagram-examples|Lecture 29]]. This page solves one variant (seed 5561). The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and often a different case: a resistor, a short or a matched load instead of the open end; an ideal or matched source; a filled line; times in ns; the probe at one of the ends; and a different "what if" in (e).
 
 ## The variant (seed 5561)
 
@@ -210,5 +210,5 @@ Option by option:
 - [[4-transmission-lines/29-bounce-diagram-examples#3-example-2-a-step-at-the-midpoint|Lecture 29 §3: a step at the midpoint]] · [[4-transmission-lines/29-bounce-diagram-examples#4-the-dc-limit|§4: the DC limit]]
 - [[concepts/bounce-diagram|Bounce diagram]] · [[concepts/characteristic-impedance|Characteristic impedance]]
 - [[practice/28-bounce-diagrams|Practice — Lecture 28]], especially [[practice/28-bounce-diagrams#283-a-step-meets-four-loads|28.3 A step meets four loads]] and [[practice/28-bounce-diagrams#284-arrival-times-at-a-point|28.4 Arrival times at a point]]
-- [[0-toolkit/09-midterm-3-summary#8-bounce-diagrams-lectures-2830|Midterm 3 summary §8: bounce diagrams]] · [[exams/midterm-3|Midterm 3]]
+- [[0-toolkit/09-lectures-21-30-summary#8-bounce-diagrams-lectures-2830|Lectures 21–30 summary §8: bounce diagrams]] · [[exams/exam-3|Exam 3]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

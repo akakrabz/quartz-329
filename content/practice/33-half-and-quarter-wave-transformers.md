@@ -7,8 +7,6 @@ lecture: 33
 
 *Practice for [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers|Lecture 33]] · concepts: [[concepts/quarter-wave-transformer]] · [[concepts/stub-input-impedance]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
 The page runs on two rules (load at $d = 0$, input at $d = \ell$):
@@ -211,6 +209,6 @@ Chain them for $3\lambda/4$, $\lambda$, …. Average power: $\tfrac12\text{Re}\{
 > **Answer.** (a) $j50\ \Omega$; $0.01-j0.02$ S. (b) $25-j50\ \Omega$. (c) $7.5-j2.5$ V, $0.1+j0.1$ A. (d) $5-j5$ V, 0.25 W. (e) 0.25 W.
 
 ### Sources for this page
-Kudeki notes, Lecture 33: the two transformer rules and the current-forcing equation, Example 3 (33.5) and Example 4 (33.6), with new numbers and added parts. Past exams, re-parameterized: SP18 Exam 3 #4(b) (33.7). The rest is original. Every number is checked by `practice/checks/L33.py` and re-solved independently in `practice/review/R33.py` (time-domain simulation of the line for the resistive cases, a lumped-ladder model for the complex ones).
+Kudeki notes, Lecture 33: the two transformer rules and the current-forcing equation, Example 3 (33.5) and Example 4 (33.6), with new numbers and added parts. Past exams, re-parameterized: SP18 Exam 3 #4(b) (33.7). The rest is original. Every number is checked by script and re-solved independently (time-domain simulation of the line for the resistive cases, a lumped-ladder model for the complex ones).
 
 *Previous: [[practice/32-stubs-and-input-impedance|Lecture 32 practice]] · next: [[practice/34-line-impedance-and-reflection-coefficient|Lecture 34 practice]] · [[practice/index|all practice]]*

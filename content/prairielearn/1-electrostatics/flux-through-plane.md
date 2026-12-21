@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, exam-1]
 aliases: ["flux-through-plane"]
 ---
 
-This is the PrairieLearn question `electrostatics/flux-through-plane`, in **Practice 1 · Exam 1 practice** (the Lecture 3 flux question there). It is the in-class challenge question of [[1-electrostatics/03-gauss-law-at-work#2-gausss-law-restated-for-use|Lecture 3 §2]] with other numbers, and it uses flux from [[1-electrostatics/03-gauss-law-at-work#1-flux-counting-arrows-through-a-surface|Lecture 3 §1]] and Gauss's law from [[1-electrostatics/02-coulombs-law-superposition-and-gauss#5-from-coulomb-to-gauss|Lecture 2 §5]]. This page solves one variant (seed 9087). The variants on [pl.vops.ch](https://pl.vops.ch) change the two charges (sizes and signs) and, in about one variant in three, the direction of the plane's normal; the method never changes.
+This is the PrairieLearn question `electrostatics/flux-through-plane`, in **Practice 2 · Electrostatics problems (Lectures 1–10)** (the Lecture 3 flux question there). It is the in-class challenge question of [[1-electrostatics/03-gauss-law-at-work#2-gausss-law-restated-for-use|Lecture 3 §2]] with other numbers, and it uses flux from [[1-electrostatics/03-gauss-law-at-work#1-flux-counting-arrows-through-a-surface|Lecture 3 §1]] and Gauss's law from [[1-electrostatics/02-coulombs-law-superposition-and-gauss#5-from-coulomb-to-gauss|Lecture 2 §5]]. This page solves one variant (seed 9087). The variants on [pl.vops.ch](https://pl.vops.ch) change the two charges (sizes and signs) and, in about one variant in three, the direction of the plane's normal; the method never changes.
 
 ## The variant (seed 9087)
 
@@ -111,5 +111,5 @@ A charge above sends its flux down if positive and up if negative; a charge belo
 - [[concepts/flux|Flux]] · [[concepts/gauss-law|Gauss's law]] · [[concepts/superposition|Superposition]]
 - Worked problem with other charges and both normals: [[problems/flux-through-a-plane-from-two-charges|Flux through a plane from two point charges]]
 - Practice: [[practice/03-gauss-law-at-work#37-point-charge-flux-through-a-disk|3.7 Point-charge flux through a disk]], [[practice/03-gauss-law-at-work#312-flux-bookkeeping-line-and-sheet|3.12 Flux bookkeeping, line and sheet]], and the list [[practice/topics#gausss-law-and-flux|Gauss's law and flux]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types]] (type 3, point charges and the flux through a plane)
-- [[0-toolkit/06-prairielearn-guide#practice-1--exam-1-practice|PrairieLearn guide: Practice 1]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types]] (type 3, point charges and the flux through a plane)
+- [[0-toolkit/06-prairielearn-guide#practice-2--electrostatics-problems-lectures-110|PrairieLearn guide: Practice 2]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

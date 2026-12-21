@@ -1,56 +1,31 @@
 ---
 title: "Final exam"
-description: "The ECE 329 final, Tuesday, December 15, 2026, 8:00 AM. By the student's own note, six of nine questions are on the Smith chart and complex impedance (Lectures 31–37) and three are Exam 1, Exam 2 and Exam 3 problems. The entry has the scope lecture by lecture, the equation summaries, the past papers with a guide to the Summer 2020 final and a practice final built to the 6-and-3 split, the problem types and traps, where to practise, and a day-by-day plan for December 6–15."
+description: "The ECE 329 final: cumulative, weighted toward lines in sinusoidal steady state and the Smith chart (Lectures 31–37), with the rest drawn from Exam 1, 2 and 3 material. Scope lecture by lecture, the equation summaries, the past papers with a guide to the Summer 2020 final and a practice final, the problem types and traps, and where to practise."
 tags: [exams, final-exam]
-aliases: ["Final exam review"]
+aliases: ["Final exam review", "Final exam"]
 ---
 
-*[[exams/index|Exams]] · Final exam · **Tuesday, December 15, 2026, 8:00 AM** · before it: [[exams/midterm-3|Midterm 3]] · [[exams/final-practice|practice final]] · [[0-toolkit/10-final-summary|Lectures 31–37 on one page]]*
+*[[exams/index|Exams]] · Final exam · scope: Lectures 1–37, weighted toward 31–37 · previous: [[exams/exam-3|Exam 3]] · [[exams/final-practice|practice final]] · [[0-toolkit/10-lectures-31-37-summary|Lectures 31–37 on one page]]*
 
-## What is known
+## What it covered
 
-| | status | detail |
-|---|---|---|
-| date and time | from the student (December 5) | **Tuesday, December 15, 2026, 8:00 AM** |
-| room, length, rules, formula page | **not known** | no announcement is in the course folder; see the course page |
-| the questions | from the student's own note | nine; six "smith chart related", three from the midterms (quoted below) |
-| weighting | not known | the note does not say whether the nine questions carry equal points |
-
-> [!quote] The student's own note (`examreview.txt` in the course folder)
-> "6 of 9 final exam questions will be smith chart related (Complex impedence)"
->
-> "Other 3 will be exam 1, exam 2, exam 3 problems."
->
-> "Exam 3 will be up to multi-line only."
-
-The three lines are the student's note, quoted as written; no announcement text is in the course folder. The third line also describes Midterm 3, whose scope ended at multi-line circuits, Lecture 30 ([[exams/midterm-3#what-it-covered|Midterm 3]]). Read with the second line, the final's "exam 3" question most likely stays within Lectures 21–30, but the note does not say so in so many words.
-
-**Is it cumulative?** By the note, yes, but lightly: three of nine questions go back to the three midterms, presumably one each, and six are on the material after Midterm 3. This entry plans for exactly that. If the course page says something different, the course page wins.
+The final is cumulative but weighted toward the material after Exam 3: **lines in sinusoidal steady state and the Smith chart, Lectures 31–37**. In Fall 2026 the expected split was nine questions, six on the Smith chart and complex impedance and three drawn from the Exam 1, Exam 2 and Exam 3 material (Exam 3's block ending at multi-line circuits, Lecture 30). The [[exams/final-practice|practice final]] and the PrairieLearn practice exam follow that split.
 
 ### Scope by lecture
 
-| block | lectures | questions, by the note | review entry | equation summary |
+| block | lectures | share | review entry | equation summary |
 |---|---|---|---|---|
-| lines in sinusoidal steady state, the Smith chart | 31–37 | **6 of 9** | this page, Lectures [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits\|31]]–[[4-transmission-lines/37-average-power-and-quarter-wave-matching\|37]] | [[0-toolkit/10-final-summary\|Lectures 31–37 on one page]] |
-| electrostatics, Exam 1 material | 1–10 | 1 of 9 (if one each) | [[exams/midterm-1\|Midterm 1 review]] | [[exams/midterm-1#equation-summary\|Lectures 1–10 on one screen]] |
-| magnetostatics, induction, Maxwell, waves, Exam 2 material | 11–20 | 1 of 9 | [[exams/midterm-2\|Midterm 2 review]] | [[0-toolkit/05-midterm-2-summary\|Midterm 2 summary]] |
-| waves in media, reflection, lines in the time domain, Exam 3 material | 21–30 | 1 of 9 | [[exams/midterm-3\|Midterm 3 review]] | [[0-toolkit/09-midterm-3-summary\|Midterm 3 summary]] |
-| single-stub matching | 38 | not known | no page: only a blank deck is in the folder | — |
+| lines in sinusoidal steady state, the Smith chart | 31–37 | **6 of 9** | this page, Lectures [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits\|31]]–[[4-transmission-lines/37-average-power-and-quarter-wave-matching\|37]] | [[0-toolkit/10-lectures-31-37-summary\|Lectures 31–37 on one page]] |
+| electrostatics, Exam 1 material | 1–10 | about 1 of 9 | [[exams/exam-1\|Exam 1 review]] | [[exams/exam-1#equation-summary\|Lectures 1–10 on one screen]] |
+| magnetostatics, induction, Maxwell, waves, Exam 2 material | 11–20 | about 1 of 9 | [[exams/exam-2\|Exam 2 review]] | [[0-toolkit/05-lectures-11-20-summary\|Lectures 11–20 summary]] |
+| waves in media, reflection, lines in the time domain, Exam 3 material | 21–30 | about 1 of 9 | [[exams/exam-3\|Exam 3 review]] | [[0-toolkit/09-lectures-21-30-summary\|Lectures 21–30 summary]] |
+| single-stub matching | 38 | — | no page: only a blank deck is in the folder | — |
 
-Lecture 38's deck (`Blank notes/Lect38-Single Stub_Matching.pdf`) is in the course folder without ink. If it was taught before the final, a stub-matching question would count as "smith chart related"; the nearest material on this site is the stub and admittance work of [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]], [[4-transmission-lines/35-smith-chart-examples|Lecture 35]] (a shunt-connected line) and problem 5 of the [[exams/final-practice|practice final]].
-
-Where the six "smith chart related" questions live:
-
-| part of the note | where it lives on this site |
-|---|---|
-| "smith chart related (Complex impedence)" | Lectures [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits\|31]], [[4-transmission-lines/32-input-impedance-and-microwave-resonators\|32]], [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers\|33]], [[4-transmission-lines/34-line-termination\|34]], [[4-transmission-lines/35-smith-chart-examples\|35]], [[4-transmission-lines/36-standing-waves-and-vswr\|36]], [[4-transmission-lines/37-average-power-and-quarter-wave-matching\|37]]; the topic pages [[concepts/smith-chart\|Smith chart]], [[concepts/line-impedance-and-reflection-coefficient\|Line impedance and Γ(d)]], [[concepts/vswr\|VSWR]] and [[concepts/impedance-matching\|impedance matching]]; practice sets [[practice/31-resonances-of-line-segments\|31]], [[practice/32-stubs-and-input-impedance\|32]], [[practice/33-half-and-quarter-wave-transformers\|33]], [[practice/34-line-impedance-and-reflection-coefficient\|34]], [[practice/35-smith-chart-examples\|35]], [[practice/36-vswr\|36]], [[practice/37-quarter-wave-matching\|37]] |
-| the "exam 1" problems | [[exams/midterm-1\|Midterm 1 review]] (Lectures 1–10) |
-| the "exam 2" problems | [[exams/midterm-2\|Midterm 2 review]] (Lectures 11–20) |
-| the "exam 3" problems | [[exams/midterm-3\|Midterm 3 review]] (Lectures 21–30) |
+Lecture 38's deck (`Blank notes/Lect38-Single Stub_Matching.pdf`) is in the course folder without ink. A stub-matching question counts as Smith-chart work; the nearest material on this site is the stub and admittance work of [[4-transmission-lines/32-input-impedance-and-microwave-resonators|Lecture 32]], [[4-transmission-lines/35-smith-chart-examples|Lecture 35]] (a shunt-connected line) and problem 5 of the [[exams/final-practice|practice final]].
 
 ## Equation summary
 
-**Lines in sinusoidal steady state and the Smith chart:** [[0-toolkit/10-final-summary|Final — equation summary for Lectures 31–37]], one page: the line from the load, stubs and resonances, the four moves on the chart, VSWR and the extremes, power and the quarter-wave match, and the traps. The relations most problems need:
+**Lines in sinusoidal steady state and the Smith chart:** [[0-toolkit/10-lectures-31-37-summary|Equation summary for Lectures 31–37]], one page: the line from the load, stubs and resonances, the four moves on the chart, VSWR and the extremes, power and the quarter-wave match, and the traps. The relations most problems need:
 
 > [!key] The core of Lectures 31–37
 > $$
@@ -75,17 +50,17 @@ Each lecture page also ends its slide walk-through with a summary and a *Recipe 
 
 The short version of Lectures 31–33, with the stub table, the resonance conditions and the quarter-wave relations, is [[exams/e3-steady-state-lines|Lines in sinusoidal steady state]], §1–3.
 
-**The three midterms.** [[exams/midterm-1#equation-summary|Lectures 1–10 on one screen]] · [[0-toolkit/05-midterm-2-summary|Midterm 2 equation summary]] (Lectures 11–20) · [[0-toolkit/09-midterm-3-summary|Midterm 3 equation summary]] (Lectures 21–30).
+**The three earlier blocks.** [[exams/exam-1#equation-summary|Lectures 1–10 on one screen]] · [[0-toolkit/05-lectures-11-20-summary|Lectures 11–20 equation summary]] (Lectures 11–20) · [[0-toolkit/09-lectures-21-30-summary|Lectures 21–30 equation summary]] (Lectures 21–30).
 
-**Printed formula page.** None for the final is in the course folder. The folder has printed pages from earlier midterms (`Lecture/329_mid1_formula.pdf`, `329_mid2_formula.pdf`, `329_mid3_formula.pdf`), described on the three midterm entries; whether anything is handed out with the final is not known.
+**Printed formula page.** None for the final is in the course folder. The folder has printed pages for the hour exams (`Lecture/329_mid1_formula.pdf`, `329_mid2_formula.pdf`, `329_mid3_formula.pdf`), described on the three exam entries.
 
 ## Past papers
 
-- **[[exams/final-practice|Practice final]]** (this site's, December 5): nine problems in the note's split, six Smith-chart problems and one each from the Exam 1, 2 and 3 material, with folded solutions checked twice. Work it timed, as the last full rehearsal.
-- **The only past final on hand** is the Summer 2020 one (`Exams/329sum20FEsol.pdf`), now with a guide: **[[exams/fe-sum20|Summer 2020 final — guide and twins]]**. Five 25-point problems on the scan; whether that is the whole paper is not known. It has **no Smith-chart problem**, so it is practice for the three "exam 1, 2, 3" questions only: a potential and plates around a charged sheet (Lectures 5–8); a wire inside a solenoid on a magnetic rod (12, 13, 17); a plane wave with its emf and voltmeters (14, 18); two current sheets and the polarization (19–24); an impulse bounce diagram (28–29).
+- **[[exams/final-practice|Practice final]]** (this site's): nine problems in the 6-and-3 split, six Smith-chart problems and one each from the Exam 1, 2 and 3 material, with folded solutions checked twice. Work it timed, as the last full rehearsal.
+- **The only past final on hand** is the Summer 2020 one (`Exams/329sum20FEsol.pdf`), with a guide: **[[exams/fe-sum20|Summer 2020 final — guide and twins]]**. Five 25-point problems on the scan. It has **no Smith-chart problem**, so it is practice for the questions on earlier material only: a potential and plates around a charged sheet (Lectures 5–8); a wire inside a solenoid on a magnetic rod (12, 13, 17); a plane wave with its emf and voltmeters (14, 18); two current sheets and the polarization (19–24); an impulse bounce diagram (28–29).
 - **No past paper in the course folder has a Smith-chart, VSWR or matching question.** The chart practice on this site is the slide examples on the Lecture 31, 32 and 34–37 pages, practice sets 34–37, and the practice final.
-- **Past Exam 3 papers** each have one problem on Lectures 31–34, which came after FA26 Midterm 3: [[exams/e3-sp17#6-a-shorted-line-in-series-with-a-resistor-11-points|SP17 #6]], [[exams/e3-sp18#1-ten-multiple-choice-items-30-points|SP18 #1(vi), (viii)–(x)]] and [[exams/e3-sp18#4-a-line-in-series-with-a-resistor-20-points|#4]], [[exams/e3-sp19#5-resonances-from-two-measurements-15-points|SP19 #5]], [[exams/e3-fa23#7-resonances-and-standing-wave-shapes-16-points|FA23 #7]]. Each guide gives the method and the twins.
-- **Past papers of the three midterms:** [[exams/midterm-1#past-papers|Exam 1 papers]] · [[exams/midterm-2#past-papers|Exam 2 papers]] · [[exams/midterm-3#past-papers|Exam 3 papers]], with the guides.
+- **Past Exam 3 papers** each have one problem on Lectures 31–34, which are after Exam 3's scope: [[exams/e3-sp17#6-a-shorted-line-in-series-with-a-resistor-11-points|SP17 #6]], [[exams/e3-sp18#1-ten-multiple-choice-items-30-points|SP18 #1(vi), (viii)–(x)]] and [[exams/e3-sp18#4-a-line-in-series-with-a-resistor-20-points|#4]], [[exams/e3-sp19#5-resonances-from-two-measurements-15-points|SP19 #5]], [[exams/e3-fa23#7-resonances-and-standing-wave-shapes-16-points|FA23 #7]]. Each guide gives the method and the twins.
+- **Past papers of the three hour exams:** [[exams/exam-1#past-papers|Exam 1 papers]] · [[exams/exam-2#past-papers|Exam 2 papers]] · [[exams/exam-3#past-papers|Exam 3 papers]], with the guides.
 
 **How to work one.** Closed book, a printed Smith chart, a timer. Grade against the key, then sort every lost point into one of three piles: *didn't know the method* (re-read the topic page's key box and work its twins), *knew it but slipped* (add the slip to your trap list), *ran out of time* (redo the problem the next day without looking).
 
@@ -112,7 +87,7 @@ The short version of Lectures 31–33, with the stub table, the resonance condit
 | 4 | **A stub at several frequencies:** the current phasor on a shorted line, the input impedance at multiples of a resonance frequency | SP18 #1(viii)–(x) | [[4-transmission-lines/32-input-impedance-and-microwave-resonators\|Lecture 32]] | [[exams/e3-steady-state-lines#s4-an-open-stub-at-four-frequencies\|S4]] |
 | 5 | **The reflection coefficient along the line:** $\Gamma(d) = \Gamma_Le^{-j2\beta d}$ | SP18 #1(vi) | [[4-transmission-lines/34-line-termination\|Lecture 34]], [[concepts/line-impedance-and-reflection-coefficient\|Line impedance and Γ(d)]] | [[exams/e3-steady-state-lines#s5-the-reflection-coefficient-along-the-line\|S5]], [[practice/34-line-impedance-and-reflection-coefficient#342-gamma-along-the-line-true-or-false\|34.2]] |
 
-**The traps** for Lectures 31–37, in one list (the full list with the reasons is §5 of the [[0-toolkit/10-final-summary#5-the-traps|equation summary]]):
+**The traps** for Lectures 31–37, in one list (the full list with the reasons is §5 of the [[0-toolkit/10-lectures-31-37-summary#5-the-traps|equation summary]]):
 - normalize by the $Z_0$ of the line the point sits on, and un-normalize at every junction;
 - one turn of the chart is $\lambda/2$; $\lambda/4$ is half a turn and turns $z$ into $y$;
 - toward the generator is clockwise (WTG), toward the load counter-clockwise (WTL);
@@ -125,34 +100,17 @@ The short version of Lectures 31–33, with the stub table, the resonance condit
 
 The traps lecture by lecture are in each lecture page's *Recipe and traps* section: [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits#9-recipe-and-traps-this-sites|31]] · [[4-transmission-lines/32-input-impedance-and-microwave-resonators#13-recipe-and-traps-this-sites|32]] · [[4-transmission-lines/33-half-wave-and-quarter-wave-transformers#10-recipe-and-traps-this-sites|33]] · [[4-transmission-lines/34-line-termination#9-recipe-and-traps-this-sites|34]] · [[4-transmission-lines/35-smith-chart-examples#10-recipe-and-traps-this-sites|35]] · [[4-transmission-lines/36-standing-waves-and-vswr#9-recipe-and-traps-this-sites|36]] · [[4-transmission-lines/37-average-power-and-quarter-wave-matching#10-recipe-and-traps-this-sites|37]].
 
-**The three midterm questions.** Their types and traps: [[exams/midterm-1#problem-types-and-traps|Midterm 1]] (six types) · [[exams/midterm-2#problem-types-and-traps|Midterm 2]] (eleven types) · [[exams/midterm-3#problem-types-and-traps|Midterm 3]] (ten types). With only one question from each, the types that recur most are the best bets: a field given by a formula and the composite sphere or slab (Exam 1); Ampère's law with sheets and solenoids, and induced emf with voltmeters (Exam 2); damped waves, reflection, and bounce diagrams on one or two lines (Exam 3).
+**The questions on earlier material.** Their types and traps: [[exams/exam-1#problem-types-and-traps|Exam 1]] (six types) · [[exams/exam-2#problem-types-and-traps|Exam 2]] (eleven types) · [[exams/exam-3#problem-types-and-traps|Exam 3]] (ten types). With only one question from each, the types that recur most are the best bets: a field given by a formula and the composite sphere or slab (Exam 1); Ampère's law with sheets and solenoids, and induced emf with voltmeters (Exam 2); damped waves, reflection, and bounce diagrams on one or two lines (Exam 3).
 
 ## Where to practise
 
-- **[[exams/final-practice|Practice final]]:** nine problems in the note's split, folded solutions.
+- **[[exams/final-practice|Practice final]]:** nine problems in the 6-and-3 split, folded solutions.
 - **Practice bank:** sets [[practice/31-resonances-of-line-segments|31]] · [[practice/32-stubs-and-input-impedance|32]] · [[practice/33-half-and-quarter-wave-transformers|33]] · [[practice/34-line-impedance-and-reflection-coefficient|34]] · [[practice/35-smith-chart-examples|35]] · [[practice/36-vswr|36]] · [[practice/37-quarter-wave-matching|37]], eight problems each.
 - **Worked twins:** S1 to S5 on [[exams/e3-steady-state-lines#4-worked-twins|Lines in sinusoidal steady state]], and the slide examples written out on the seven lecture pages.
-- **Past finals:** [[exams/fe-sum20|Summer 2020 final]], for the three midterm questions.
-- **PrairieLearn** ([[0-toolkit/06-prairielearn-guide#practice-9--final-review-also-the-pools-of-practice-exam-3|guide]]): **Practice 9 · Final review** has nine randomized exam-style questions on Lectures 31–37, one for each of the types A to F above and for the stub and quarter-wave types of past Exam 3 papers, followed by a few questions from each midterm block; **Practice Exam 3** is a timed practice final of nine problems in the note's split (its 180-minute timer is an assumption). Both were added on December 12. For more on the three midterm questions: **Practice 1** (Exam 1 problems), **Practice Exam 1** (Midterm 2) and **Practice Exam 2** (Midterm 3). One variant of each of the nine Lecture 31–37 questions is worked step by step under [[prairielearn/7-final/index|Final review: worked variants]].
-- **The three midterms:** the *Where to practise* section of each entry: [[exams/midterm-1#where-to-practise|Midterm 1]] · [[exams/midterm-2#where-to-practise|Midterm 2]] · [[exams/midterm-3#where-to-practise|Midterm 3]].
-
-### A plan for December 6–15
-
-This exam is at 8:00 AM on December 15, and the ECE 310 final is the same day at 1:30 PM; CS 374 is on Friday, December 11, at 8:00 AM. The plan front-loads the Smith chart, keeps December 9–11 light for CS 374, and leaves the afternoon of December 14 for ECE 310. Each day is about two hours of ECE 329 unless it says otherwise; the plan is a suggestion, not anything from the course.
-
-| day | ECE 329 work | why then |
-|---|---|---|
-| **Sun Dec 6** | Read the [[0-toolkit/10-final-summary\|equation summary]] once. Lecture 34 §7 (the chart's five steps), then practice set 34. | the chart's mechanics carry all six questions |
-| **Mon Dec 7** | Lecture 35's four examples with a printed chart; practice set 35 (35.2, 35.4–35.7). | types A, B, E, F |
-| **Tue Dec 8** | Lecture 36 and set 36; Lecture 37 and set 37. | types C and D |
-| **Wed Dec 9** | 30 minutes: Lectures 31–33 via [[exams/e3-steady-state-lines\|Lines in sinusoidal steady state]] (stubs, resonances, quarter-wave rules). | CS 374 week |
-| **Thu Dec 10** | 20 minutes: redo two chart problems you missed, nothing new. | CS 374 tomorrow |
-| **Fri Dec 11** | CS 374 at 8:00 AM. Evening, if you have energy: the [[exams/fe-sum20\|Summer 2020 final]] #1 and #5 (one Exam 1, one Exam 3 problem), untimed. | |
-| **Sat Dec 12** | **The [[exams/final-practice\|practice final]], timed** (about three hours), then grade it with the three piles of *How to work one* above. | the full rehearsal, with two days left to fix what it shows |
-| **Sun Dec 13** | Morning: fix the practice final's piles (twins from the tables above). Afternoon: one problem type per midterm from the three entries (the types named under *The three midterm questions*). Rest of the day: ECE 310. | |
-| **Mon Dec 14** | Morning only: the equation summary from memory on a blank page, then check it; redo any problem from the practice final you got wrong. Afternoon and evening: ECE 310. Early night. | two exams tomorrow |
-| **Tue Dec 15** | ECE 329 at 8:00 AM. Bring a printed Smith chart only if the course allows it (see the course page). Between the two exams: food, a walk, then ECE 310's summary, not ECE 329. | |
+- **Past finals:** [[exams/fe-sum20|Summer 2020 final]], for the questions on earlier material.
+- **PrairieLearn** ([[0-toolkit/06-prairielearn-guide#practice-9--final-review-also-the-pools-of-practice-exam-3|guide]]): **Practice 9 · Final review** has nine randomized exam-style questions on Lectures 31–37, one for each of the types A to F above and for the stub and quarter-wave types of past Exam 3 papers, followed by a few questions from each earlier block; **Practice Exam 3** is a timed practice final of nine problems in the 6-and-3 split. For more on the questions on earlier material: **Practice 2** (the FA26 Exam 1 problems), **Practice Exam 1** (Lectures 11–19) and **Practice Exam 2** (Lectures 21–30). One variant of each of the nine Lecture 31–37 questions is worked step by step under [[prairielearn/7-exam-style-lectures-31-37/index|Lectures 31–37: worked variants]].
+- **The three earlier blocks:** the *Where to practise* section of each entry: [[exams/exam-1#where-to-practise|Exam 1]] · [[exams/exam-2#where-to-practise|Exam 2]] · [[exams/exam-3#where-to-practise|Exam 3]].
 
 ## Sources and checks
 
-The date and time are from the student (December 5). The three quoted lines are from `examreview.txt`, the student's own note in the course folder; this page adds nothing to them about the exam itself, and the plan is this site's suggestion. The "appeared in" column and the description of the Summer 2020 paper follow the past-exam catalogue kept with the course material (`EXAM-CATALOGUE.md`) and the scan itself. The S1–S5 twins are computed in `tools/build14/checks/twins.py` and re-derived in `review_twins.py`; the practice final's numbers are computed in `tools/build18/checks/practice_final.py` and re-derived by a second route in `review_practice_final.py`; the Lecture 31–37 pages and practice sets have their own checks ([[4-transmission-lines/index|Unit 4]]).
+The "appeared in" column and the description of the Summer 2020 paper follow the past-exam catalogue kept with the course material (`EXAM-CATALOGUE.md`) and the scan itself. The S1–S5 twins and the practice final's numbers were computed by script and re-derived by a second, independent route; the Lecture 31–37 pages and practice sets were checked the same way.

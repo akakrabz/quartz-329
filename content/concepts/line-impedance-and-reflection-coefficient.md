@@ -43,7 +43,7 @@ aliases: ["line impedance", "generalized reflection coefficient", "normalized im
 > - Normalize with the line's own $Z_0$ before converting between $z$ and $\Gamma$.
 
 > [!exam] On exams
-> After Midterm 3 in Fall 2026: final-exam material. The student's own note about the final says "6 of 9 final exam questions will be smith chart related (Complex impedence)"; these definitions are what such questions use. Past Exam 3 papers have one multiple-choice item on how $\Gamma(d)$ varies along a line (SP18 Exam 3 #1(vi)); worked twin [[exams/e3-steady-state-lines#s5-the-reflection-coefficient-along-the-line|S5]].
+> Final-exam material: these definitions are what every Smith-chart question uses. Past Exam 3 papers have one multiple-choice item on how $\Gamma(d)$ varies along a line (SP18 Exam 3 #1(vi)); worked twin [[exams/e3-steady-state-lines#s5-the-reflection-coefficient-along-the-line|S5]].
 
 **Where it appears.** [[4-transmission-lines/34-line-termination|Lecture 34]] (definitions, the conversions, the RLC-load example); used ahead of time in [[4-transmission-lines/32-input-impedance-and-microwave-resonators#5-yd-is-zd-shifted-by-λ4-slides-1011|Lecture 32]] for $y(d) = z(d\pm\lambda/4)$; [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]] has the two cases $\Gamma_L = \mp1$. Lectures [[4-transmission-lines/35-smith-chart-examples|35]] (chart examples), [[4-transmission-lines/36-standing-waves-and-vswr|36]] (the standing-wave pattern and the VSWR) and [[4-transmission-lines/37-average-power-and-quarter-wave-matching|37]] (power and quarter-wave matching) build on it.
 

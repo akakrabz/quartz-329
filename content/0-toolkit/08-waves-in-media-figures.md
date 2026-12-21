@@ -5,7 +5,7 @@ tags: [toolkit, waves]
 aliases: ["waves in media figures", "wave equation family", "diffusion equation", "plane wave transmission line analogy"]
 ---
 
-*Reference page for Lectures 18–30. Symbols, units and regime formulas: [[0-toolkit/07-wave-parameters-map|Wave parameters on one page]]. Every curve is computed from the exact $\gamma$ and $\eta$; every number is checked in `tools/media/verify_media.py`.*
+*Reference page for Lectures 18–30. Symbols, units and regime formulas: [[0-toolkit/07-wave-parameters-map|Wave parameters on one page]]. Every curve is computed from the exact $\gamma$ and $\eta$; every number was checked by script.*
 
 ## 1. One equation, many media
 

@@ -19,9 +19,9 @@ ExternalPlugin.Explorer({
       medium: 2,
       hard: 3,
       topics: 4,
-      "midterm-1": 1,
-      "midterm-2": 2,
-      "midterm-3": 3,
+      "exam-1": 1,
+      "exam-2": 2,
+      "exam-3": 3,
       final: 4,
     }
     const ra = first[a.slugSegment ?? ""] ?? 99

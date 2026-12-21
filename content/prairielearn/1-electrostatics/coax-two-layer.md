@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, exam-1]
 aliases: ["coax-two-layer"]
 ---
 
-This is the PrairieLearn question `electrostatics/coax-two-layer`. It appears in **Practice 1 · Exam 1 practice** and in **Practice Exam 3 · Final practice exam**, where it is one of five questions the "Exam 1 material" slot can draw. It uses Gauss's law with a cylinder ([[1-electrostatics/03-gauss-law-at-work#3a-infinite-line-charge-cylindrical|Lecture 3 §3a]]), $\mathbf{D}$ and the conductor rules ([[1-electrostatics/08-conductors-dielectrics-and-polarization|Lecture 8]]), dielectric layers ([[1-electrostatics/09-static-fields-in-dielectric-media|Lecture 9]]) and the coax capacitance ([[1-electrostatics/10-capacitance-and-conductance#3-the-coaxial-cable|Lecture 10 §3]]). This page solves one variant, seed 4993. The variants on [pl.vops.ch](https://pl.vops.ch) have different radii, permittivities and line charge, and in some of them the inner layer has the higher permittivity, so $\mathbf{E}$ jumps up at the interface instead of down. The method is the same.
+This is the PrairieLearn question `electrostatics/coax-two-layer`. It appears in **Practice 2 · Electrostatics problems (Lectures 1–10)** and in **Practice Exam 3 · Final practice exam**, where it is one of five questions the "Lectures 1–10" slot can draw. It uses Gauss's law with a cylinder ([[1-electrostatics/03-gauss-law-at-work#3a-infinite-line-charge-cylindrical|Lecture 3 §3a]]), $\mathbf{D}$ and the conductor rules ([[1-electrostatics/08-conductors-dielectrics-and-polarization|Lecture 8]]), dielectric layers ([[1-electrostatics/09-static-fields-in-dielectric-media|Lecture 9]]) and the coax capacitance ([[1-electrostatics/10-capacitance-and-conductance#3-the-coaxial-cable|Lecture 10 §3]]). This page solves one variant, seed 4993. The variants on [pl.vops.ch](https://pl.vops.ch) have different radii, permittivities and line charge, and in some of them the inner layer has the higher permittivity, so $\mathbf{E}$ jumps up at the interface instead of down. The method is the same.
 
 ## The variant (seed 4993)
 
@@ -151,5 +151,5 @@ Part (a) always asks for $\lvert\mathbf{D}\rvert$ at the middle of layer 1, $r =
 - [[concepts/capacitance|Capacitance]], [[concepts/electric-flux-density|Electric flux density D]], [[concepts/conductors|Conductors in electrostatics]]
 - [[problems/two-layer-coaxial-capacitor|Worked problem: two-layer coaxial capacitor]] (the same problem type with the permittivities the other way round)
 - [[practice/09-static-fields-in-dielectric-media#910-sphere-shell-and-two-dielectric-layers|Practice 9.10: sphere, shell and two dielectric layers]] and [[practice/10-capacitance-and-conductance#1011-two-lossy-layers-in-series|Practice 10.11: two lossy layers in series]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]] (type 5, layered conductors and dielectrics)
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]] (type 5, layered conductors and dielectrics)
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

@@ -51,7 +51,7 @@ aliases: ["voltage standing wave ratio", "standing-wave ratio", "SWR", "VSWR on 
 > - The plane-wave standing wave in front of a mirror ([[concepts/standing-waves|standing waves]]) is the $\lvert\Gamma\rvert = 1$ case of the same pattern; on a line, $\lvert\Gamma\rvert$ is usually below 1 and the nulls are only dips.
 
 > [!exam] On exams
-> After Midterm 3 in Fall 2026: final-exam material ("6 of 9 final exam questions will be smith chart related", the student's note). Two directions are typical: load → VSWR, $\lvert\Gamma_L\rvert$, $d_{\max}$, $d_{\min}$; and measured VSWR and minimum position → load and power.
+> Final-exam material, and a large part of it. Two directions are typical: load → VSWR, $\lvert\Gamma_L\rvert$, $d_{\max}$, $d_{\min}$; and measured VSWR and minimum position → load and power.
 
 **Where it appears.** [[4-transmission-lines/36-standing-waves-and-vswr|Lecture 36]] (the pattern, the three animations, the challenge question, the chart example, and the notes' measurement examples in its closing section); used for the matching points in [[4-transmission-lines/37-average-power-and-quarter-wave-matching|Lecture 37]]. The line impedance behind it is [[concepts/line-impedance-and-reflection-coefficient|Line impedance and Γ(d)]].
 

@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, potential]
 aliases: ["potential-work-superposition"]
 ---
 
-This is the PrairieLearn question `electrostatics/potential-work-superposition`, the Lecture 5 zone of **Practice 4 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential|Lecture 5]] (potential as work per unit charge, the point-charge potential, scalar superposition, path independence) and on [[1-electrostatics/02-coulombs-law-superposition-and-gauss|Lecture 2]] for superposition itself. This page solves one variant (seed 8480). The variants on [pl.vops.ch](https://pl.vops.ch) have other charges, positions and points, a moving charge of either sign, so the work can come out positive or negative, and a different set of five statements in (d).
+This is the PrairieLearn question `electrostatics/potential-work-superposition`, the Lecture 5 zone of **Practice 1 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential|Lecture 5]] (potential as work per unit charge, the point-charge potential, scalar superposition, path independence) and on [[1-electrostatics/02-coulombs-law-superposition-and-gauss|Lecture 2]] for superposition itself. This page solves one variant (seed 8480). The variants on [pl.vops.ch](https://pl.vops.ch) have other charges, positions and points, a moving charge of either sign, so the work can come out positive or negative, and a different set of five statements in (d).
 
 ## The variant (seed 8480)
 
@@ -167,5 +167,5 @@ The verdicts below hold for every variant except statement 9, which depends on t
 - [[1-electrostatics/02-coulombs-law-superposition-and-gauss#3-superposition|Lecture 2 §3: superposition]]
 - [[concepts/electrostatic-potential|Electrostatic potential]] · [[concepts/superposition|Superposition]] · [[concepts/conservative-field|Conservative fields]] · [[concepts/electrostatic-energy|Electrostatic energy]]
 - Practice: [[practice/05-electrostatic-potential#52-three-charges-one-point|5.2 Three charges, one point]], [[practice/05-electrostatic-potential#53-true-or-false-on-potential|5.3 True or false on potential]], [[practice/05-electrostatic-potential#512-square-of-charges-zero-energy|5.12 Square of charges, zero energy]] · [[practice/topics#potential-work-and-the-energy-of-charges|Topic list: potential, work and the energy of charges]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

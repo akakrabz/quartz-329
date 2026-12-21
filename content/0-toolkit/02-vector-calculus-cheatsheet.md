@@ -4,7 +4,7 @@ description: "Gradient, divergence, curl and Laplacian in the three coordinate s
 tags: [toolkit, reference]
 ---
 
-*Toolkit · reference page · mirrors the "Vector Calculus" block of the Midterm 1 formula sheet, plus the cylindrical and spherical forms it omits*
+*Toolkit · reference page · mirrors the "Vector Calculus" block of the Exam 1 formula sheet, plus the cylindrical and spherical forms it omits*
 
 ## Vector algebra (assumed)
 

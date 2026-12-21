@@ -7,8 +7,6 @@ lecture: 31
 
 *Practice for [[4-transmission-lines/31-periodic-oscillations-in-lossless-tl-circuits|Lecture 31]] · concepts: [[concepts/line-resonances]] · [[concepts/standing-waves]] · all practice: [[practice/index|hub]] · by difficulty: [[practice/easy|easy]] · [[practice/medium|medium]] · [[practice/hard|hard]] · [[practice/topics|by topic]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 Work each problem on paper first. Open the **hint** only when stuck, and the **solution** only after you have an answer you would hand in. Every answer here has been checked numerically.
 
 The page runs on three rules. Positions are written $z$, measured from one end of the segment, as in the course notes; the slides measure $d$ from the load end, and the standing-wave shapes are the same either way:
@@ -219,6 +217,6 @@ The page runs on three rules. Positions are written $z$, measured from one end o
 > **Answer.** (a) $V = 5$ V, $I = 0.1$ A for $0<z<600$ m; zero beyond. (b) 12 μs; 83.3 kHz. (c) The table above; zero between the windows. (d) 1 μJ; at 4 μs all magnetic, in $600<z<900$ m, where $V = 0$ and $I = 0.2$ A.
 
 ### Sources for this page
-Kudeki notes, Lecture 31: the resonance conditions, Example 1 (31.5, with the ends exchanged) and the switched battery (31.8, with a shorted far end). Past exams, re-parameterized: SP19 Exam 3 #5 and FA23 Exam 3 #7 (31.7). The rest is original. Every number is checked by `practice/checks/L31.py` and re-solved independently in `practice/review/R31.py` (a leapfrog simulation of the telegrapher's equations and the spectrum of a ringing line).
+Kudeki notes, Lecture 31: the resonance conditions, Example 1 (31.5, with the ends exchanged) and the switched battery (31.8, with a shorted far end). Past exams, re-parameterized: SP19 Exam 3 #5 and FA23 Exam 3 #7 (31.7). The rest is original. Every number is checked by script and re-solved independently (a leapfrog simulation of the telegrapher's equations and the spectrum of a ringing line).
 
 *Previous: [[practice/30-multi-line-circuits|Lecture 30 practice]] · next: [[practice/32-stubs-and-input-impedance|Lecture 32 practice]] · [[practice/index|all practice]]*

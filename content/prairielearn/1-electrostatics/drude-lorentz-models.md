@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics]
 aliases: ["drude-lorentz-models"]
 ---
 
-This is the PrairieLearn question `electrostatics/drude-lorentz-models`. It appears in **Practice 4 · Concept checks L1–11**, as the Lecture 11 question; the [[0-toolkit/06-prairielearn-guide#3-the-assessments|PrairieLearn guide]] files it under Midterm 2. It draws on [[1-electrostatics/11-lorentz-drude-models-for-conductivity-and-susceptibility|Lecture 11]]: the Drude model (§2), AC conductivity (§3), the Lorentz oscillator (§4) and the polarization current (§5). This page solves one variant, seed 4905: copper, driven by a given field. The variants on [pl.vops.ch](https://pl.vops.ch) use one of six metals, and in some of them the wire carries a given **current** instead of a given field, which changes how you find the drift speed. The Lorentz part can sit **below** resonance instead of above it.
+This is the PrairieLearn question `electrostatics/drude-lorentz-models`. It appears in **Practice 1 · Concept checks, Lectures 1–11**, as the Lecture 11 question; Lecture 11 opens the Lectures 11–20 block, so the [[0-toolkit/06-prairielearn-guide#3-the-assessments|PrairieLearn guide]] points to the Exam 2 review for it. It draws on [[1-electrostatics/11-lorentz-drude-models-for-conductivity-and-susceptibility|Lecture 11]]: the Drude model (§2), AC conductivity (§3), the Lorentz oscillator (§4) and the polarization current (§5). This page solves one variant, seed 4905: copper, driven by a given field. The variants on [pl.vops.ch](https://pl.vops.ch) use one of six metals, and in some of them the wire carries a given **current** instead of a given field, which changes how you find the drift speed. The Lorentz part can sit **below** resonance instead of above it.
 
 ## The variant (seed 4905)
 
@@ -193,5 +193,5 @@ In the pool for (e), statements 1–8 are always true and 9–13 always false. S
 - [[1-electrostatics/11-lorentz-drude-models-for-conductivity-and-susceptibility#4-bound-electrons-the-lorentz-oscillator-and-χe|Lecture 11 §4: the Lorentz oscillator]] and [[1-electrostatics/11-lorentz-drude-models-for-conductivity-and-susceptibility#5-polarization-current-bound-charges-that-carry-an-ac-current|§5: polarization current]]
 - [[concepts/conductivity-and-susceptibility-models|Lorentz–Drude models of σ and χe]]
 - [[practice/11-lorentz-drude-models#111-drift-speed-in-a-house-wire|Practice 11.1: drift speed in a house wire]], [[practice/11-lorentz-drude-models#116-a-conductor-as-a-low-pass-filter|11.6: a conductor as a low-pass filter]], [[practice/11-lorentz-drude-models#118-relaxation-time-versus-collision-time|11.8: relaxation time versus collision time]]
-- [[0-toolkit/05-midterm-2-summary#2-where-σ-and-χe-come-from-lecture-11|Midterm 2 summary §2: where σ and χe come from]]
+- [[0-toolkit/05-lectures-11-20-summary#2-where-σ-and-χe-come-from-lecture-11|Lectures 11–20 summary §2: where σ and χe come from]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

@@ -6,8 +6,8 @@ tags: [transmission-lines]
 
 A transmission line is Maxwell's equations reduced to two wires — voltages and currents that travel, reflect, and interfere. Transients are handled with bounce diagrams, sinusoidal steady state with phasors and the Smith chart. This is where the course pays off for anyone who will ever route a fast signal.
 
-> [!tip] Where this unit stands
-> Midterm 3 (November 16) covered this unit through Lecture 30, multi-line circuits; the [[exams/midterm-3|Midterm 3 review]] and the [[0-toolkit/09-midterm-3-summary#8-bounce-diagrams-lectures-2830|equation summary, §8]] remain the reference for bounce diagrams. Lectures 31–34 came after it and are final-exam material ([[exams/final|final exam entry]]). The student's own note about the final reads "6 of 9 final exam questions will be smith chart related (Complex impedence)" and "Other 3 will be exam 1, exam 2, exam 3 problems." The Smith chart starts in Lectures 31–34; Lectures 35–37 use it (examples, VSWR, quarter-wave matching).
+> [!tip] Exam review for this unit
+> Lectures 27–30 are Exam 3 material: the [[exams/exam-3|Exam 3 review]] and the [[0-toolkit/09-lectures-21-30-summary#8-bounce-diagrams-lectures-2830|equation summary, §8]] are the reference for bounce diagrams. Lectures 31–37 (lines in sinusoidal steady state and the Smith chart) are the core of the [[exams/final|final exam review]] and its [[0-toolkit/10-lectures-31-37-summary|equation summary]]. The Smith chart starts in Lectures 31–34; Lectures 35–37 use it (examples, VSWR, quarter-wave matching).
 
 | # | page | one line | practice |
 |---|---|---|---|
@@ -22,10 +22,10 @@ A transmission line is Maxwell's equations reduced to two wires — voltages and
 | 35 | [[4-transmission-lines/35-smith-chart-examples\|Smith chart examples]] | load to input and input to load by rotation; admittance as the opposite point; a shunt element added in admittance; a driven line with its power; a line with a branch line across it | [[practice/35-smith-chart-examples\|8 problems]] |
 | 36 | [[4-transmission-lines/36-standing-waves-and-vswr\|Standing waves on a line and the VSWR]] | $\lvert V\rvert = \lvert V^+\rvert\lvert1+\Gamma(d)\rvert$; VSWR $= (1+\lvert\Gamma\rvert)/(1-\lvert\Gamma\rvert) = z(d_{\max})$; $d_{\max} = \theta\lambda/4\pi$, minima $\lambda/4$ away; a load from a measured VSWR and $d_{\min}$ | [[practice/36-vswr\|8 problems]] |
 | 37 | [[4-transmission-lines/37-average-power-and-quarter-wave-matching\|Average power and quarter-wave matching]] | $\langle P\rangle = \lvert V^+\rvert^2(1-\lvert\Gamma_L\rvert^2)/2Z_0$; matching for VSWR 1; a $\lambda/4$ section $Z_q = \sqrt{Z_0Z_2}$ at the load or at a voltage maximum or minimum | [[practice/37-quarter-wave-matching\|8 problems]] |
-| 38 | Single-stub matching (slides; the notes' Lecture 38 is distribution networks) | *coming* | — |
+| 38 | Single-stub matching (slides; the notes' Lecture 38 is distribution networks) | not covered on this site | — |
 
 > [!note] Sources of the lecture pages
-> Lectures 27–30 were written from the course notes (Kudeki) and carry the slide decks (Shao) as *Slides, Lecture …* boxes, with the ink of the annotated copies (builds 13 and 14). Lectures 31–37 are organized the other way round (builds 15 and 17): each page walks through its slide deck slide by slide, in the deck's notation, with every example worked from the ink, and keeps what only the course notes have in a closing section, *Beyond the slides (course notes)*. Every bounce-diagram and steady-state number was checked against an independent simulation of the line.
+> Lectures 27–30 were written from the course notes (Kudeki) and carry the slide decks (Shao) as *Slides, Lecture …* boxes, with the ink of the annotated copies. Lectures 31–37 are organized the other way round: each page walks through its slide deck slide by slide, in the deck's notation, with every example worked from the ink, and keeps what only the course notes have in a closing section, *Beyond the slides (course notes)*. Every bounce-diagram and steady-state number was checked against an independent simulation of the line.
 
 **Worked problems:** [[problems/a-backward-pulse-on-a-parallel-plate-line]] (Lecture 27) · [[problems/reading-a-line-from-two-pulses]] (Lecture 28) · [[problems/a-ramp-pulse-meets-its-echo]] (Lecture 29) · [[problems/echoes-trapped-on-the-second-line]] (Lecture 30) · for Lectures 31–34, the five worked twins on [[exams/e3-steady-state-lines#4-worked-twins|Lines in sinusoidal steady state]]
 

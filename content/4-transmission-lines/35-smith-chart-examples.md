@@ -8,8 +8,6 @@ aliases: ["Smith chart examples", "Lect35 Smith Chart", "Using the Smith chart"]
 
 *Lecture 35 · slides "Lectures 35 — Smith Chart Examples" (`Lect35-Smith Chart.pdf`, 23 pages: 18 slides and 5 hand-worked charts; annotated copy in the course folder since Dec 2, ink on slides 2–5, 11, 13 and the five charts) · prev: [[4-transmission-lines/34-line-termination|Lecture 34]] · next: [[4-transmission-lines/36-standing-waves-and-vswr|Lecture 36]] · topic page: [[concepts/smith-chart|Smith chart]] · practice: [[practice/35-smith-chart-examples|8 problems]]*
 
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
-
 > [!abstract] In one breath
 > Lecture 34 built the chart; this lecture uses it. Three moves do all the work. **Rotate** on a circle about the centre: clockwise toward the generator, counter-clockwise toward the load, a full turn per $\lambda/2$. **Jump across the centre** to turn an impedance into an admittance (a half turn is $\lambda/4$, and a quarter-wave line inverts). **Add admittances** where elements are in parallel, then go back to impedance by jumping across again. The four examples: a load to the input, with a shunt resistor added there; an input back to the load; a driven line with a reactive load, ending in the power delivered; and a line with a branch line connected across it.
 
@@ -203,7 +201,7 @@ Use of the Smith chart:
 Concept pages: [[concepts/smith-chart]] · [[concepts/line-impedance-and-reflection-coefficient]] · [[concepts/quarter-wave-transformer]].
 
 > [!exam] On exams
-> In Fall 2026 this lecture came after Midterm 3, so it is material for the final exam. The student's own note about the final (`examreview.txt` in the course folder) reads: "6 of 9 final exam questions will be smith chart related (Complex impedence)." Each of the four examples is the shape such a question can take; write down the WTG or WTL readings as the ink does, so a grader can follow the rotation.
+> Final-exam material: Smith-chart and complex-impedance questions make up most of the final. Each of the four examples is the shape such a question can take; write down the WTG or WTL readings as the ink does, so a grader can follow the rotation.
 
 ## 10. Recipe and traps (this site's)
 
@@ -230,4 +228,4 @@ Concept pages: [[concepts/smith-chart]] · [[concepts/line-impedance-and-reflect
 > [[practice/35-smith-chart-examples|8 practice problems]] — 4 easy, 2 medium, 2 hard — each with a folded hint and a worked solution. Start with [[practice/35-smith-chart-examples#351-opposite-points|35.1 Opposite points]]; the [[practice/index|practice hub]] has the whole bank by difficulty and by topic.
 
 ### Sources for this page
-Slides "Lectures 35 — Smith Chart Examples" (Shao, after Goddard and Cunningham; `Lect35-Smith Chart.pdf`, 23 pages): §§1–9 follow the deck page by page. The deck alternates a problem slide, a blank printed chart and a scan of the same chart worked by hand; the five scans (Examples 1–3 and two for Example 4) are read here, and every reading is compared with the computed value in `tools/build17/checks/slides35_37.py` (one slip, slide 11's power). Slide 17 carries no ink; its answer is worked here. The blank deck was used where ink covers the print. The course notes have no chapter numbered 35; their chart material is in the notes for Lectures 34 and 36. Figures: `tools/figs_l35_37.py`.
+Slides "Lectures 35 — Smith Chart Examples" (Shao, after Goddard and Cunningham; `Lect35-Smith Chart.pdf`, 23 pages): §§1–9 follow the deck page by page. The deck alternates a problem slide, a blank printed chart and a scan of the same chart worked by hand; the five scans (Examples 1–3 and two for Example 4) are read here, and every reading is compared with the computed value (one slip, slide 11's power). Slide 17 carries no ink; its answer is worked here. The blank deck was used where ink covers the print. The course notes have no chapter numbered 35; their chart material is in the notes for Lectures 34 and 36.

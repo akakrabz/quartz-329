@@ -1,6 +1,6 @@
 ---
 title: "Transmission lines (transients)"
-description: "Worked variants of the 4 PrairieLearn questions in questions/transmission-lines/ (Lectures 27–30)."
+description: "Worked variants of 4 PrairieLearn questions from questions/transmission-lines/ (Lectures 27–30)."
 tags: [prairielearn, worked-variant]
 ---
 

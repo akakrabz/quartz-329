@@ -4,7 +4,7 @@ description: "Worked variants of the 20 PrairieLearn questions in questions/elec
 tags: [prairielearn, worked-variant]
 ---
 
-Practice 1 (Exam 1 problems), Practice 2 (dielectrics and lossy capacitors) and the Lecture 1–11 concept checks of Practice 4. One worked variant per question; the hub is [[prairielearn/index|PrairieLearn worked variants]].
+The Lecture 1–11 concept checks of Practice 1, Practice 2 (electrostatics problems) and Practice 3 (dielectrics and lossy capacitors). One worked variant per question; the hub is [[prairielearn/index|PrairieLearn worked variants]].
 
 | question | PrairieLearn name | seed |
 |---|---|---|

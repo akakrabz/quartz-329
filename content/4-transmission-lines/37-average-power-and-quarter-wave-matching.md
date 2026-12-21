@@ -6,9 +6,7 @@ lecture: 37
 aliases: ["Quarter-wave matching", "Lect37 QuarterWave Matching", "Quarter wave transformer matching", "Average power on a line", "Smith chart and impedance matching"]
 ---
 
-*Lecture 37 · slides "Lectures 37 — Average Power; Quarter Wave Transformer Matching" (`Lect37-QuarterWave_Matching.pdf`, 15 pages: slides 1–2 and 5–16, slides 3–4 are not in the file, and one hand-worked chart; annotated copy in the course folder since Dec 4, ink on slides 2, 5–10 and 12 and the chart) · prev: [[4-transmission-lines/36-standing-waves-and-vswr|Lecture 36]] · next: single-stub matching (Lecture 38), not on the site yet · topic pages: [[concepts/impedance-matching|impedance matching]] · [[concepts/quarter-wave-transformer|quarter-wave transformer]] · practice: [[practice/37-quarter-wave-matching|8 problems]]*
-
-*After Midterm 3 (November 16), which stopped at multi-line circuits: final-exam material.*
+*Lecture 37 · slides "Lectures 37 — Average Power; Quarter Wave Transformer Matching" (`Lect37-QuarterWave_Matching.pdf`, 15 pages: slides 1–2 and 5–16, slides 3–4 are not in the file, and one hand-worked chart; annotated copy in the course folder since Dec 4, ink on slides 2, 5–10 and 12 and the chart) · prev: [[4-transmission-lines/36-standing-waves-and-vswr|Lecture 36]] · next in the course: single-stub matching (Lecture 38), not covered here · topic pages: [[concepts/impedance-matching|impedance matching]] · [[concepts/quarter-wave-transformer|quarter-wave transformer]] · practice: [[practice/37-quarter-wave-matching|8 problems]]*
 
 > [!abstract] In one breath
 > On a lossless line the average power is the same everywhere and equals what the forward wave brings minus what the backward wave takes back: $\langle P\rangle = \frac{\lvert V^+\rvert^2}{2Z_0}(1-\lvert\Gamma_L\rvert^2)$. So $\lvert\Gamma_L\rvert^2$ is the fraction of power reflected, and a match ($Z_L = Z_0$, $\Gamma_L = 0$, VSWR = 1) delivers all of it. A quarter-wave line of impedance $Z_q$ turns a real $Z_2$ into the real $Z_q^2/Z_2$, so choosing $Z_q = \sqrt{Z_0Z_2}$ makes the input $Z_0$. A real $Z_2$ exists at the load if the load is resistive, and otherwise at every voltage maximum ($Z_2 = Z_0\cdot\text{VSWR}$) and minimum ($Z_2 = Z_0/\text{VSWR}$): two choices of where to cut the line, each with its own $Z_q$.
@@ -140,7 +138,7 @@ Each segment's circle is drawn on the chart normalized to its own characteristic
 Concept pages: [[concepts/impedance-matching]] · [[concepts/quarter-wave-transformer]] · [[concepts/vswr]] · [[concepts/smith-chart]].
 
 > [!exam] On exams
-> In Fall 2026 this lecture came after Midterm 3, so it is material for the final exam. The design of slide 10, in either form, is a typical Smith-chart question: from $Z_L$ to $\lvert\Gamma_L\rvert$, $\theta$, VSWR, $d_{\max}$ or $d_{\min}$, and $Z_q$. Keep the de-normalization step: $Z_q = Z_0\sqrt{z_2}$, not $\sqrt{z_2}$.
+> Final-exam material. The design of slide 10, in either form, is a typical Smith-chart question: from $Z_L$ to $\lvert\Gamma_L\rvert$, $\theta$, VSWR, $d_{\max}$ or $d_{\min}$, and $Z_q$. Keep the de-normalization step: $Z_q = Z_0\sqrt{z_2}$, not $\sqrt{z_2}$.
 
 ## 10. Recipe and traps (this site's)
 
@@ -173,10 +171,10 @@ Prof. Kudeki's notes for this lecture ("Smith Chart and impedance matching") ope
 > [!example] Notes' Example 2 — a reactive load
 > $Z_L = 50+j50\ \Omega$, $Z_0 = 50\ \Omega$. A transformer right at the load would need a complex $Z_q$ (a lossy network), so it goes a distance $d_1$ toward the generator where $Z(d_1)$ is real. On the chart $z_L = 1+j$ (WTG $0.162\lambda$) reaches the right half of the real axis at $0.25\lambda$: $d_1\approx0.250\lambda-0.162\lambda = 0.088\lambda$, where $Z(d_1) = 50(2.62+j0) = 131\ \Omega$. Then $Z_q = \sqrt{131\times50} = 50\sqrt{2.62} = 80.9\ \Omega$.
 
-The notes' third example, single-stub tuning, is the subject of the next deck (Lecture 38), which is not on the site yet.
+The notes' third example, single-stub tuning, is the subject of the next deck (Lecture 38), which is not covered on this site.
 
 > [!tip] Practice this lecture
 > [[practice/37-quarter-wave-matching|8 practice problems]] — 4 easy, 2 medium, 2 hard — each with a folded hint and a worked solution. Start with [[practice/37-quarter-wave-matching#371-from-vswr-to-power|37.1 From VSWR to power]]; the [[practice/index|practice hub]] has the whole bank by difficulty and by topic.
 
 ### Sources for this page
-Slides "Lectures 37 — Average Power; Quarter Wave Transformer Matching" (Shao, after Goddard and Cunningham; `Lect37-QuarterWave_Matching.pdf`, 15 pages; slides 3–4 are not in the file; annotated copy with ink on slides 2, 5–10 and 12 and a hand-worked chart for slides 13–14): §§1–9 follow the deck slide by slide. Slide 10's design is inked only as far as $z_L$ and is worked here, as are the reasons for options (a), (b), (c) and (e) of slide 12 and the reflectances of slide 11. Kudeki notes, Lecture 37 ("Smith Chart and impedance matching", 5 pages), pages 1–4, for the closing section. Every number is recomputed in `tools/build17/checks/slides35_37.py`. Figures: `tools/figs_l35_37.py`.
+Slides "Lectures 37 — Average Power; Quarter Wave Transformer Matching" (Shao, after Goddard and Cunningham; `Lect37-QuarterWave_Matching.pdf`, 15 pages; slides 3–4 are not in the file; annotated copy with ink on slides 2, 5–10 and 12 and a hand-worked chart for slides 13–14): §§1–9 follow the deck slide by slide. Slide 10's design is inked only as far as $z_L$ and is worked here, as are the reasons for options (a), (b), (c) and (e) of slide 12 and the reflectances of slide 11. Kudeki notes, Lecture 37 ("Smith Chart and impedance matching", 5 pages), pages 1–4, for the closing section. Every number is recomputed by script.

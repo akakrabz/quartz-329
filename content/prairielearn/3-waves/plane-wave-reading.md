@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, waves, plane-waves]
 aliases: ["plane-wave-reading"]
 ---
 
-This page works through the PrairieLearn question `waves/plane-wave-reading`, which is the Lecture 18 question of **Practice 5 · Concept checks L12–19**. It draws on [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves|Lecture 18]]: the d'Alembert solutions (§4), $\mathbf{H}$ from $\mathbf{E}$ through the intrinsic impedance (§5) and reading a wave (§6). It solves one variant (seed 4322). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers. The axes change, the pulse can travel toward $+$ or $-$, the argument may be written in "time form" ($t$ first) or "space form" (position first), sometimes with an overall minus sign, and the pulse may be Gaussian, triangular or one-sided exponential. PrairieLearn shows six statements in (e), drawn from a pool of sixteen.
+This page works through the PrairieLearn question `waves/plane-wave-reading`, which is the Lecture 18 question of **Practice 4 · Concept checks, Lectures 12–19**. It draws on [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves|Lecture 18]]: the d'Alembert solutions (§4), $\mathbf{H}$ from $\mathbf{E}$ through the intrinsic impedance (§5) and reading a wave (§6). It solves one variant (seed 4322). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers. The axes change, the pulse can travel toward $+$ or $-$, the argument may be written in "time form" ($t$ first) or "space form" (position first), sometimes with an overall minus sign, and the pulse may be Gaussian, triangular or one-sided exponential. PrairieLearn shows six statements in (e), drawn from a pool of sixteen.
 
 ## The variant (seed 4322)
 
@@ -208,5 +208,5 @@ Sanity check: at $t = -5\ \mathrm{ns}$ the peak was at $z = 0$. In the 20 ns sin
 - [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves#4-the-1d-wave-equation-and-its-solutions|Lecture 18 §4: the 1D wave equation and its solutions]] · [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves#5-h-from-e-the-intrinsic-impedance|§5: H from E]] · [[3-maxwell-and-waves/18-the-wave-equation-and-plane-tem-waves#6-reading-a-wave|§6: reading a wave]]
 - [[concepts/plane-waves|Plane waves]] · [[concepts/intrinsic-impedance|Intrinsic impedance]] · [[concepts/wave-equation|Wave equation]]
 - [[practice/18-wave-equation-and-plane-waves|Practice: the wave equation and plane waves]]
-- [[0-toolkit/05-midterm-2-summary#8-plane-waves-and-current-sheets-lectures-1819|Midterm 2 summary §8]] · [[0-toolkit/07-wave-parameters-map#3-reading-a-wave-versus-building-one|Wave parameters: reading a wave]] · [[exams/midterm-2|Midterm 2]]
+- [[0-toolkit/05-lectures-11-20-summary#8-plane-waves-and-current-sheets-lectures-1819|Lectures 11–20 summary §8]] · [[0-toolkit/07-wave-parameters-map#3-reading-a-wave-versus-building-one|Wave parameters: reading a wave]] · [[exams/exam-2|Exam 2]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

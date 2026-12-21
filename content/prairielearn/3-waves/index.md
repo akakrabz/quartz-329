@@ -1,10 +1,10 @@
 ---
 title: "Maxwell's equations and waves"
-description: "Worked variants of the 11 PrairieLearn questions in questions/waves/ (Lectures 16–26)."
+description: "Worked variants of 11 PrairieLearn questions from questions/waves/ (Lectures 16–26)."
 tags: [prairielearn, worked-variant]
 ---
 
-The Lecture 16–26 concept checks of Practices 5 and 7. One worked variant per question; the hub is [[prairielearn/index|PrairieLearn worked variants]].
+The Lecture 16–26 concept checks of Practices 4 and 7. One worked variant per question; the hub is [[prairielearn/index|PrairieLearn worked variants]].
 
 | question | PrairieLearn name | seed |
 |---|---|---|

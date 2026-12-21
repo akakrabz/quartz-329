@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, waves, radiation]
 aliases: ["sheet-radiation-poynting"]
 ---
 
-This page works through the PrairieLearn question `waves/sheet-radiation-poynting`, which is the Lecture 19 question of **Practice 5 · Concept checks L12–19**. It draws on [[3-maxwell-and-waves/19-dalembert-solutions-and-radiation-from-current-sheets|Lecture 19]]: the sheet's fields (§3–5) and the sinusoidal sheet with its $\beta$, $\lambda$ and Poynting vector (§7). The Poynting vector itself is from [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves|Lecture 20]]. It solves one variant (seed 3755). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers. The sheet can lie in any coordinate plane, the current can point either way along either in-plane axis, the medium can be vacuum or one of four dielectrics, and the field point can be on either side. PrairieLearn shows six statements in (e), drawn from a pool of thirteen.
+This page works through the PrairieLearn question `waves/sheet-radiation-poynting`, which is the Lecture 19 question of **Practice 4 · Concept checks, Lectures 12–19**. It draws on [[3-maxwell-and-waves/19-dalembert-solutions-and-radiation-from-current-sheets|Lecture 19]]: the sheet's fields (§3–5) and the sinusoidal sheet with its $\beta$, $\lambda$ and Poynting vector (§7). The Poynting vector itself is from [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves|Lecture 20]]. It solves one variant (seed 3755). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers. The sheet can lie in any coordinate plane, the current can point either way along either in-plane axis, the medium can be vacuum or one of four dielectrics, and the field point can be on either side. PrairieLearn shows six statements in (e), drawn from a pool of thirteen.
 
 ## The variant (seed 3755)
 
@@ -190,5 +190,5 @@ Second question: **A** ($\mathbf{E}$ even, $\mathbf{H}$ odd). This is the bounda
 - [[3-maxwell-and-waves/20-poynting-theorem-and-monochromatic-waves#6-the-notes-example-monochromatic-waves-from-a-cosine-sheet|Lecture 20 §6: monochromatic waves from a cosine sheet]]
 - [[concepts/current-sheet-radiation|Radiation from a current sheet]] · [[concepts/poynting-vector|Poynting vector]] · [[concepts/plane-waves|Plane waves]] · [[concepts/boundary-conditions|Boundary conditions]]
 - [[practice/19-radiation-from-current-sheets|Practice: radiation from current sheets]]
-- [[0-toolkit/05-midterm-2-summary#8-plane-waves-and-current-sheets-lectures-1819|Midterm 2 summary §8]] · [[exams/midterm-2|Midterm 2]]
+- [[0-toolkit/05-lectures-11-20-summary#8-plane-waves-and-current-sheets-lectures-1819|Lectures 11–20 summary §8]] · [[exams/exam-2|Exam 2]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

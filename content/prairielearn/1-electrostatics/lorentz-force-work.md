@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, exam-1]
 aliases: ["lorentz-force-work"]
 ---
 
-This is the PrairieLearn question `electrostatics/lorentz-force-work`, in **Practice 4 · Concept checks, Lectures 1–11** (its Lecture 1 slot). It uses the Lorentz force as the definition of $\mathbf{E}$ and $\mathbf{B}$ from [[1-electrostatics/01-fields-forces-and-the-maxwell-roadmap#1-why-fields-at-all|Lecture 1 §1]] and the velocity selector from [[1-electrostatics/02-coulombs-law-superposition-and-gauss#1-force-first-then-field|Lecture 2 §1]]. This page solves one variant (seed 8988). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers and other signs: the charge can be positive, the power can be negative or zero, the five statements in (c) are drawn from a pool, and the selector's fields point along other axes, so a different direction is selected.
+This is the PrairieLearn question `electrostatics/lorentz-force-work`, in **Practice 1 · Concept checks, Lectures 1–11** (its Lecture 1 slot). It uses the Lorentz force as the definition of $\mathbf{E}$ and $\mathbf{B}$ from [[1-electrostatics/01-fields-forces-and-the-maxwell-roadmap#1-why-fields-at-all|Lecture 1 §1]] and the velocity selector from [[1-electrostatics/02-coulombs-law-superposition-and-gauss#1-force-first-then-field|Lecture 2 §1]]. This page solves one variant (seed 8988). The variants on [pl.vops.ch](https://pl.vops.ch) have other numbers and other signs: the charge can be positive, the power can be negative or zero, the five statements in (c) are drawn from a pool, and the selector's fields point along other axes, so a different direction is selected.
 
 ## The variant (seed 8988)
 
@@ -215,5 +215,5 @@ The condition $q(\mathbf{E} + \mathbf{v}\times\mathbf{B}) = 0$ is a condition on
 - [[1-electrostatics/01-fields-forces-and-the-maxwell-roadmap#1-why-fields-at-all|Lecture 1 §1]] (the Lorentz force defines $\mathbf{E}$ and $\mathbf{B}$) and [[1-electrostatics/02-coulombs-law-superposition-and-gauss#1-force-first-then-field|Lecture 2 §1]] (velocity and mass selectors)
 - [[concepts/lorentz-force|Lorentz force]] · [[concepts/electric-field|Electric field E]] · [[concepts/magnetic-field|Magnetic field: B and H]]
 - Practice: [[practice/02-coulombs-law-superposition-and-gauss#24-a-velocity-selector|2.4 A velocity selector]], [[practice/02-coulombs-law-superposition-and-gauss#211-a-boron-mass-spectrometer|2.11 A boron mass spectrometer]], and the list [[practice/topics#magnetic-force-and-charged-particles|Magnetic force and charged particles]]
-- [[exams/midterm-1|Midterm 1]]
-- [[0-toolkit/06-prairielearn-guide#practice-4--concept-checks-lectures-111|PrairieLearn guide: Practice 4]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]
+- [[exams/exam-1|Exam 1]]
+- [[0-toolkit/06-prairielearn-guide#practice-1--concept-checks-lectures-111|PrairieLearn guide: Practice 1]] · [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

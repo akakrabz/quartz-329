@@ -1,10 +1,10 @@
 ---
 title: "Magnetostatics"
-description: "Worked variants of the 8 PrairieLearn questions in questions/magnetostatics/ (Lectures 12–15)."
+description: "Worked variants of 8 PrairieLearn questions from questions/magnetostatics/ (Lectures 12–15)."
 tags: [prairielearn, worked-variant]
 ---
 
-Practice 3 and the Lecture 12–15 concept checks of Practice 5. One worked variant per question; the hub is [[prairielearn/index|PrairieLearn worked variants]].
+The Lecture 12–15 concept checks of Practice 4, and Practice 5 (magnetostatics). One worked variant per question; the hub is [[prairielearn/index|PrairieLearn worked variants]].
 
 | question | PrairieLearn name | seed |
 |---|---|---|

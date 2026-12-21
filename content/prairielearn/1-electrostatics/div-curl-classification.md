@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, divergence-curl]
 aliases: ["div-curl-classification"]
 ---
 
-This is the PrairieLearn question `electrostatics/div-curl-classification`, the Lecture 4 zone of **Practice 4 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/04-divergence-and-curl|Lecture 4]] (divergence, curl, Stokes' theorem, conservative fields, continuity) and uses one idea each from [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential|Lecture 5]] (a curl-free field has a potential) and [[2-magnetostatics/14-faradays-law-and-induced-emf|Lecture 14]] (a field with curl needs a changing $\mathbf{B}$). This page solves one variant (seed 1334). The variants on [pl.vops.ch](https://pl.vops.ch) have a different matrix, a different loop and a different set of statements in (d), and the field can fall in any of four cases: curl-free or not, divergence-free or not.
+This is the PrairieLearn question `electrostatics/div-curl-classification`, the Lecture 4 zone of **Practice 1 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/04-divergence-and-curl|Lecture 4]] (divergence, curl, Stokes' theorem, conservative fields, continuity) and uses one idea each from [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential|Lecture 5]] (a curl-free field has a potential) and [[2-magnetostatics/14-faradays-law-and-induced-emf|Lecture 14]] (a field with curl needs a changing $\mathbf{B}$). This page solves one variant (seed 1334). The variants on [pl.vops.ch](https://pl.vops.ch) have a different matrix, a different loop and a different set of statements in (d), and the field can fall in any of four cases: curl-free or not, divergence-free or not.
 
 ## The variant (seed 1334)
 
@@ -171,5 +171,5 @@ Positive divergence means current flows out of every point, so the charge there 
 - [[1-electrostatics/05-curl-free-fields-and-the-electrostatic-potential#4-path-independence|Lecture 5 §4: path independence]]
 - [[concepts/divergence|Divergence]] · [[concepts/curl|Curl]] · [[concepts/stokes-theorem|Stokes' theorem]] · [[concepts/conservative-field|Conservative fields]] · [[concepts/continuity-equation|Continuity equation]] · [[concepts/faradays-law|Faraday's law]]
 - Practice: [[practice/04-divergence-and-curl|Practice set 4 (divergence and curl)]], especially [[practice/04-divergence-and-curl#41-faucet-or-whirlpool|4.1 Faucet or whirlpool]], [[practice/04-divergence-and-curl#48-circulation-from-a-given-curl|4.8 Circulation from a given curl]] and [[practice/04-divergence-and-curl#49-electrostatic-or-not|4.9 Electrostatic or not]]
-- [[0-toolkit/02-vector-calculus-cheatsheet|Vector calculus cheat sheet]] · [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]]
+- [[0-toolkit/02-vector-calculus-cheatsheet|Vector calculus cheat sheet]] · [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]

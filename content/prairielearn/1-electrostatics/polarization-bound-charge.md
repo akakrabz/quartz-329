@@ -5,7 +5,7 @@ tags: [prairielearn, worked-variant, electrostatics, polarization]
 aliases: ["polarization-bound-charge"]
 ---
 
-This is the PrairieLearn question `electrostatics/polarization-bound-charge` ("Bound charge in an electret slab: what the divergence of P tells us"), the Lectures 8–9 zone of **Practice 4 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/08-conductors-dielectrics-and-polarization#3-dielectrics-bound-charge-and-polarization|Lecture 8 §3]] (bound charge from $\mathbf{P}$), [[1-electrostatics/08-conductors-dielectrics-and-polarization#4-the-displacement-field-d-and-gausss-law-in-matter|Lecture 8 §4]] ($\mathbf{D}$ and Gauss's law for free charge) and [[1-electrostatics/09-static-fields-in-dielectric-media#1-the-rules|Lecture 9 §1]] (the planar chain). This page solves one variant, seed 545. The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and one of three polarization profiles (linear, as here, or one of two quadratics); with a quadratic profile the bound volume charge varies across the slab and one face is uncharged.
+This is the PrairieLearn question `electrostatics/polarization-bound-charge` ("Bound charge in an electret slab: what the divergence of P tells us"), the Lectures 8–9 zone of **Practice 1 · Concept checks, Lectures 1–11**. It draws on [[1-electrostatics/08-conductors-dielectrics-and-polarization#3-dielectrics-bound-charge-and-polarization|Lecture 8 §3]] (bound charge from $\mathbf{P}$), [[1-electrostatics/08-conductors-dielectrics-and-polarization#4-the-displacement-field-d-and-gausss-law-in-matter|Lecture 8 §4]] ($\mathbf{D}$ and Gauss's law for free charge) and [[1-electrostatics/09-static-fields-in-dielectric-media#1-the-rules|Lecture 9 §1]] (the planar chain). This page solves one variant, seed 545. The variants on [pl.vops.ch](https://pl.vops.ch) have different numbers and one of three polarization profiles (linear, as here, or one of two quadratics); with a quadratic profile the bound volume charge varies across the slab and one face is uncharged.
 
 ## The variant (seed 545)
 
@@ -199,5 +199,5 @@ In every case the total is zero and $E_x(x_1) = -P_x(x_1)/\epsilon_0$. Statement
 - [[1-electrostatics/09-static-fields-in-dielectric-media#1-the-rules|Lecture 9 §1: the rules for dielectric problems]]
 - [[concepts/polarization|Polarization P and bound charge]] · [[concepts/electric-flux-density|Electric flux density D]] · [[concepts/permittivity|Permittivity]]
 - [[practice/08-conductors-dielectrics-and-polarization|Practice set 8]], especially [[practice/08-conductors-dielectrics-and-polarization#811-electret-rod-in-a-grounded-tube|8.11 Electret rod in a grounded tube]] and [[practice/08-conductors-dielectrics-and-polarization#87-a-radially-polarized-ball|8.7 A radially polarized ball]]
-- [[exams/midterm-1#problem-types-and-traps|Midterm 1: problem types and traps]]
+- [[exams/exam-1#problem-types-and-traps|Exam 1: problem types and traps]]
 - [[0-toolkit/06-prairielearn-guide|PrairieLearn guide]]
